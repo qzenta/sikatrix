@@ -1,4 +1,4 @@
-import { MetadataRoute } from "next";
+import type { MetadataRoute } from "next";
 import { SITE, SERVICES, LOCATIONS, INDUSTRIES } from "@/lib/site";
 import { getAllPosts, TOPIC_CLUSTERS } from "@/lib/blog";
 
