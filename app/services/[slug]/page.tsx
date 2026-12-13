@@ -441,7 +441,7 @@ const SERVICE_DETAILS: Record<string, { outcome: string; benefits: string[]; faq
       },
       {
         q: "Does every trust need to file an ITR12T?",
-        a: "A trust that earns income or has a tax obligation is generally required to file an annual income tax return. The exact requirement depends on the trust deed and its activities. We confirm the filing position for your trust before we prepare anything, so you know what applies to you.",
+        a: "Yes. SARS expects every trust registered for income tax to submit an ITR12T each year, even in a year with no income. We confirm your trust's position and filing history before we prepare anything.",
       },
       {
         q: "Can you prepare the financial statements and the tax return together?",
