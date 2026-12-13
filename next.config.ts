@@ -17,7 +17,15 @@ const nextConfig: NextConfig = {
       "form-action 'self'",
     ].join("; ");
 
+    const workspaceHeaders = [
+      { key: "X-Robots-Tag", value: "noindex, nofollow, noarchive, nosnippet" },
+      { key: "Cache-Control", value: "private, no-store, no-cache, must-revalidate, max-age=0" },
+    ];
+
     return [
+      { source: "/workspace", headers: workspaceHeaders },
+      { source: "/workspace/:path*", headers: workspaceHeaders },
+      { source: "/api/workspace/:path*", headers: workspaceHeaders },
       {
         source: "/(.*)",
         headers: [
