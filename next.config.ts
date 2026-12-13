@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  skipTrailingSlashRedirect: true,
   images: {},
   async headers() {
     const csp = [
@@ -33,129 +34,135 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
-      // ── Bare domain → www (308 permanent, runs before middleware) ─────
+      // ── Bare domain → www (301 permanent, runs before middleware) ─────
       {
         source: "/:path*",
         has: [{ type: "host", value: "sikatrix.com" }],
         destination: "https://www.sikatrix.com/:path*",
-        permanent: true,
+        statusCode: 301,
       },
 
       // ── Legacy WordPress /?p= query URLs ─────────────────────────────
       {
         source: "/",
         has: [{ type: "query", key: "p" }],
-        destination: "/",
-        permanent: true,
+        destination: "/resources",
+        statusCode: 301,
       },
 
       // ── Legacy WordPress / cPanel page slugs ──────────────────────────
-      { source: "/contact-us", destination: "/contact", permanent: true },
-      { source: "/about-us", destination: "/about", permanent: true },
-      { source: "/our-services", destination: "/services", permanent: true },
-      { source: "/our-services/:slug*", destination: "/services", permanent: true },
-      { source: "/blog", destination: "/resources", permanent: true },
-      { source: "/blog/:slug*", destination: "/resources", permanent: true },
-      { source: "/news", destination: "/resources", permanent: true },
-      { source: "/news/:slug*", destination: "/resources", permanent: true },
-      { source: "/home", destination: "/", permanent: true },
-      { source: "/index", destination: "/", permanent: true },
-      { source: "/index.php", destination: "/", permanent: true },
-      { source: "/index.html", destination: "/", permanent: true },
+      { source: "/contact-us", destination: "/contact", statusCode: 301 },
+      { source: "/about-us", destination: "/about", statusCode: 301 },
+      { source: "/our-services", destination: "/services", statusCode: 301 },
+      { source: "/our-services/:slug*", destination: "/services", statusCode: 301 },
+      { source: "/blog", destination: "/resources", statusCode: 301 },
+      { source: "/blog/:slug*", destination: "/resources", statusCode: 301 },
+      { source: "/news", destination: "/resources", statusCode: 301 },
+      { source: "/news/:slug*", destination: "/resources", statusCode: 301 },
+      { source: "/home", destination: "/", statusCode: 301 },
+      { source: "/index", destination: "/", statusCode: 301 },
+      { source: "/index.php", destination: "/", statusCode: 301 },
+      { source: "/index.html", destination: "/", statusCode: 301 },
 
       // ── .html / .php suffixed pages ───────────────────────────────────
-      { source: "/contact.html", destination: "/contact", permanent: true },
-      { source: "/about.html", destination: "/about", permanent: true },
-      { source: "/services.html", destination: "/services", permanent: true },
-      { source: "/faq.html", destination: "/faq", permanent: true },
+      { source: "/contact.html", destination: "/contact", statusCode: 301 },
+      { source: "/about.html", destination: "/about", statusCode: 301 },
+      { source: "/services.html", destination: "/services", statusCode: 301 },
+      { source: "/faq.html", destination: "/faq", statusCode: 301 },
 
       // /feed → resources (middleware handles wp-admin/login/xmlrpc/etc with 410)
-      { source: "/feed", destination: "/resources", permanent: true },
-      { source: "/feed/:path*", destination: "/resources", permanent: true },
+      { source: "/feed", destination: "/resources", statusCode: 301 },
+      { source: "/feed/:path*", destination: "/resources", statusCode: 301 },
 
       // ── Legacy WordPress slug variants (with trailing slash) ──────────
-      { source: "/about-us/",         destination: "/about",    permanent: true },
-      { source: "/contact-us/",       destination: "/contact",  permanent: true },
-      { source: "/our-services/",     destination: "/services", permanent: true },
-      { source: "/blog/",             destination: "/resources", permanent: true },
+      { source: "/about-us/",         destination: "/about",    statusCode: 301 },
+      { source: "/contact-us/",       destination: "/contact",  statusCode: 301 },
+      { source: "/our-services/",     destination: "/services", statusCode: 301 },
+      { source: "/blog/",             destination: "/resources", statusCode: 301 },
 
       // ── Old service slugs that are still indexed ──────────────────────
-      { source: "/faqs",              destination: "/faq",                       permanent: true },
-      { source: "/faqs/",             destination: "/faq",                       permanent: true },
-      { source: "/faqs/:path*",       destination: "/faq",                       permanent: true },
-      { source: "/tax-services",      destination: "/services/tax-services",     permanent: true },
-      { source: "/tax-services/",     destination: "/services/tax-services",     permanent: true },
-      { source: "/cloud-accounting",  destination: "/services/cloud-accounting", permanent: true },
-      { source: "/cloud-accounting/", destination: "/services/cloud-accounting", permanent: true },
+      { source: "/faqs",              destination: "/faq",                       statusCode: 301 },
+      { source: "/faqs/",             destination: "/faq",                       statusCode: 301 },
+      { source: "/faqs/:path*",       destination: "/faq",                       statusCode: 301 },
+      { source: "/tax-services",      destination: "/services/tax-services",     statusCode: 301 },
+      { source: "/tax-services/",     destination: "/services/tax-services",     statusCode: 301 },
+      { source: "/cloud-accounting",  destination: "/services/cloud-accounting", statusCode: 301 },
+      { source: "/cloud-accounting/", destination: "/services/cloud-accounting", statusCode: 301 },
 
       // ── GSC 404 recovery — old Axxess/WordPress service slugs ───────
-      { source: "/annual-financial-statements",   destination: "/services/annual-financial-statements", permanent: true },
-      { source: "/annual-financial-statements/",  destination: "/services/annual-financial-statements", permanent: true },
-      { source: "/annual-financials",             destination: "/services/annual-financial-statements", permanent: true },
-      { source: "/annual-financials/",            destination: "/services/annual-financial-statements", permanent: true },
-      { source: "/import-export-codes",           destination: "/services/import-export-license",       permanent: true },
-      { source: "/import-export-codes/",          destination: "/services/import-export-license",       permanent: true },
-      { source: "/bookkeeping-services",          destination: "/services/bookkeeping",                 permanent: true },
-      { source: "/bookkeeping-services/",         destination: "/services/bookkeeping",                 permanent: true },
-      { source: "/business-permit-support",       destination: "/services/business-permit-support",     permanent: true },
-      { source: "/business-permit-support/",      destination: "/services/business-permit-support",     permanent: true },
-      { source: "/business-rescue",               destination: "/services",                             permanent: true },
-      { source: "/business-rescue/",              destination: "/services",                             permanent: true },
+      { source: "/annual-financial-statements",   destination: "/services/annual-financial-statements", statusCode: 301 },
+      { source: "/annual-financial-statements/",  destination: "/services/annual-financial-statements", statusCode: 301 },
+      { source: "/annual-financials",             destination: "/services/annual-financial-statements", statusCode: 301 },
+      { source: "/annual-financials/",            destination: "/services/annual-financial-statements", statusCode: 301 },
+      { source: "/import-export-codes",           destination: "/services/import-export-license",       statusCode: 301 },
+      { source: "/import-export-codes/",          destination: "/services/import-export-license",       statusCode: 301 },
+      { source: "/bookkeeping-services",          destination: "/services/bookkeeping",                 statusCode: 301 },
+      { source: "/bookkeeping-services/",         destination: "/services/bookkeeping",                 statusCode: 301 },
+      { source: "/business-permit-support",       destination: "/services/business-permit-support",     statusCode: 301 },
+      { source: "/business-permit-support/",      destination: "/services/business-permit-support",     statusCode: 301 },
+      { source: "/business-rescue",               destination: "/services",                             statusCode: 301 },
+      { source: "/business-rescue/",              destination: "/services",                             statusCode: 301 },
 
       // ── GSC 404 recovery — old WordPress blog post ──────────────────
       {
         source: "/what-every-startup-in-johannesburg-needs-to-know-about-tax-registration",
         destination: "/resources/registering-a-company-cipc-guide",
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: "/what-every-startup-in-johannesburg-needs-to-know-about-tax-registration/",
         destination: "/resources/registering-a-company-cipc-guide",
-        permanent: true,
+        statusCode: 301,
       },
 
       // ── GSC 404 recovery — privacy-policy nested path ───────────────
-      { source: "/privacy-policy/terms-of-use",  destination: "/privacy-policy", permanent: true },
-      { source: "/privacy-policy/terms-of-use/", destination: "/privacy-policy", permanent: true },
-      { source: "/privacy",                      destination: "/privacy-policy", permanent: true },
-      { source: "/privacy/",                     destination: "/privacy-policy", permanent: true },
+      { source: "/privacy-policy/terms-of-use",  destination: "/terms", statusCode: 301 },
+      { source: "/privacy-policy/terms-of-use/", destination: "/terms", statusCode: 301 },
+      { source: "/privacy",                      destination: "/privacy-policy", statusCode: 301 },
+      { source: "/privacy/",                     destination: "/privacy-policy", statusCode: 301 },
 
       // ── GSC 404 recovery — old location slugs (accountant-in-*) ─────
-      { source: "/locations/accountant-in-randburg",     destination: "/locations/randburg",    permanent: true },
-      { source: "/locations/accountant-in-randburg/",    destination: "/locations/randburg",    permanent: true },
-      { source: "/locations/accountant-in-vereeniging",  destination: "/locations/vereeniging", permanent: true },
-      { source: "/locations/accountant-in-vereeniging/", destination: "/locations/vereeniging", permanent: true },
-      { source: "/locations/accountant-in-sandton",      destination: "/locations/sandton",     permanent: true },
-      { source: "/locations/accountant-in-sandton/",     destination: "/locations/sandton",     permanent: true },
-      { source: "/locations/accountant-in-pretoria",     destination: "/locations",             permanent: true },
-      { source: "/locations/accountant-in-pretoria/",    destination: "/locations",             permanent: true },
-      { source: "/locations/accountant-in-germiston",     destination: "/locations/germiston",   permanent: true },
-      { source: "/locations/accountant-in-germiston/",    destination: "/locations/germiston",   permanent: true },
-      { source: "/locations/accountant-in-boksburg",      destination: "/locations/boksburg",    permanent: true },
-      { source: "/locations/accountant-in-boksburg/",     destination: "/locations/boksburg",    permanent: true },
-      { source: "/locations/accountant-in-midrand",       destination: "/locations/midrand",     permanent: true },
-      { source: "/locations/accountant-in-midrand/",      destination: "/locations/midrand",     permanent: true },
-      { source: "/locations/accountant-in-alberton",      destination: "/locations/alberton",    permanent: true },
-      { source: "/locations/accountant-in-alberton/",     destination: "/locations/alberton",    permanent: true },
-      { source: "/locations/accountant-in-johannesburg",  destination: "/locations/johannesburg", permanent: true },
-      { source: "/locations/accountant-in-johannesburg/", destination: "/locations/johannesburg", permanent: true },
+      { source: "/locations/accountant-in-randburg",     destination: "/locations/randburg",    statusCode: 301 },
+      { source: "/locations/accountant-in-randburg/",    destination: "/locations/randburg",    statusCode: 301 },
+      { source: "/locations/accountant-in-vereeniging",  destination: "/locations/vereeniging", statusCode: 301 },
+      { source: "/locations/accountant-in-vereeniging/", destination: "/locations/vereeniging", statusCode: 301 },
+      { source: "/locations/accountant-in-sandton",      destination: "/locations/sandton",     statusCode: 301 },
+      { source: "/locations/accountant-in-sandton/",     destination: "/locations/sandton",     statusCode: 301 },
+      { source: "/locations/accountant-in-pretoria",     destination: "/locations",             statusCode: 301 },
+      { source: "/locations/accountant-in-pretoria/",    destination: "/locations",             statusCode: 301 },
+      { source: "/locations/accountant-in-germiston",     destination: "/locations/germiston",   statusCode: 301 },
+      { source: "/locations/accountant-in-germiston/",    destination: "/locations/germiston",   statusCode: 301 },
+      { source: "/locations/accountant-in-boksburg",      destination: "/locations/boksburg",    statusCode: 301 },
+      { source: "/locations/accountant-in-boksburg/",     destination: "/locations/boksburg",    statusCode: 301 },
+      { source: "/locations/accountant-in-midrand",       destination: "/locations/midrand",     statusCode: 301 },
+      { source: "/locations/accountant-in-midrand/",      destination: "/locations/midrand",     statusCode: 301 },
+      { source: "/locations/accountant-in-alberton",      destination: "/locations/alberton",    statusCode: 301 },
+      { source: "/locations/accountant-in-alberton/",     destination: "/locations/alberton",    statusCode: 301 },
+      { source: "/locations/accountant-in-johannesburg",  destination: "/locations/johannesburg", statusCode: 301 },
+      { source: "/locations/accountant-in-johannesburg/", destination: "/locations/johannesburg", statusCode: 301 },
 
       // ── GSC 404 recovery — typo variant + legacy category archive ──
-      { source: "/anual-financials",  destination: "/services/annual-financial-statements", permanent: true },
-      { source: "/anual-financials/", destination: "/services/annual-financial-statements", permanent: true },
-      { source: "/category/smes",     destination: "/industries/smes-growing-businesses",    permanent: true },
-      { source: "/category/smes/",    destination: "/industries/smes-growing-businesses",    permanent: true },
+      { source: "/anual-financials",  destination: "/services/annual-financial-statements", statusCode: 301 },
+      { source: "/anual-financials/", destination: "/services/annual-financial-statements", statusCode: 301 },
+      { source: "/category/smes",     destination: "/industries/smes-growing-businesses",    statusCode: 301 },
+      { source: "/category/smes/",    destination: "/industries/smes-growing-businesses",    statusCode: 301 },
 
       // ── Doubled privacy-policy path ───────────────────────────────────
-      { source: "/privacy-policy/privacy-policy", destination: "/privacy-policy", permanent: true },
-      { source: "/privacy-policy/privacy-policy/", destination: "/privacy-policy", permanent: true },
+      { source: "/privacy-policy/privacy-policy", destination: "/privacy-policy", statusCode: 301 },
+      { source: "/privacy-policy/privacy-policy/", destination: "/privacy-policy", statusCode: 301 },
 
       // ── Old static HTML pages still indexed under www ─────────────────
-      { source: "/services3.html",    destination: "/services", permanent: true },
-      { source: "/services4.html",    destination: "/services", permanent: true },
-      { source: "/services5.html",    destination: "/services", permanent: true },
-      { source: "/services6.html",    destination: "/services", permanent: true },
-      { source: "/careers.html",      destination: "/contact",  permanent: true },
+      { source: "/services3.html",    destination: "/services", statusCode: 301 },
+      { source: "/services4.html",    destination: "/services", statusCode: 301 },
+      { source: "/services5.html",    destination: "/services", statusCode: 301 },
+      { source: "/services6.html",    destination: "/services", statusCode: 301 },
+      { source: "/careers.html",      destination: "/contact",  statusCode: 301 },
+
+      // ── Trailing-slash canonicalisation (catch-all, keep last) ───────
+      // Next's automatic trailing-slash 308 runs before these rules, which
+      // turned /about-us/ into a 308 -> 301 chain. Skip that and redirect
+      // directly to the non-slash URL in a single 301.
+      { source: "/:path+/", destination: "/:path+", statusCode: 301 },
     ];
   },
 };
