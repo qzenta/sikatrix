@@ -118,6 +118,16 @@ export const SERVICES = [
     description:
       "We handle the full SARS customs registration process — securing your import/export license quickly so your trade activities can commence without delay.",
   },
+  {
+    slug: "trust-services",
+    title: "Trust Services",
+    shortTitle: "Trust Services",
+    icon: "FileText",
+    summary:
+      "Trust income tax returns (ITR12T) and trust annual financial statements, prepared accurately and on time.",
+    description:
+      "Trust income tax return (ITR12T) preparation and trust annual financial statements for South African trusts, prepared and supported by our accounting team.",
+  },
 ];
 
 export const LOCATIONS = [
