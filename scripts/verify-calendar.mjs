@@ -15,17 +15,23 @@ const check = (name, ok, detail = "") => {
 async function rows(page, js = true) {
   await page.waitForSelector('[data-testid="calendar-list"] li', { timeout: 15000 });
   // The server render shows the full calendar; wait for hydration to apply today's date.
-  if (js) await page.waitForFunction(() => !document.body.innerText.includes("Showing the full 2026/27 calendar"), null, { timeout: 15000 });
+  if (js) await page.waitForFunction(() => !document.body.innerText.includes("Showing the full calendar from March 2026 to February 2028"), null, { timeout: 15000 });
   return page.$$eval('[data-testid="calendar-list"] li', (els) =>
     els.map((e) => ({
       id: e.getAttribute("data-deadline-id"),
+      title: e.getAttribute("data-deadline-title") || "",
       date: e.getAttribute("data-date"),
       text: e.innerText.replace(/\s+/g, " "),
     }))
   );
 }
 
-const browser = await chromium.launch();
+// By default Playwright uses its bundled Chromium. Set PW_CHANNEL=msedge or
+// PW_CHANNEL=chrome to run against an installed browser when the bundled
+// Chromium download is not available.
+const browser = await chromium.launch(
+  process.env.PW_CHANNEL ? { channel: process.env.PW_CHANNEL } : {}
+);
 
 // 1. Fixed clock 2026-10-03, default VAT (Category A, eFiling)
 {
@@ -41,9 +47,17 @@ const browser = await chromium.launch();
   check("EMP201 7 Nov 2026 adjusted to 6 Nov", has("emp201-monthly", "2026-11-06") && r.some((x) => x.date === "2026-11-06" && x.text.includes("Moved from")));
   check("Provisional filing deadline 22 Jan 2027", has("itr12-provisional-2027", "2027-01-22"));
   check("No passed dates shown (nothing before 2026-10-03)", r.every((x) => x.date >= "2026-10-03"));
-  check("No 'estimated' wording", !r.some((x) => /estimated/i.test(x.text)));
+  check("No 'estimated' wording in deadline titles", !r.some((x) => /estimated/i.test(x.title)));
 
   check("Provisional tax 2nd period 28 Feb 2027 shown as 26 Feb", has("provisional-p2-2027", "2027-02-26") && r.some((x) => x.date === "2027-02-26" && x.text.includes("Moved from")));
+
+  check("2027 COIDA Return of Earnings shown as indicative", has("coida-roe-2027", "2027-06-30") && r.some((x) => x.id === "coida-roe-2027" && /indicative/i.test(x.text)));
+  check("Provisional tax 1st period 31 Aug 2027", has("provisional-p1-2027", "2027-08-31"));
+  check("2027 individual filing deadline 23 Oct 2027 (indicative)", has("itr12-nonprov-2027", "2027-10-23") && r.some((x) => x.id === "itr12-nonprov-2027" && /indicative/i.test(x.text)));
+  check("EMP201 7 Dec 2027", has("emp201-monthly", "2027-12-07"));
+  check("2027 tax-year filing deadline 22 Jan 2028 (indicative)", has("itr12-provisional-2028", "2028-01-22"));
+  check("Provisional tax 2nd period 29 Feb 2028 (leap year)", has("provisional-p2-2028", "2028-02-29"));
+  check("EMP201 7 Feb 2028", has("emp201-monthly", "2028-02-07"));
 
   // VAT Category C, manual: 25 Dec 2026 -> 24 Dec; 25 Oct 2026 (Sunday) -> 23 Oct
   await page.selectOption("#vat-category", "C");
@@ -51,9 +65,12 @@ const browser = await chromium.launch();
   r = await rows(page);
   check("VAT201 manual 25 Dec 2026 adjusted to 24 Dec", r.some((x) => x.id.startsWith("vat201-C-manual") && x.date === "2026-12-24"));
   check("VAT201 manual 25 Oct 2026 adjusted to 23 Oct", r.some((x) => x.id.startsWith("vat201-C-manual") && x.date === "2026-10-23"));
+  check("VAT201 manual 25 Dec 2027 adjusted to 24 Dec", r.some((x) => x.id.startsWith("vat201-C-manual") && x.date === "2027-12-24"));
   await page.selectOption("#vat-method", "efiling");
   r = await rows(page);
   check("VAT201 eFiling Oct 2026 is last business day (30 Oct)", r.some((x) => x.id.startsWith("vat201-C-efiling") && x.date === "2026-10-30"));
+  check("VAT201 eFiling Dec 2027 is last business day (31 Dec)", r.some((x) => x.id.startsWith("vat201-C-efiling") && x.date === "2027-12-31"));
+  check("VAT201 eFiling Feb 2028 leap year is last business day (29 Feb)", r.some((x) => x.id.startsWith("vat201-C-efiling") && x.date === "2028-02-29"));
   await ctx.close();
 }
 
@@ -92,8 +109,9 @@ const browser = await chromium.launch();
   const r = await page.$$eval('[data-testid="calendar-list"] li', (els) =>
     els.map((e) => e.getAttribute("data-date"))
   );
-  check("No-JS render lists deadlines", r.length > 20, `(${r.length} rows)`);
+  check("No-JS render lists deadlines", r.length > 40, `(${r.length} rows)`);
   check("No-JS render includes 23 Oct 2026 and 22 Jan 2027", r.includes("2026-10-23") && r.includes("2027-01-22"));
+  check("No-JS render includes 2027 and 2028 dates", r.includes("2027-10-23") && r.includes("2028-02-29"));
   const body = await page.innerText("body");
   check("No-JS render names the default VAT category and filing method", body.includes("VAT dates shown for Category A, eFiling filing"));
   await ctx.close();

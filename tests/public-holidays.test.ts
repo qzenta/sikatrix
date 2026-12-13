@@ -33,10 +33,13 @@ describe("public holiday list", () => {
   it("flags the derived 27 Dec 2027 observed holiday as unconfirmed", () => {
     expect(holidayOn("2027-12-27")?.status).toBe("unconfirmed");
   });
+  it("includes 1 January 2028 for the extended calendar window", () => {
+    expect(holidayOn("2028-01-01")?.name).toBe("New Year's Day");
+  });
   it("every holiday has a gov.za source and a valid date", () => {
     for (const h of PUBLIC_HOLIDAYS) {
       expect(h.source.url).toMatch(/^https:\/\/www\.gov\.za\//);
-      expect(h.date).toMatch(/^20(26|27)-\d\d-\d\d$/);
+      expect(h.date).toMatch(/^20(26|27|28)-\d\d-\d\d$/);
     }
   });
 });
@@ -87,5 +90,7 @@ describe("adjustDueDate fixtures", () => {
     expect(lastBusinessDayOfMonth("2026-10")).toBe("2026-10-30");
     expect(lastBusinessDayOfMonth("2026-12")).toBe("2026-12-31");
     expect(lastBusinessDayOfMonth("2027-01")).toBe("2027-01-29");
+    expect(lastBusinessDayOfMonth("2028-02")).toBe("2028-02-29");
+    expect(isBusinessDay("2028-02-29")).toBe(true);
   });
 });
