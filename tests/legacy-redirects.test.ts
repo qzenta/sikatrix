@@ -26,6 +26,20 @@ async function getRedirects(): Promise<RedirectRule[]> {
 const norm = (p: string) => (p.length > 1 ? p.replace(/\/+$/, "") : p);
 const isParametric = (value: string) => /[:*+]/.test(value);
 
+const CANONICAL_ORIGIN = "https://www.sikatrix.com";
+
+function canonicalOriginOf(value: string): string | null {
+  const match = value.match(/https?:\/\/[^\s"'`}]+/);
+  if (!match) return null;
+  try {
+    return new URL(match[0]).origin;
+  } catch {
+    return null;
+  }
+}
+
+const usesSiteUrlToken = (value: string) => value.includes("${SITE.url}");
+
 function buildValidRoutes(): Set<string> {
   const routes = new Set<string>([
     "/",
@@ -175,11 +189,11 @@ describe("canonical URLs", () => {
         checked++;
         const raw = match[1].trim();
         const where = `${path.relative(root, file)}: ${raw}`;
-        const literalOk =
-          raw.includes("https://www.sikatrix.com") || raw.includes("${SITE.url}");
-        if (literalOk) {
-          expect(raw.includes("http://"), where).toBe(false);
-          expect(/https?:\/\/(?!www\.)sikatrix\.com/.test(raw), where).toBe(false);
+        const literalOrigin = canonicalOriginOf(raw);
+        if (literalOrigin || usesSiteUrlToken(raw)) {
+          if (literalOrigin) {
+            expect(literalOrigin, where).toBe(CANONICAL_ORIGIN);
+          }
           continue;
         }
         const ident = raw.match(/^([A-Za-z_$][\w$]*)/)?.[1];
@@ -188,7 +202,7 @@ describe("canonical URLs", () => {
         expect(defMatch, `missing canonical const for ${where}`).toBeTruthy();
         const defLine = defMatch![0];
         expect(
-          defLine.includes("https://www.sikatrix.com") || defLine.includes("${SITE.url}"),
+          canonicalOriginOf(defLine) === CANONICAL_ORIGIN || usesSiteUrlToken(defLine),
           `canonical const is not on the www host: ${where}`
         ).toBe(true);
       }
