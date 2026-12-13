@@ -47,8 +47,8 @@ const FAQS = [
         a: "Our pricing depends on the volume of transactions, the complexity of your business, and the services required. We offer fixed monthly retainers for ongoing services (bookkeeping + payroll + tax) and project-based pricing for once-off work like annual financial statements or tax returns. Contact us for a tailored quote.",
       },
       {
-        q: "Do you offer fixed-fee packages or only hourly billing?",
-        a: "We prefer fixed monthly retainers for ongoing work, which is more predictable for you and aligns our incentives with yours. For once-off projects we provide a fixed quote upfront. We do not use hourly billing for most services.",
+        q: "Do you offer fixed-fee packages or hourly billing?",
+        a: "Fixed fees are our default. We use fixed monthly retainers for ongoing work and fixed quotes for once-off projects, so costs are predictable. Hourly billing at R950 per hour applies only to advice, SARS audits, and objections.",
       },
       {
         q: "Can you help me if I'm behind on my tax returns or bookkeeping?",
@@ -132,7 +132,7 @@ const FAQS = [
       },
       {
         q: "How does your fee structure work?",
-        a: "We prefer fixed monthly retainers for ongoing services such as bookkeeping, payroll, and tax management. This gives you a predictable cost and aligns our incentives with yours. For once-off work such as annual financial statements, tax returns, or CIPC filings, we provide a fixed quote upfront. We do not use hourly billing for most services.",
+        a: "We use fixed monthly retainers for ongoing services such as bookkeeping, payroll, and tax management, and a fixed quote for once-off work such as annual financial statements, tax returns, or CIPC filings. Fixed fees are our default. Hourly billing at R950 per hour applies only to advice, SARS audits, and objections.",
       },
       {
         q: "Can you help me register on SARS eFiling or sort out my eFiling profile?",

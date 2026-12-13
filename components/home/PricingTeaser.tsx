@@ -20,7 +20,7 @@ const TEASERS = [
   },
   {
     service: "Tax Returns",
-    from: "R 850",
+    from: "R950",
     period: "per return",
   },
 ];
