@@ -14,7 +14,17 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://www.sikatrix.com/pricing" },
 };
 
-const SERVICES = [
+type PricingService = {
+  name: string;
+  from: string;
+  period: string;
+  desc: string;
+  includes: string[];
+  note?: string;
+  tiers?: { label: string; price: string }[];
+};
+
+const SERVICES: PricingService[] = [
   {
     name: "Annual Financial Statements",
     from: "R 2 500",
@@ -56,16 +66,21 @@ const SERVICES = [
   },
   {
     name: "Tax Returns",
-    from: "R 850",
+    from: "R950",
     period: "per return",
-    desc: "Accurate, on-time SARS submissions — personal tax, company tax, and provisional tax.",
+    desc: "Accurate, on-time SARS submissions for individuals, trusts, and companies.",
+    tiers: [
+      { label: "Standard ITR12", price: "R950" },
+      { label: "ITR12 with crypto review", price: "R2,500" },
+      { label: "Trust ITR12T", price: "R3,500" },
+    ],
     includes: [
       "ITR12 (individual / sole proprietor)",
       "ITR14 (company)",
       "IRP6 provisional tax (2× per year)",
       "SARS correspondence handled on your behalf",
     ],
-    note: "Pricing per return. Bundled annual packages available for ongoing clients.",
+    note: "Starting prices per return. Company (ITR14) and provisional tax (IRP6) are quoted on assessment. Final fees depend on complexity, documentation, and the work required.",
   },
   {
     name: "Company Secretarial",
@@ -98,7 +113,7 @@ const SERVICES = [
 const FAQS = [
   {
     q: "Do you charge by the hour?",
-    a: "No. We use fixed monthly retainers for ongoing work and fixed project quotes for once-off engagements. You know the cost upfront — no surprise invoices at month-end.",
+    a: "Fixed fees are our default for ongoing and once-off work. Hourly billing at R950 per hour applies only to advice, SARS audits, and objections, so you still know the cost of routine work before we start.",
   },
   {
     q: "Can I bundle services for a better rate?",
@@ -123,15 +138,29 @@ export default function PricingPage() {
         name: svc.name,
         description: svc.desc,
         provider: { "@type": "AccountingService", name: "Sikatrix Business Accountants", url: "https://www.sikatrix.com" },
-        offers: {
-          "@type": "Offer",
-          priceCurrency: "ZAR",
-          price: svc.from.replace(/[^0-9]/g, ""),
-          priceSpecification: { "@type": "PriceSpecification", description: `From ${svc.from} ${svc.period}` },
-          url: "https://www.sikatrix.com/pricing",
-          availability: "https://schema.org/InStock",
-          areaServed: { "@type": "State", name: "Gauteng" },
-        },
+        offers: svc.tiers
+          ? svc.tiers.map((tier) => ({
+              "@type": "Offer",
+              name: tier.label,
+              priceCurrency: "ZAR",
+              price: tier.price.replace(/[^0-9]/g, ""),
+              priceSpecification: {
+                "@type": "PriceSpecification",
+                description: `${tier.label}: from ${tier.price} ${svc.period}`,
+              },
+              url: "https://www.sikatrix.com/pricing",
+              availability: "https://schema.org/InStock",
+              areaServed: { "@type": "State", name: "Gauteng" },
+            }))
+          : {
+              "@type": "Offer",
+              priceCurrency: "ZAR",
+              price: svc.from.replace(/[^0-9]/g, ""),
+              priceSpecification: { "@type": "PriceSpecification", description: `From ${svc.from} ${svc.period}` },
+              url: "https://www.sikatrix.com/pricing",
+              availability: "https://schema.org/InStock",
+              areaServed: { "@type": "State", name: "Gauteng" },
+            },
       },
     })),
   };
@@ -158,7 +187,7 @@ export default function PricingPage() {
       <PageHero
         label="Pricing"
         title="Simple, Transparent Fees"
-        subtitle="Fixed-fee accounting — you know what you're paying before we start. No hourly billing, no hidden extras."
+        subtitle="Fixed-fee accounting is our default, so you know what you are paying before we start. Hourly billing at R950 per hour applies only to advice, SARS audits, and objections."
         crumbs={[{ label: "Pricing" }]}
         size="sm"
         bgImage="/photos/blog/financial-documents-calculator.jpg"
@@ -172,6 +201,9 @@ export default function PricingPage() {
             transaction volume, entity type, and the services you need. Every new client receives a{" "}
             <strong className="text-neutral-800">free 30-minute consultation</strong> and a written fixed-fee quote before any
             work begins.
+          </p>
+          <p className="text-xs text-neutral-500 leading-relaxed mt-3">
+            All fees are quoted without VAT. Sikatrix is not VAT registered. All fees are starting prices, and final fees depend on complexity, documentation, and the work required.
           </p>
         </div>
       </section>
@@ -188,11 +220,26 @@ export default function PricingPage() {
                 </div>
 
                 <div className="mb-5">
-                  <div className="flex items-baseline gap-1">
-                    <span className="text-xs text-neutral-400 font-medium">from</span>
-                    <span className="text-2xl font-bold text-brand">{svc.from}</span>
-                    <span className="text-xs text-neutral-400">{svc.period}</span>
-                  </div>
+                  {svc.tiers ? (
+                    <div className="space-y-1.5">
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="text-xs text-neutral-400 font-medium">Starting prices</span>
+                        <span className="text-2xs text-neutral-400">{svc.period}</span>
+                      </div>
+                      {svc.tiers.map((tier) => (
+                        <div key={tier.label} className="flex items-center justify-between gap-2">
+                          <span className="text-xs font-medium text-neutral-700">{tier.label}</span>
+                          <span className="text-sm font-bold text-brand">{tier.price}</span>
+                        </div>
+                      ))}
+                    </div>
+                  ) : (
+                    <div className="flex items-baseline gap-1">
+                      <span className="text-xs text-neutral-400 font-medium">from</span>
+                      <span className="text-2xl font-bold text-brand">{svc.from}</span>
+                      <span className="text-xs text-neutral-400">{svc.period}</span>
+                    </div>
+                  )}
                 </div>
 
                 <ul className="space-y-2 mb-5 flex-1">

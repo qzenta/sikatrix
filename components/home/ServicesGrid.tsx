@@ -24,7 +24,7 @@ export default function ServicesGrid({ limit }: { limit?: number } = {}) {
             Accounting & tax services for South African SMEs
           </h2>
           <p className="section-subtitle mt-2 mx-auto">
-            Fixed-fee. SAIPA-registered. No hourly billing.
+            Fixed-fee by default. SAIPA-registered. Written quotes upfront.
           </p>
         </AnimateIn>
 
