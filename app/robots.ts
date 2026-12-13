@@ -8,6 +8,7 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: [
         "/api/",
+        "/workspace",
         "/wp-admin/",
         "/wp-content/",
         "/wp-includes/",
