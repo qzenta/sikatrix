@@ -26,7 +26,10 @@ const NAV_ITEMS: NavItem[] = [
     panelLabel: "Services",
     panelDesc: "Fixed-fee accounting and tax services for South African businesses.",
     footerLabel: "View all services →",
-    children: SERVICES.slice(0, 6).map((s) => ({
+    children: [
+      ...SERVICES.slice(0, 6),
+      ...SERVICES.filter((s) => s.slug === "trust-services"),
+    ].map((s) => ({
       label: s.shortTitle,
       href: `/services/${s.slug}`,
     })),
