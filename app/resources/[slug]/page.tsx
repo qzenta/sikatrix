@@ -46,6 +46,7 @@ const ARTICLE_SERVICE_MAP: Record<string, string[]> = {
   "sme-accounting-mistakes-south-africa":               ["bookkeeping", "cloud-accounting", "annual-financial-statements"],
   "sme-cash-flow-tips-south-africa":                    ["bookkeeping", "cloud-accounting", "annual-financial-statements"],
   "business-permits-work-visas-south-africa":           ["company-secretarial", "tax-services"],
+  "dtic-business-visa-waiver-factual-findings-report":  ["business-permit-support", "annual-financial-statements", "tax-services"],
   "vat-registration-threshold-2026-south-africa":       ["tax-services", "bookkeeping", "annual-financial-statements"],
 };
 
