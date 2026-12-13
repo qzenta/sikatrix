@@ -7,13 +7,13 @@ import { DEPENDS_ON_YOU, REVIEWED_ON, VAT_CATEGORIES, VAT_METHODS } from "@/lib/
 import { HOLIDAYS_SOURCE, PUBLIC_HOLIDAYS } from "@/lib/rules/public-holidays";
 
 export const metadata: Metadata = {
-  title: { absolute: "SARS Compliance Calendar 2026/27 | Sikatrix" },
+  title: { absolute: "SARS Compliance Calendar 2026/27 and 2027/28 | Sikatrix" },
   description:
-    "Every recurring SARS deadline for South African SMEs in one interactive calendar — EMP201, VAT201, provisional tax, EMP501, and COIDA, for the 2026/27 tax year.",
+    "Every recurring SARS deadline for South African SMEs in one interactive calendar, covering the 2026/27 and 2027/28 tax years. EMP201, VAT201, provisional tax, EMP501, and COIDA. 2027 dates that depend on SARS notices are marked indicative.",
   alternates: { canonical: "https://www.sikatrix.com/tools/sars-compliance-calendar" },
   openGraph: {
-    title: "SARS Compliance Calendar 2026/27 | Sikatrix",
-    description: "An interactive timeline of every recurring SARS deadline for South African SMEs — filterable by PAYE, VAT, provisional tax, income tax, CIPC, and COIDA.",
+    title: "SARS Compliance Calendar 2026/27 and 2027/28 | Sikatrix",
+    description: "An interactive timeline of recurring SARS deadlines for South African SMEs, covering March 2026 to February 2028. Filter by PAYE, VAT, provisional tax, income tax, CIPC, and COIDA.",
     type: "website",
     url: "https://www.sikatrix.com/tools/sars-compliance-calendar",
   },
@@ -22,8 +22,8 @@ export const metadata: Metadata = {
 const appSchema = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  name: "SARS Compliance Calendar 2026/27",
-  description: "An interactive annual timeline of SARS compliance deadlines for South African SMEs.",
+  name: "SARS Compliance Calendar 2026/27 and 2027/28",
+  description: "An interactive annual timeline of SARS compliance deadlines for South African SMEs, covering March 2026 to February 2028.",
   url: "https://www.sikatrix.com/tools/sars-compliance-calendar",
   applicationCategory: "FinanceApplication",
   operatingSystem: "Any",
@@ -34,7 +34,7 @@ const appSchema = {
 const FAQS = [
   {
     question: "What deadlines does this calendar cover?",
-    answer: "EMP201 (PAYE/UIF/SDL, due the 7th of the month after the payroll month), VAT201 (by VAT category and filing method), IRP6 provisional tax (1st, 2nd, and voluntary 3rd period), EMP501 interim and annual reconciliations, individual income tax filing season deadlines, and the annual COIDA Return of Earnings.",
+    answer: "EMP201 (PAYE/UIF/SDL, due the 7th of the month after the payroll month), VAT201 (by VAT category and filing method), IRP6 provisional tax (1st, 2nd, and voluntary 3rd period), EMP501 interim and annual reconciliations, individual income tax filing season deadlines, and the annual COIDA Return of Earnings. The calendar runs from March 2026 to February 2028, covering the 2026/27 year, all of 2027, and the 2027/28 tax year through its 29 February 2028 year-end.",
   },
   {
     question: "Why isn't my CIPC Annual Return deadline on this calendar?",
@@ -42,7 +42,7 @@ const FAQS = [
   },
   {
     question: "What happens if a deadline falls on a weekend or public holiday?",
-    answer: "For EMP201, VAT201 and provisional tax, SARS moves the deadline to the last business day before the weekend or public holiday, not the following one. This calendar applies that rule and shows the adjusted date, with the original date noted. SARS-published filing-season windows (such as 23 October 2026) are shown as published. Always confirm the exact date on eFiling.",
+    answer: "For EMP201, VAT201 and provisional tax, SARS moves the deadline to the last business day before the weekend or public holiday, not the following one. This calendar applies that rule and shows the adjusted date, with the original date noted. SARS-published filing-season windows (such as 23 October 2026) are shown as published. Dates marked indicative are modelled on prior-year notices and are confirmed when SARS publishes its 2027 notice. Always confirm the exact date on eFiling.",
   },
   {
     question: "Does my VAT201 really fall due every month?",
@@ -75,11 +75,11 @@ export default function SarsComplianceCalendarPage() {
           <span className="section-label text-accent-light mb-3 block">Free Tool</span>
           <h1 className="text-2xl sm:text-3xl font-bold text-white mb-3 leading-snug">
             SARS Compliance Calendar
-            <span className="block text-lg font-normal text-brand-100 mt-1">2026/27 Tax Year · PAYE, VAT, Provisional Tax &amp; More</span>
+            <span className="block text-lg font-normal text-brand-100 mt-1">2026/27 and 2027/28 Tax Years · PAYE, VAT, Provisional Tax &amp; More</span>
           </h1>
           <p className="text-sm text-brand-100 max-w-2xl">
-            Every recurring SARS deadline for the 2026/27 tax year in one interactive timeline —
-            filter by category and see exactly what's due next.
+            Every recurring SARS deadline for the 2026/27 and 2027/28 tax years in one interactive
+            timeline. Filter by category and see exactly what&apos;s due next, through February 2028.
           </p>
         </div>
       </section>
@@ -100,8 +100,8 @@ export default function SarsComplianceCalendarPage() {
                   {[
                     { label: "EMP201", sub: "Due the 7th of the month after the payroll month, or the business day before" },
                     { label: "VAT201", sub: "Manual: 25th. eFiling: last business day of the month after the period" },
-                    { label: "IRP6 (Provisional Tax)", sub: "31 Aug and 28 Feb (26 Feb 2027, as 28 Feb is a Sunday), plus optional 30 Sep top-up" },
-                    { label: "COIDA Return of Earnings", sub: "30 June (gazetted window)" },
+                    { label: "IRP6 (Provisional Tax)", sub: "31 Aug and the last day of February (29 Feb 2028, a leap year; 26 Feb 2027, as 28 Feb 2027 is a Sunday), plus optional 30 Sep top-up" },
+                    { label: "COIDA Return of Earnings", sub: "30 June (gazetted window; the 2027 date is indicative)" },
                   ].map((item) => (
                     <li key={item.label} className="flex gap-3 items-start pb-3 border-b border-white/10 last:border-0 last:pb-0">
                       <div>
@@ -148,7 +148,9 @@ export default function SarsComplianceCalendarPage() {
               Dates are generated from rules, each tied to a SARS source and reviewed on {REVIEWED_ON}.
               Where a due date falls on a weekend or public holiday, SARS moves EMP201, VAT201 and
               provisional tax to the last business day before it. SARS-published filing-season windows
-              are shown as published.
+              are shown as published. The calendar runs from March 2026 to February 2028. Dates marked
+              indicative are modelled on prior-year notices and are confirmed when SARS publishes its
+              2027 notice.
             </p>
             <div className="overflow-x-auto">
               <table className="w-full text-sm border-collapse">
@@ -192,7 +194,7 @@ export default function SarsComplianceCalendarPage() {
             <p className="text-xs text-neutral-500 mb-3">
               Source:{" "}
               <a href={HOLIDAYS_SOURCE.url} className="underline" rel="noopener noreferrer">{HOLIDAYS_SOURCE.title}</a>
-              ; 4 November 2026 per Proclamation Notice 346 of 2026, Government Gazette 55352. A holiday on a Sunday moves to the Monday (Public Holidays Act).
+              ; 4 November 2026 per Proclamation Notice 346 of 2026, Government Gazette 55352. A holiday on a Sunday moves to the Monday (Public Holidays Act). The list covers the calendar window, which ends on 29 February 2028.
             </p>
             <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-1 text-xs text-neutral-600">
               {PUBLIC_HOLIDAYS.map((h) => (

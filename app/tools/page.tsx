@@ -45,9 +45,9 @@ const LIVE_TOOLS = [
     href: "/tools/sars-compliance-calendar",
     icon: CalendarClock,
     title: "SARS Compliance Calendar",
-    description: "An interactive timeline of every recurring SARS deadline — EMP201, VAT201, provisional tax, EMP501, and COIDA — filterable by category.",
-    stat: "2026/27",
-    statLabel: "Tax Year",
+    description: "An interactive timeline of every recurring SARS deadline, including EMP201, VAT201, provisional tax, EMP501, and COIDA, filterable by category. Covers March 2026 to February 2028.",
+    stat: "2026-28",
+    statLabel: "Tax Years",
     accent: "bg-accent",
   },
 ];

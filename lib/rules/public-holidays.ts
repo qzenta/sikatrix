@@ -1,8 +1,10 @@
 /**
- * South African public holidays, 2026 and 2027, plus the business-day helpers
- * used by the compliance calendar.
+ * South African public holidays, 2026 to 2028, plus the business-day helpers
+ * used by the compliance calendar. 2028 is included only as far as the calendar
+ * window (through 29 February 2028); the only holiday in that part of the year
+ * is New Year's Day.
  *
- * Sources (reviewed 2026-10-03):
+ * Sources (reviewed 2026-10-03; 2028 New Year's Day added 2026-12-13):
  *  - gov.za public holidays list: https://www.gov.za/about-sa/public-holidays
  *  - Public Holidays Act 36 of 1994, s2(2): a holiday that falls on a Sunday is
  *    followed by a public holiday on the Monday.
@@ -29,7 +31,7 @@ export const HOLIDAYS_SOURCE = {
   title: "gov.za: Public holidays in South Africa",
   url: "https://www.gov.za/about-sa/public-holidays",
 };
-export const HOLIDAYS_REVIEWED_ON = "2026-10-03";
+export const HOLIDAYS_REVIEWED_ON = "2026-12-13";
 
 const PROCLAMATION_SOURCE = {
   title: "Public Holidays Act: Declaration of 4 November 2026 as public holiday",
@@ -62,6 +64,7 @@ const STATUTORY: { date: string; name: string }[] = [
   { date: "2027-12-16", name: "Day of Reconciliation" },
   { date: "2027-12-25", name: "Christmas Day" },
   { date: "2027-12-26", name: "Day of Goodwill" },
+  { date: "2028-01-01", name: "New Year's Day" },
 ];
 
 /** Observed Mondays that the gov.za list shows explicitly. Any other Sunday shift is derived and unconfirmed. */

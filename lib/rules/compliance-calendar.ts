@@ -16,6 +16,17 @@
  *    Applied to provisional tax (IRP6).
  *  - Filing-season windows (Notice 7422) are published dates, not computed due
  *    dates, so no adjustment is applied to them.
+ *
+ * 2027 extension reviewed on 2026-12-13:
+ *  - Recurring EMP201 and VAT201 deadlines are generated through February 2028
+ *    from the same rules as 2026. No dates are hand-listed.
+ *  - The 2027/28 provisional tax dates are fixed by the Act: 31 August and the
+ *    last day of February (29 February 2028 in a leap year).
+ *  - SARS's 2027 filing-season and employer-reconciliation notices, and the
+ *    Compensation Fund's 2027 Return of Earnings notice, were not published on
+ *    2026-12-13. Rules that depend on them are marked indicative and modelled on
+ *    the 2026 dates. They are not official dates until the relevant notice is
+ *    published.
  */
 
 import { adjustDueDate, addDays, lastBusinessDayOfMonth, type Adjustment } from "./public-holidays";
@@ -32,7 +43,7 @@ export interface RuleSource {
   gazette?: string;
 }
 
-export const REVIEWED_ON = "2026-10-03";
+export const REVIEWED_ON = "2026-12-13";
 
 const SARS_EMP201: RuleSource = {
   title: "SARS: Completing the monthly employer declaration (EMP201)",
@@ -68,16 +79,28 @@ const COMPENSATION_FUND_ROE_2026: RuleSource = {
   url: "https://api.acts.co.za/compensation-for-occupational-injuries-and-diseases-act-1993/n3894_notice_no__3894_of_2026.php",
   gazette: "Notice No. 3894 of 2026, Government Gazette 54524 (15 April 2026)",
 };
+const SARS_EMP_RECON_PENDING: RuleSource = {
+  title: "SARS: Employer reconciliation (2027 dates pending)",
+  url: SARS_EMP_RECON.url,
+};
+const SARS_FILING_SEASON_2027: RuleSource = {
+  title: "SARS: Filing season (2027 dates pending)",
+  url: SARS_FILING_SEASON.url,
+};
+const COMPENSATION_FUND_ROE_PENDING: RuleSource = {
+  title: "Compensation Fund: Return of Earnings (2026 notice; 2027 window pending)",
+  url: COMPENSATION_FUND_ROE_2026.url,
+};
 
 export interface WindowRange {
   from: string;
   to: string;
 }
 
-/** Display window: the 2026/27 year plus the optional third provisional top-up. */
-export const CALENDAR_WINDOW: WindowRange = { from: "2026-03-01", to: "2027-09-30" };
+/** Display window: March 2026 to February 2028, covering 2026/27, all of 2027, and 2027/28 through its 29 February 2028 year-end. */
+export const CALENDAR_WINDOW: WindowRange = { from: "2026-03-01", to: "2028-02-29" };
 /** Recurring monthly obligations are generated for due months up to here. */
-export const RECURRING_UNTIL = "2027-03-31";
+export const RECURRING_UNTIL = "2028-02-29";
 
 export interface FixedRule {
   id: string;
@@ -264,6 +287,132 @@ export const FIXED_RULES: FixedRule[] = [
     reviewedOn: REVIEWED_ON,
     label: "Filing deadline: provisional taxpayers and trusts",
     note: "SARS-published deadline for provisional taxpayers (from 13 July 2026) and trusts (from 19 September 2026).",
+  },
+  {
+    id: "coida-roe-2027",
+    obligation: "COIDA Return of Earnings",
+    category: "COIDA",
+    taxpayer: "Employers registered with the Compensation Fund",
+    period: "2026 assessment period (1 March 2026 to 28 February 2027)",
+    dueRule: "Modelled on the 2026 window (30 June); depends on the Compensation Fund's 2027 notice",
+    nominal: "2027-06-30",
+    adjustment: "none",
+    effectiveFrom: "2027-04-01",
+    source: COMPENSATION_FUND_ROE_PENDING,
+    reviewedOn: REVIEWED_ON,
+    label: "COIDA Return of Earnings (ROE), 2027",
+    note: "Indicative only. Declares actual earnings for 1 March 2026 to 28 February 2027 and provisional earnings for 1 March 2027 to 29 February 2028. A 10% penalty applies to late submission. The 2027 submission window was not published when this page was last reviewed (13 December 2026); confirm the dates in the Compensation Fund's notice.",
+    indicative: true,
+  },
+  {
+    id: "provisional-p1-2027",
+    obligation: "Provisional tax, first period (IRP6)",
+    category: "Provisional Tax",
+    taxpayer: "Provisional taxpayers with a 28/29 February year-end",
+    period: "First period of the 2027/28 tax year",
+    dueRule: "31 August, or the last business day before it",
+    nominal: "2027-08-31",
+    adjustment: "preceding",
+    effectiveFrom: "2027-03-01",
+    source: SARS_CALENDAR,
+    reviewedOn: REVIEWED_ON,
+    label: "Provisional Tax, 1st period (IRP6), 2027/28",
+    note: "First provisional tax payment for the 2027/28 tax year, 50% of your estimated annual liability. Exact dates depend on the year-end.",
+  },
+  {
+    id: "trusts-open-2027",
+    obligation: "Trust return filing season opens",
+    category: "Income Tax",
+    taxpayer: "Trusts",
+    period: "2027 tax year",
+    dueRule: "Modelled on the 2026 opening date (19 September); depends on SARS's 2027 filing-season notice",
+    nominal: "2027-09-19",
+    adjustment: "none",
+    effectiveFrom: "2027-03-01",
+    source: SARS_FILING_SEASON_2027,
+    reviewedOn: REVIEWED_ON,
+    label: "Trust filing season opens, 2027",
+    note: "Indicative only. Modelled on the 2026 opening date; SARS's 2027 filing-season notice was not published when this page was last reviewed (13 December 2026). Confirm on eFiling.",
+    indicative: true,
+  },
+  {
+    id: "emp501-interim-open-2027",
+    obligation: "EMP501 interim reconciliation window opens",
+    category: "PAYE",
+    taxpayer: "Employers",
+    period: "1 March to 31 August 2027",
+    dueRule: "Modelled on the 2026 window start (21 September); depends on SARS's 2027 notice",
+    nominal: "2027-09-21",
+    adjustment: "none",
+    effectiveFrom: "2027-03-01",
+    source: SARS_EMP_RECON_PENDING,
+    reviewedOn: REVIEWED_ON,
+    label: "EMP501 Interim Reconciliation opens, 2027",
+    note: "Indicative only. Modelled on the 2026 window; SARS's 2027 employer reconciliation notice was not published when this page was last reviewed (13 December 2026). Confirm on eFiling.",
+    indicative: true,
+  },
+  {
+    id: "itr12-nonprov-2027",
+    obligation: "Individual income tax return (ITR12), non-provisional",
+    category: "Income Tax",
+    taxpayer: "Non-provisional individual taxpayers",
+    period: "2027 tax year",
+    dueRule: "Modelled on the 2026 filing-season deadline (23 October); depends on SARS's 2027 notice",
+    nominal: "2027-10-23",
+    adjustment: "none",
+    effectiveFrom: "2027-03-01",
+    source: SARS_FILING_SEASON_2027,
+    reviewedOn: REVIEWED_ON,
+    label: "Individual filing deadline (non-provisional), 2027",
+    note: "Indicative only. Modelled on the 2026 deadline; SARS's 2027 filing-season notice was not published when this page was last reviewed (13 December 2026). 23 October 2027 is a Saturday. Confirm the date on eFiling.",
+    indicative: true,
+  },
+  {
+    id: "emp501-interim-close-2027",
+    obligation: "EMP501 interim reconciliation",
+    category: "PAYE",
+    taxpayer: "Employers",
+    period: "1 March to 31 August 2027",
+    dueRule: "Modelled on the 2026 window end (31 October); depends on SARS's 2027 notice",
+    nominal: "2027-10-31",
+    adjustment: "none",
+    effectiveFrom: "2027-03-01",
+    source: SARS_EMP_RECON_PENDING,
+    reviewedOn: REVIEWED_ON,
+    label: "EMP501 Interim Reconciliation closes, 2027",
+    note: "Indicative only. Modelled on the 2026 window; SARS's 2027 employer reconciliation notice was not published when this page was last reviewed (13 December 2026). 31 October 2027 is a Sunday. Confirm on eFiling.",
+    indicative: true,
+  },
+  {
+    id: "itr12-provisional-2028",
+    obligation: "Income tax return, provisional taxpayers and trusts",
+    category: "Income Tax",
+    taxpayer: "Provisional taxpayers and trusts",
+    period: "2027 tax year",
+    dueRule: "Modelled on the 2026 tax-year deadline (22 January); depends on SARS's 2027 notice",
+    nominal: "2028-01-22",
+    adjustment: "none",
+    effectiveFrom: "2027-03-01",
+    source: SARS_FILING_SEASON_2027,
+    reviewedOn: REVIEWED_ON,
+    label: "Filing deadline: provisional taxpayers and trusts, 2027 tax year",
+    note: "Indicative only. Modelled on the 2026 tax-year deadline; SARS's 2027 filing-season notice was not published when this page was last reviewed (13 December 2026). 22 January 2028 is a Saturday. Confirm the date on eFiling.",
+    indicative: true,
+  },
+  {
+    id: "provisional-p2-2028",
+    obligation: "Provisional tax, second period (IRP6)",
+    category: "Provisional Tax",
+    taxpayer: "Provisional taxpayers with a 28/29 February year-end",
+    period: "Second period of the 2027/28 tax year",
+    dueRule: "Last day of February, or the last business day before it",
+    nominal: "2028-02-29",
+    adjustment: "preceding",
+    effectiveFrom: "2027-03-01",
+    source: SARS_CALENDAR,
+    reviewedOn: REVIEWED_ON,
+    label: "Provisional Tax, 2nd period (IRP6) and 2027/28 tax year-end",
+    note: "Second and final provisional tax payment for the 2027/28 tax year. 2028 is a leap year, so the last day of February is 29 February 2028. Exact dates depend on the year-end.",
   },
 ];
 

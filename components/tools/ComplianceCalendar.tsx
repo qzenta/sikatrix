@@ -95,8 +95,8 @@ export default function ComplianceCalendar() {
           <CalendarClock size={20} className="text-white" />
         </div>
         <div>
-          <h2 className="text-base font-bold text-white">SARS Compliance Calendar, 2026/27</h2>
-          <p className="text-xs text-brand-100">Every recurring PAYE, VAT, provisional tax, and reconciliation deadline in one place</p>
+          <h2 className="text-base font-bold text-white">SARS Compliance Calendar, 2026/27 to 2027/28</h2>
+          <p className="text-xs text-brand-100">Every recurring PAYE, VAT, provisional tax, and reconciliation deadline through February 2028</p>
         </div>
       </div>
 
@@ -202,12 +202,15 @@ export default function ComplianceCalendar() {
           <p className="text-xs font-semibold text-neutral-500 uppercase tracking-wider mb-2">Full calendar</p>
           {!today && (
             <p className="text-2xs text-neutral-500 mb-2">
-              Showing the full 2026/27 calendar. With JavaScript on, deadlines that have already passed are hidden.
+              Showing the full calendar from March 2026 to February 2028. With JavaScript on, deadlines that have already passed are hidden.
             </p>
           )}
           {today && hiddenPassed > 0 && (
             <p className="text-2xs text-neutral-500 mb-2">{hiddenPassed} earlier deadline{hiddenPassed === 1 ? "" : "s"} already passed and hidden.</p>
           )}
+          <p className="text-2xs text-neutral-500 mb-2">
+            Dates marked indicative are modelled on SARS&apos;s prior-year notices and are confirmed when SARS publishes its 2027 notice.
+          </p>
           <div className="space-y-5 max-h-[520px] overflow-y-auto pr-1" data-testid="calendar-list">
             {[...grouped.entries()].map(([monthKey, items]) => (
               <div key={monthKey}>
@@ -221,6 +224,7 @@ export default function ComplianceCalendar() {
                       <li
                         key={d.id}
                         data-deadline-id={d.ruleId}
+                        data-deadline-title={d.title}
                         data-date={d.date}
                         className="flex gap-3 items-start border border-neutral-100 rounded-lg p-3"
                       >
