@@ -23,6 +23,7 @@ const SERVICE_ARTICLE_MAP: Record<string, string[]> = {
   "company-secretarial":         ["registering-a-company-cipc-guide", "tax-clearance-certificate-south-africa"],
   "business-permit-support":     ["registering-a-company-cipc-guide", "dtic-business-visa-waiver-factual-findings-report"],
   "import-export-license":       [],
+  "trust-services":              ["sars-tax-season-2026-filing-guide", "sars-penalties-objections-appeals"],
 };
 
 // ICP targeting: who each service is (and isn't) for
@@ -117,6 +118,18 @@ const SERVICE_WHO_FOR: Record<string, { for: string[]; notFor: string[] }> = {
       "Businesses that exclusively buy and sell within South Africa with no cross-border activity",
     ],
   },
+  "trust-services": {
+    for: [
+      "Trustees of family, inter vivos, or testamentary trusts with an annual income tax return to file",
+      "Trusts holding property, investments, or a family business",
+      "Trusts that need annual financial statements for beneficiaries, funders, or SARS",
+      "Trustees who want the trust's tax and accounting records kept current",
+    ],
+    notFor: [
+      "Individuals who only need a personal ITR12 return and do not administer a trust",
+      "Trusts with an in-house accountant already preparing and filing their returns",
+    ],
+  },
 };
 
 const ICON_MAP: Record<string, React.ElementType> = {
@@ -133,6 +146,7 @@ const SERVICE_HERO_IMAGES: Record<string, string> = {
   "company-secretarial":         "/photos/services/company-sec.jpg",
   "business-permit-support":     "/photos/services/permit-support.jpg",
   "import-export-license":       "/photos/services/import-export-hero.jpg",
+  "trust-services":              "/photos/blog/financial-documents-calculator.jpg",
 };
 
 // Content section images — drop matching file in public/photos/services/ to override
@@ -145,6 +159,7 @@ const SERVICE_CONTENT_IMAGES: Record<string, { src: string; alt: string }> = {
   "company-secretarial":         { src: "/photos/services/company-sec.jpg", alt: "Black South African male professional reviewing CIPC company registration documents at his desk" },
   "business-permit-support":     { src: "/photos/services/permit-support.jpg", alt: "Black South African professional preparing financial documentation for a work permit application" },
   "import-export-license":       { src: "/photos/services/import-export-content.jpg", alt: "Cargo containers at a South African port representing import and export trade" },
+  "trust-services":              { src: "/photos/blog/tax-computation-documents.jpg", alt: "Accountant preparing a trust income tax return and trust financial statements for a South African trust" },
 };
 
 const SERVICE_DETAILS: Record<string, { outcome: string; benefits: string[]; faqs: { q: string; a: string }[] }> = {
@@ -409,6 +424,43 @@ const SERVICE_DETAILS: Record<string, { outcome: string; benefits: string[]; faq
       },
     ],
   },
+  "trust-services": {
+    outcome: "You get the trust's income tax return and annual financial statements prepared together, so the figures agree, the supporting documents are in place, and your filing deadlines are met.",
+    benefits: [
+      "Trust income tax return (ITR12T) prepared from complete records",
+      "Trust annual financial statements with supporting schedules",
+      "Trust income, distributions, and beneficiary considerations reviewed",
+      "SARS submission support and confirmation of filing",
+      "Year-end reporting and related accounting support",
+      "A clear record of each trust's compliance obligations",
+    ],
+    faqs: [
+      {
+        q: "What is the difference between a trust's ITR12T and its annual financial statements?",
+        a: "The ITR12T is the trust's annual income tax return to SARS. It reports the trust's income, deductions, and distributions to beneficiaries for the tax year. The annual financial statements are the accounting records of the trust, showing its assets, liabilities, income, and expenses for the year. The tax return is filed with SARS, while the financial statements support the figures in the return and are shared with beneficiaries, funders, or other parties where needed.",
+      },
+      {
+        q: "Does every trust need to file an ITR12T?",
+        a: "A trust that earns income or has a tax obligation is generally required to file an annual income tax return. The exact requirement depends on the trust deed and its activities. We confirm the filing position for your trust before we prepare anything, so you know what applies to you.",
+      },
+      {
+        q: "Can you prepare the financial statements and the tax return together?",
+        a: "Yes. We prepare the trust annual financial statements and the ITR12T as a single engagement so the figures agree. Working from one set of records reduces errors, avoids mismatches between the statements and the return, and gives you a consistent record for the year.",
+      },
+      {
+        q: "What records does a trust need to keep?",
+        a: "Trusts should keep records of income, expenses, distributions to beneficiaries, bank statements, investment statements, and any asset purchases or disposals. Supporting documents for deductions and distributions should be retained. We review your records at the start of the engagement and give you a checklist of anything outstanding.",
+      },
+      {
+        q: "Do you guarantee that SARS will accept the return?",
+        a: "No. We prepare and submit accurate returns based on the information and records provided, but we cannot guarantee a particular outcome from SARS. If SARS raises a query or verification, we help you respond with the supporting documentation.",
+      },
+      {
+        q: "Who are trust services for?",
+        a: "They are for trustees and beneficiaries of family trusts, property-holding trusts, and other trusts that need their income tax return and financial statements prepared. If you are unsure whether your trust needs these services, book a consultation and we will confirm the position.",
+      },
+    ],
+  },
 };
 
 export async function generateStaticParams() {
@@ -624,6 +676,77 @@ export default async function ServicePage({
                         </div>
                       </div>
                     </div>
+                  </div>
+                </div>
+              )}
+
+              {/* Trust services: clearly separate ITR12T from annual financial statements */}
+              {slug === "trust-services" && (
+                <div className="pt-8 border-t border-neutral-200">
+                  <span className="section-label">Trust services in detail</span>
+                  <h2 className="section-title mt-2 mb-3">Trust income tax returns and trust annual financial statements</h2>
+                  <p className="text-sm text-neutral-600 leading-relaxed mb-6">
+                    A trust has two connected reporting duties each year: an income tax return to SARS, and annual financial statements for the trust itself. We prepare both and keep the figures aligned, so you are not reconciling two versions of the same year.
+                  </p>
+
+                  <div className="grid sm:grid-cols-2 gap-5 mb-6">
+                    <div className="card p-6">
+                      <div className="w-10 h-10 rounded-xl bg-brand-50 flex items-center justify-center mb-4">
+                        <FileText size={18} className="text-brand" />
+                      </div>
+                      <h3 className="text-base font-semibold text-neutral-900 mb-2">Trust income tax return (ITR12T)</h3>
+                      <p className="text-sm text-neutral-600 leading-relaxed mb-4">
+                        The annual return that reports the trust&apos;s income, deductions, and distributions to SARS for the tax year.
+                      </p>
+                      <ul className="space-y-2">
+                        {[
+                          "Trust income tax return preparation",
+                          "Tax information and supporting documentation",
+                          "Trust income, distributions, and beneficiary considerations",
+                          "SARS submission support",
+                          "Relevant compliance obligations reviewed",
+                        ].map((item) => (
+                          <li key={item} className="flex gap-2.5 text-sm text-neutral-700">
+                            <CheckCircle size={14} className="text-brand flex-shrink-0 mt-0.5" />
+                            {item}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+
+                    <div className="card p-6">
+                      <div className="w-10 h-10 rounded-xl bg-brand-50 flex items-center justify-center mb-4">
+                        <BookOpen size={18} className="text-brand" />
+                      </div>
+                      <h3 className="text-base font-semibold text-neutral-900 mb-2">Trust annual financial statements</h3>
+                      <p className="text-sm text-neutral-600 leading-relaxed mb-4">
+                        The accounting record of the trust&apos;s assets, liabilities, income, and expenses for the year.
+                      </p>
+                      <ul className="space-y-2">
+                        {[
+                          "Preparation of trust annual financial statements",
+                          "Financial record review",
+                          "Supporting schedules",
+                          "Year-end reporting",
+                          "Related accounting support",
+                        ].map((item) => (
+                          <li key={item} className="flex gap-2.5 text-sm text-neutral-700">
+                            <CheckCircle size={14} className="text-brand flex-shrink-0 mt-0.5" />
+                            {item}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div className="p-5 bg-brand-50 rounded-lg border-l-4 border-brand">
+                    <h3 className="text-sm font-semibold text-neutral-900 mb-2">How the two fit together</h3>
+                    <p className="text-sm text-neutral-600 leading-relaxed mb-3">
+                      The financial statements give you the accounting picture of the trust. The ITR12T is the tax return built from that picture. Preparing them together keeps the numbers consistent and makes it easier to respond to SARS queries.
+                    </p>
+                    <p className="text-sm text-neutral-600 leading-relaxed">
+                      Related services: <Link href="/services/tax-services" className="text-brand font-medium hover:underline">tax services</Link>, <Link href="/services/annual-financial-statements" className="text-brand font-medium hover:underline">annual financial statements</Link>, and <Link href="/services/bookkeeping" className="text-brand font-medium hover:underline">bookkeeping</Link>. Not sure what your trust needs? <Link href="/contact" className="text-brand font-medium hover:underline">Book a consultation</Link>.
+                    </p>
                   </div>
                 </div>
               )}
