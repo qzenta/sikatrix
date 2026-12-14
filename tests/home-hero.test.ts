@@ -60,4 +60,10 @@ describe("Cycle 4 home hero", () => {
     expect(source).toContain("min-w-0");
     expect(source).toContain('sizes="(max-width: 1024px) 100vw, 42vw"');
   });
+
+  it("reserves the tallest slide's text height on mobile to avoid layout shift", () => {
+    expect(source).toContain("min-h-[92px] text-sm");
+    expect(source).toContain("sm:min-h-[72px] sm:text-base md:min-h-[56px] lg:min-h-[72px]");
+    expect(source).toContain("min-h-[66px] flex-wrap gap-x-5 gap-y-1.5 sm:min-h-[40px]");
+  });
 });
