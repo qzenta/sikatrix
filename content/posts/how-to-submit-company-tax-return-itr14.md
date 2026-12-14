@@ -15,7 +15,8 @@ author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
 publishDate: "2025-04-22"
-readTime: "8 min read"
+updatedDate: "2026-12-14"
+readTime: "9 min read"
 featured: false
 topicCluster: "sars"
 relatedServices:
@@ -33,6 +34,26 @@ newsletterSegment: "sars"
 ---
 
 The ITR14 is the Income Tax Return for Companies: the annual return a private company, close corporation, or other juristic person submits to SARS to declare its taxable income and calculate the corporate tax it owes. Getting it right requires accurate financial statements, a proper tax computation, and a clear understanding of the deductions and allowances available to your business. Filing late, filing incomplete, or filing with errors are three of the fastest routes to a SARS audit.
+
+## What Changed from 7 December 2026
+
+SARS updated the ITR14 and its assessment system on 7 December 2026. The changes bring the return in line with recent amendments to the Income Tax Act and add new checks before a return can be filed. Here is what changed:
+
+**Donations and assessed losses:** SARS has clarified the order in which qualifying donation deductions and the assessed-loss limitation are applied when taxable income is calculated. SARS's own assessment calculation now follows the same order, so your tax computation should follow it too. The same update covers transfers to policyholder funds, which concerns insurers.
+
+**Section 24JB dividends:** New fields and validations deal with dividends linked to hedging instruments that are measured at fair value in the financial statements.
+
+**Sections 8F and 8FA (hybrid debt and FLAC instruments):** The wording of the existing fields has changed, and a new validation question stops qualifying FLAC instruments from being added back by mistake.
+
+**Section 12V (electric and hydrogen vehicles):** New disclosure fields in the Tax Computation section allow the section 12V deduction to be claimed. This incentive is for companies that invest in assets used to produce electric or hydrogen-powered vehicles in South Africa. SARS also asks for additional supporting information, and a validation checks that the full incentive is claimed.
+
+**Controlled foreign companies and exit charges:** The IT10B schedule is now part of the ITR14. If your company has to complete it, you capture the information directly on the ITR14 instead of attaching the IT10B as a supporting document.
+
+**Section 42 asset-for-share transactions:** A new validation question deals with asset-for-share transactions that involve listed shares.
+
+**Who is affected:** For most owner-managed companies, the change that matters is the donation and assessed-loss calculation. If your company has an assessed loss brought forward or made donations during the year, check that your computation follows SARS's updated order before you file. The hedging, hybrid debt, controlled foreign company and listed-share changes mainly affect larger groups and companies with foreign subsidiaries, and the section 12V fields only affect vehicle manufacturers. SARS has updated its ITR14 guides (IT-GEN-04-G01 and IT-ELEC-03-G01) to match.
+
+If your company has an assessed loss, makes donations or has foreign subsidiaries, [contact us](/contact) and we will check your tax computation against the updated ITR14 before you file.
 
 ## What is the ITR14?
 
@@ -101,6 +122,7 @@ Sikatrix Business Accountants prepares and submits ITR14 returns for all our cor
 ## References & Further Reading
 
 - [SARS: Corporate Income Tax (CIT)](https://www.sars.gov.za/types-of-tax/corporate-income-tax/) — SARS guide to company tax, ITR14 returns, and payment deadlines
+- [SARS: Corporate Income Tax filing season enhancements](https://www.sars.gov.za/latest-news/corporate-income-tax-filing-season-enhancements/): SARS notice of the ITR14 changes effective 7 December 2026
 - [SARS: eFiling Portal](https://www.sars.gov.za/efilehome/) — Submit your ITR14 company tax return online
 - [SARS: Tax Rates for Companies](https://www.sars.gov.za/tax-rates/income-tax/corporate/) — Current corporate income tax rate (27%) and applicable rules
 - [CIPC: Annual Returns](https://www.cipc.co.za/index.php/manage-your-business/annual-returns/) — Companies must also file annual returns with CIPC separately from SARS
