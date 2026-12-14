@@ -152,10 +152,10 @@ export default function Hero() {
                 <h1 className="mt-2 max-w-2xl min-h-[72px] text-3xl font-bold leading-tight text-white text-balance sm:min-h-[84px] sm:text-4xl lg:min-h-[96px] lg:text-5xl">
                   {slide.heading} <span className="text-accent-light">{slide.highlight}</span>
                 </h1>
-                <p className="mt-3 max-w-xl min-h-[72px] text-sm leading-relaxed text-brand-100 sm:text-base md:min-h-[56px] lg:min-h-[72px]">
+                <p className="mt-3 max-w-xl min-h-[92px] text-sm leading-relaxed text-brand-100 sm:min-h-[72px] sm:text-base md:min-h-[56px] lg:min-h-[72px]">
                   {slide.body}
                 </p>
-                <ul className="mt-4 flex min-h-[40px] flex-wrap gap-x-5 gap-y-1.5">
+                <ul className="mt-4 flex min-h-[66px] flex-wrap gap-x-5 gap-y-1.5 sm:min-h-[40px]">
                   {slide.points.map((point) => (
                     <li key={point} className="flex items-center gap-1.5 text-sm text-brand-100">
                       <CheckCircle size={13} className="flex-shrink-0 text-accent-light" aria-hidden="true" />
