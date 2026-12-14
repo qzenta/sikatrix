@@ -45,7 +45,7 @@ const INDUSTRY_DATA: Record<string, IndustryDetail> = {
     heroSubtitle: "Whether you're a sole proprietor or running a 50-person operation, we handle your compliance, books, and tax so you can focus on growth.",
     bgImage: "/photos/industries/smes.jpg",
     contentImage: "/photos/industries/smes.jpg",
-    contentImageAlt: "Black South African male business owner reviewing financial reports with his accountant",
+    contentImageAlt: "Two smiling Black women looking at a smartphone beside a market stall with leafy green vegetables",
     outcome: "Within 30 days of onboarding, you'll have clean, current books, a monthly management account schedule, and full visibility into your tax position. No surprises at year-end.",
     highlight: "We grow with you — from a sole proprietor startup to a 50-person team.",
     services: [
@@ -80,7 +80,7 @@ const INDUSTRY_DATA: Record<string, IndustryDetail> = {
     heroSubtitle: "We handle the admin so you can focus on building your business. Company registration, SARS setup, and clean books from the moment you open.",
     bgImage: "/photos/industries/startups.jpg",
     contentImage: "/photos/industries/startups.jpg",
-    contentImageAlt: "Young Black South African male entrepreneur working on his laptop to launch his new business",
+    contentImageAlt: "A Black man leaning over to point at a computer monitor while a Black woman with headphones around her neck sits at the desk",
     outcome: "By the end of your first month with us, your company is registered, SARS profiles are active, your cloud accounting is set up, and you have a compliance calendar so you never miss a deadline.",
     highlight: "Get your compliance right from day one. We've helped 40+ startups launch cleanly.",
     services: [
@@ -115,7 +115,7 @@ const INDUSTRY_DATA: Record<string, IndustryDetail> = {
     heroSubtitle: "We understand the unique billing environment, professional body requirements, and compliance obligations of private healthcare in South Africa.",
     bgImage: "/photos/industries/medical.jpg",
     contentImage: "/photos/industries/medical.jpg",
-    contentImageAlt: "Black South African medical professional discussing patient care and practice finances",
+    contentImageAlt: "Two Black medical professionals in scrubs with stethoscopes examining an X-ray beside a laptop",
     outcome: "You'll have monthly reconciled revenue accounts, compliant payroll for clinical and administrative staff, and zero outstanding SARS obligations. Your practice runs. We handle the numbers.",
     highlight: "We understand the unique billing and compliance environment of private healthcare.",
     services: [
@@ -150,7 +150,7 @@ const INDUSTRY_DATA: Record<string, IndustryDetail> = {
     heroSubtitle: "Trust accounts and LSSA compliance records have to be right. We handle both so your practice stays in good standing.",
     bgImage: "/photos/industries/legal.jpg",
     contentImage: "/photos/industries/legal.jpg",
-    contentImageAlt: "Black South African male attorney reviewing legal documents and compliance records at his desk",
+    contentImageAlt: "A grey-haired man in a grey suit and striped tie at a desk with a laptop, holding his glasses and looking aside",
     outcome: "Your trust account reconciles to the cent every month. LSSA compliance records are in order. And your personal and practice tax returns are filed on time, every time.",
     highlight: "Trust account compliance is your professional reputation. We reconcile it exactly.",
     services: [
@@ -185,7 +185,7 @@ const INDUSTRY_DATA: Record<string, IndustryDetail> = {
     heroSubtitle: "Property tax in South Africa has real complexity. We find every deduction you qualify for and structure your portfolio properly.",
     bgImage: "/photos/industries/property.jpg",
     contentImage: "/photos/industries/property.jpg",
-    contentImageAlt: "Black South African male property investor consulting with an accountant about rental income and tax planning",
+    contentImageAlt: "A hand holding a set of keys with a house-shaped key ring against a cloudy sky",
     outcome: "After working with us, your rental income is correctly declared, every allowable deduction is claimed, and your provisional tax instalments are based on accurate projections. No overpayments, no penalties.",
     highlight: "Property tax has real complexity. We find every deduction you qualify for and file it properly.",
     services: [
@@ -255,7 +255,7 @@ const INDUSTRY_DATA: Record<string, IndustryDetail> = {
     heroSubtitle: "Private schools have specific accounting requirements: fee income cycles, bursaries, tuck shop operations, and layered payroll. We handle all of it.",
     bgImage: "/photos/industries/private-schools-hero.jpg",
     contentImage: "/photos/industries/private-schools-content.jpg",
-    contentImageAlt: "Diverse South African private school students learning in a well-equipped classroom",
+    contentImageAlt: "A person with a backpack seen from behind walking down a library aisle lined with bookshelves",
     outcome: "Your school fee income is correctly accounted for, staff payroll is accurate and SARS-compliant, and your AFS meets the standards required by your governing body and the Department of Education.",
     highlight: "School fee cycles, term payroll, and SARS compliance — we handle the full picture.",
     services: [
@@ -291,7 +291,7 @@ const INDUSTRY_DATA: Record<string, IndustryDetail> = {
     bgImage: "/photos/industries/architecture-engineering-hero-v2.jpg",
     bgPosition: "50% 30%",
     contentImage: "/photos/industries/architecture-engineering-content.jpg",
-    contentImageAlt: "A person with glasses seen from above at a white desk, typing on a laptop that shows charts, with a calculator, printed documents, a notebook and a cup of coffee",
+    contentImageAlt: "A person with glasses seen from above at a white desk, typing on a laptop beside a calculator, papers and a notebook",
     outcome: "Your project costs are tracked correctly, WIP is accounted for on every active contract, and you receive a clear monthly picture of which projects are profitable and which need attention.",
     highlight: "We track project profitability and keep your practice financially healthy.",
     services: [

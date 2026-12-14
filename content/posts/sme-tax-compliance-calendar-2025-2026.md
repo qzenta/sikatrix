@@ -13,7 +13,7 @@ tags:
   - payroll
   - CIPC
 featuredImage: "/photos/blog/tax-compliance-calendar-review.jpg"
-featuredImageAlt: "Black South African accountant reviewing tax compliance calendar and SARS deadlines"
+featuredImageAlt: "A Black man in a dark suit and tie writing on papers at a wooden table, with a laptop and a calculator"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"

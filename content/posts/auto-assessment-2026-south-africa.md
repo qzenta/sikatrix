@@ -11,7 +11,7 @@ tags:
   - eFiling
   - business owners
 featuredImage: "/photos/blog/sars-tax-documents-review.jpg"
-featuredImageAlt: "South African Black male business owner reviewing SARS tax documents at his desk"
+featuredImageAlt: "Printed tax forms with three coin stacks spelling TAX and a pencil on a desk"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
@@ -80,7 +80,7 @@ Even taxpayers who receive an auto assessment can find themselves in difficulty 
 
 As the taxpayer, you remain legally responsible for the accuracy of your return. An incorrect auto assessment that you accepted is still your liability if SARS audits you later.
 
-[img]/photos/blog/efiling-tax-return.jpg|Tax practitioner reviewing SARS ITR12 return with a South African business client|Business owners and provisional taxpayers must file manually from 13 July 2026
+[img]/photos/blog/signing-registration-documents.jpg|A person signing a document with a pen on a dark desk|Business owners and provisional taxpayers must file manually from 13 July 2026
 
 ## What to Do If You Are a Business Owner
 

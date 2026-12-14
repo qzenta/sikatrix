@@ -9,8 +9,8 @@ tags:
   - eFiling
   - company-tax
   - SARS
-featuredImage: "/photos/blog/efiling-tax-return.jpg"
-featuredImageAlt: "South African male accountant reviewing company tax return documents on eFiling"
+featuredImage: "/photos/blog/signing-registration-documents.jpg"
+featuredImageAlt: "A person signing a document with a pen on a dark desk"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
@@ -73,7 +73,7 @@ Note that provisional tax payments (IRP6) are due before the final ITR14. The fi
 
 Prepare the following before opening the ITR14 on eFiling: your Annual Financial Statements (signed and finalised for the financial year), a tax computation showing the move from accounting profit to taxable income, a fixed asset register (for Section 12C, 11(e), or 12E wear-and-tear allowance claims), schedules for any assessed losses brought forward from prior years, details of any dividends received or paid, and records of any controlled foreign company (CFC) interests if applicable. The ITR14 cannot be accurately completed from bank statements alone. You need finalised, IFRS-compliant financial statements.
 
-[img]/photos/blog/tax-computation-documents.jpg|Accountant working through financial documents and a tax computation on a desk|Your signed Annual Financial Statements and a formal tax computation are the two non-negotiable inputs for an accurate ITR14
+[img]/photos/blog/tax-computation-documents.jpg|A hand writing in a squared notebook with a tick-box checklist|Your signed Annual Financial Statements and a formal tax computation are the two non-negotiable inputs for an accurate ITR14
 
 ## Step 1: Access the ITR14 on eFiling
 

@@ -9,7 +9,7 @@ tags:
   - tax-planning
   - SME
 featuredImage: "/photos/blog/provisional-tax-review.jpg"
-featuredImageAlt: "Black South African male professional reviewing provisional tax obligations"
+featuredImageAlt: "A Black man in a navy blazer standing in a modern office corridor, one hand on his jacket"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
@@ -48,7 +48,7 @@ Employed individuals who only earn a salary don't need to register, as their emp
 
 There's also an optional third period (September) that allows you to top up if you've underpaid, which can help avoid interest charges.
 
-[img]/photos/blog/tax-deadline-calendar.jpg|A calendar open on a desk beside a laptop, marking SARS provisional tax deadlines|Mark 31 August and 28 February in your calendar every year. These are the two IRP6 deadlines that cannot move
+[img]/photos/blog/tax-deadline-calendar.jpg|Open desk planner showing a November calendar page with a cup of coffee on top|Mark 31 August and 28 February in your calendar every year. These are the two IRP6 deadlines that cannot move
 
 ## How to Calculate Your Provisional Tax Estimate
 

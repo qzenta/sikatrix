@@ -9,8 +9,8 @@ tags:
   - SME
   - smallbusiness
   - financialstatements
-featuredImage: "/photos/blog/bookkeeping-review-meeting.jpg"
-featuredImageAlt: "South African male business owner reviewing bookkeeping records with his accountant"
+featuredImage: "/photos/blog/hr-payroll-laptop-review.jpg"
+featuredImageAlt: "Overhead view of hands pointing at printed pie charts and papers, with a phone and a cup of coffee nearby"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"

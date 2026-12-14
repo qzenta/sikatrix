@@ -6,8 +6,8 @@ category: "SME Growth"
 tags:
   - sme
   - compliance
-featuredImage: "/photos/blog/bee-compliance-meeting.jpg"
-featuredImageAlt: "Diverse South African business team in a meeting room discussing compliance requirements"
+featuredImage: "/photos/blog/bee-compliance-meeting-v2.jpg"
+featuredImageAlt: "People seated along a long conference table with laptops in a bright meeting room with large windows"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"

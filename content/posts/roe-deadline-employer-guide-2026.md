@@ -11,7 +11,7 @@ tags:
   - employers
   - compensationfund
 featuredImage: "/photos/blog/hr-payroll-laptop-review.jpg"
-featuredImageAlt: "South African Black male employer reviewing COIDA compliance paperwork at his office desk"
+featuredImageAlt: "Overhead view of hands pointing at printed pie charts and papers, with a phone and a cup of coffee nearby"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
@@ -73,7 +73,7 @@ Exclude from the figure:
 
 Getting this figure right matters. Overstating it inflates your assessment. Understating it creates a discrepancy the Fund can later correct, with penalties.
 
-[img]/photos/blog/payroll-tax-tables-review.jpg|Black South African HR professional reviewing payroll records on a laptop in a Johannesburg office|Your ROE earnings figure comes directly from your payroll records for the period 1 March to 28 or 29 February
+[img]/photos/blog/tax-computation-documents.jpg|A hand writing in a squared notebook with a tick-box checklist|Your ROE earnings figure comes directly from your payroll records for the period 1 March to 28 or 29 February
 
 ## How to Submit the ROE
 

@@ -7,7 +7,7 @@ tags:
   - compliance
   - sme
 featuredImage: "/photos/blog/financial-documents-calculator.jpg"
-featuredImageAlt: "Financial documents and calculator on a desk representing annual financial statement preparation"
+featuredImageAlt: "Hands holding printed tax forms beside a pen and a phone showing a calculator"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"

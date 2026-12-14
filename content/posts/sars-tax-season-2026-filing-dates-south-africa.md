@@ -11,7 +11,7 @@ tags:
   - auto assessment
   - filing dates
 featuredImage: "/photos/blog/sars-tax-documents-review.jpg"
-featuredImageAlt: "South African Black male business owner reviewing SARS tax documents at his desk"
+featuredImageAlt: "Printed tax forms with three coin stacks spelling TAX and a pencil on a desk"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
@@ -69,7 +69,7 @@ If you are registered as a provisional taxpayer, Tax Season is only one part of 
 
 Your annual ITR12 is submitted separately during Tax Season and reconciles what you actually earned against your provisional estimates. Getting the estimates right reduces the risk of underpayment penalties and top-up payments at year-end.
 
-[img]/photos/blog/efiling-client-assistance.jpg|Black South African accountant helping a business client with SARS eFiling submission|Provisional taxpayers must manage both their ITR12 and their IRP6 estimates across Tax Season
+[img]/photos/blog/tax-deadline-calendar.jpg|Open desk planner showing a November calendar page with a cup of coffee on top|Provisional taxpayers must manage both their ITR12 and their IRP6 estimates across Tax Season
 
 ## Auto Assessments Are Not Always Correct
 

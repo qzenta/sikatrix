@@ -11,7 +11,7 @@ tags:
   - reconciliation
   - IRP5
 featuredImage: "/photos/blog/professional-reviewing-documents.jpg"
-featuredImageAlt: "Black South African payroll professional reviewing annual EMP501 reconciliation documents at a Johannesburg office"
+featuredImageAlt: "A hand holding out a pen and a sheet of paper to a person with clasped hands across a table"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
@@ -56,7 +56,7 @@ Most EMP501 problems trace back to a small number of recurring causes:
 
 None of these are exotic. They are the ordinary noise of running payroll across a year, and they accumulate quietly until the reconciliation forces them into the open.
 
-[img]/photos/blog/payroll-compliance-discussion.jpg|African SME business owner discussing payroll compliance with an accountant in a modern Johannesburg office setting|Reconciliation errors caught before submission are corrections. Errors identified by SARS after submission become queries, assessments, and in some cases penalties
+[img]/photos/blog/payroll-compliance-discussion.jpg|A group of people around a wooden table with laptops, coffee cups and papers, talking in a bright office|Reconciliation errors caught before submission are corrections. Errors identified by SARS after submission become queries, assessments, and in some cases penalties
 
 ## What SARS Does With Your EMP501
 

@@ -8,10 +8,21 @@ const LOCATION_IMAGES: Record<string, string> = {
   johannesburg:  "/photos/locations/johannesburg-highlight.jpg",
   sandton:       "/photos/blog/tax-compliance-calendar-review.jpg",
   randburg:      "/photos/locations/randburg-highlight.jpg",
-  vereeniging:   "/photos/blog/hr-compliance-review.jpg",
+  vereeniging:   "/photos/blog/signing-registration-documents.jpg",
   germiston:     "/photos/locations/germiston-highlight.jpg",
-  boksburg:      "/photos/blog/bookkeeping-review-meeting.jpg",
+  boksburg:      "/photos/blog/tax-computation-documents.jpg",
   midrand:       "/photos/blog/sars-section-210-review.jpg",
+};
+
+const LOCATION_IMAGE_ALTS: Record<string, string> = {
+  alberton:      "A Black man in a navy blazer standing in a modern office corridor, one hand on his jacket",
+  johannesburg:  "One person handing a sheet of paper to another across a bright table",
+  sandton:       "A Black man in a dark suit and tie writing on papers at a wooden table, with a laptop and a calculator",
+  randburg:      "Overhead view of several hands stacked together over a wooden table with charts, a notebook and a laptop",
+  vereeniging:   "A person signing a document with a pen on a dark desk",
+  germiston:     "Overhead view of hands pointing at a printed chart on a wooden table with a tablet and a cup of coffee",
+  boksburg:      "A hand writing in a squared notebook with a tick-box checklist",
+  midrand:       "A Black man in black clothing standing behind a wooden desk with a laptop in a bright white room",
 };
 
 export default function LocationHighlights() {
@@ -40,7 +51,7 @@ export default function LocationHighlights() {
                 <div className="relative h-32 overflow-hidden bg-brand-50">
                   <Image
                     src={LOCATION_IMAGES[loc.slug]}
-                    alt={`Professional accounting services in ${loc.name}`}
+                    alt={LOCATION_IMAGE_ALTS[loc.slug] ?? ""}
                     fill
                     className="object-cover group-hover:scale-105 transition-transform duration-300"
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"

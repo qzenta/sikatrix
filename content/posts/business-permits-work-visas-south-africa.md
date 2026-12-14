@@ -11,7 +11,7 @@ tags:
   - SARS
   - CIPC
 featuredImage: "/photos/blog/professional-reviewing-documents.jpg"
-featuredImageAlt: "Professional reviewing official documents at a desk in a South African office"
+featuredImageAlt: "A hand holding out a pen and a sheet of paper to a person with clasped hands across a table"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"

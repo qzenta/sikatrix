@@ -67,7 +67,7 @@ export default async function CategoryPage({
           { label: "Resources", href: "/resources" },
           { label: cluster.label },
         ]}
-        bgImage="/photos/blog/efiling-tax-return.jpg"
+        bgImage="/photos/blog/workplace-safety-review.jpg"
       />
 
       <section className="py-16 md:py-20 bg-neutral-50 border-t-[3px] border-neutral-200">

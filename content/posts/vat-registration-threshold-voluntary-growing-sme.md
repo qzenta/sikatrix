@@ -10,7 +10,7 @@ tags:
   - SARS
   - taxplanning
 featuredImage: "/photos/blog/vat-registration-consultation.jpg"
-featuredImageAlt: "South African business owner discussing VAT registration requirements with a tax professional"
+featuredImageAlt: "Four young people at a wooden table with coffee cups, a tablet and a laptop"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"

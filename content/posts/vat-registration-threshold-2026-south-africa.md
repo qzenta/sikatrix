@@ -11,7 +11,7 @@ tags:
   - compliance
   - SME
 featuredImage: "/photos/blog/vat-documents-review.jpg"
-featuredImageAlt: "South African Black male accountant reviewing VAT documents and financial records in an office"
+featuredImageAlt: "Four young people at a wooden table with coffee cups, a tablet and a laptop"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
@@ -61,7 +61,7 @@ If your turnover was approaching the old R1 million threshold (the limit before 
 
 Nothing changes for you. You remain compulsorily registered and your VAT201 obligations continue as before.
 
-[img]/photos/blog/vat-threshold-tablet-review.jpg|Black South African entrepreneur reviewing business tax documents on a tablet|The VAT threshold change affects businesses in different ways depending on where your turnover sits
+[img]/photos/blog/vat-threshold-tablet-review.jpg|A woman with curly hair and glasses tearing a sheet of paper in front of her|The VAT threshold change affects businesses in different ways depending on where your turnover sits
 
 ## Turnover Tax: A New Option for Some Businesses
 

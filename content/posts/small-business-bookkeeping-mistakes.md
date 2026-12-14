@@ -9,8 +9,8 @@ tags:
   - SME
   - accounting
   - VAT
-featuredImage: "/photos/blog/bookkeeping-review-meeting.jpg"
-featuredImageAlt: "South African male business owner reviewing bookkeeping records with his accountant"
+featuredImage: "/photos/blog/hr-payroll-laptop-review.jpg"
+featuredImageAlt: "Overhead view of hands pointing at printed pie charts and papers, with a phone and a cup of coffee nearby"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
@@ -60,7 +60,7 @@ Many small businesses don't track what's owed to them. Invoices go unreconciled,
 
 **Fix:** Run an aged debtors report monthly and follow up on anything over 30 days.
 
-[img]/photos/blog/accountant-charts-laptop.jpg|Accountant reviewing financial data on a laptop with charts visible|Cloud accounting software automates bank reconciliation and flags anomalies before they become costly errors
+[img]/photos/blog/accountant-charts-laptop.jpg|Laptop on a desk showing a dashboard with an area chart, bar charts and a doughnut chart|Cloud accounting software automates bank reconciliation and flags anomalies before they become costly errors
 
 ## 5. Misclassifying Expenses
 

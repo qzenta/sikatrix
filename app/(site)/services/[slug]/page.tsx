@@ -139,7 +139,7 @@ const ICON_MAP: Record<string, React.ElementType> = {
 // Hero backgrounds — swap to local file once dropped in public/photos/services/
 const SERVICE_HERO_IMAGES: Record<string, string> = {
   "annual-financial-statements": "/photos/blog/tax-compliance-calendar-review.jpg",
-  "tax-services":                "/photos/blog/efiling-tax-return.jpg",
+  "tax-services":                "/photos/blog/tax-deadline-calendar.jpg",
   "bookkeeping":                 "/photos/services/bookkeeping.jpg",
   "payroll":                     "/photos/services/payroll-hero.jpg",
   "cloud-accounting":            "/photos/services/cloud-accounting-hero.jpg",
@@ -158,15 +158,15 @@ const SERVICE_HERO_POSITIONS: Record<string, string> = {
 
 // Content section images — drop matching file in public/photos/services/ to override
 const SERVICE_CONTENT_IMAGES: Record<string, { src: string; alt: string; position?: string }> = {
-  "annual-financial-statements": { src: "/photos/blog/bookkeeping-review-meeting.jpg", alt: "Black South African accountant preparing annual financial statements at his desk" },
-  "tax-services":                { src: "/photos/blog/sars-tax-documents-review.jpg", alt: "Tax practitioner reviewing SARS returns on a laptop with documents" },
-  "bookkeeping":                 { src: "/photos/services/bookkeeping.jpg", alt: "Black South African male bookkeeper reviewing accounts and financial records on his desk" },
+  "annual-financial-statements": { src: "/photos/blog/hr-payroll-laptop-review.jpg", alt: "Overhead view of hands pointing at printed pie charts and papers, with a phone and a cup of coffee nearby" },
+  "tax-services":                { src: "/photos/blog/sars-tax-documents-review.jpg", alt: "Printed tax forms with three coin stacks spelling TAX and a pencil on a desk" },
+  "bookkeeping":                 { src: "/photos/services/bookkeeping.jpg", alt: "A Black man with glasses in a checked shirt sitting at a desk holding a printed page with pie charts" },
   "payroll":                     { src: "/photos/services/payroll-hero.jpg", alt: "Black woman with braided hair working on a laptop at a desk beside a window", position: "center 30%" },
-  "cloud-accounting":            { src: "/photos/services/cloud-accounting-content.jpg", alt: "Business owner accessing real-time financial data on cloud accounting software" },
-  "company-secretarial":         { src: "/photos/services/company-sec.jpg", alt: "Black South African male professional reviewing CIPC company registration documents at his desk" },
-  "business-permit-support":     { src: "/photos/services/permit-support.jpg", alt: "Black South African professional preparing financial documentation for a work permit application" },
-  "import-export-license":       { src: "/photos/services/import-export-content.jpg", alt: "Cargo containers at a South African port representing import and export trade" },
-  "trust-services":              { src: "/photos/blog/tax-computation-documents.jpg", alt: "Accountant preparing a trust income tax return and trust financial statements for a South African trust" },
+  "cloud-accounting":            { src: "/photos/services/cloud-accounting-content.jpg", alt: "A bearded man in a beanie and glasses looking at a large monitor filled with lines of terminal text" },
+  "company-secretarial":         { src: "/photos/services/company-sec.jpg", alt: "A Black man in a blue blazer working at a laptop, with a woman and large monitors behind him in an industrial control room" },
+  "business-permit-support":     { src: "/photos/services/permit-support.jpg", alt: "A visa application form on a clipboard beside a passport, a calculator and a spiral notebook" },
+  "import-export-license":       { src: "/photos/services/import-export-content.jpg", alt: "Aerial view of a container port with stacks of colourful shipping containers beside the water" },
+  "trust-services":              { src: "/photos/blog/tax-computation-documents.jpg", alt: "A hand writing in a squared notebook with a tick-box checklist" },
 };
 
 const SERVICE_DETAILS: Record<string, { outcome: string; benefits: string[]; faqs: { q: string; a: string }[] }> = {
