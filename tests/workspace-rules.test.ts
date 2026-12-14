@@ -240,6 +240,19 @@ describe("clients filters", () => {
     expect(filterClients(cs, { filter: "missing-reg" }).map((c) => c.name)).toEqual(["Alpha"]); // Individual exempt
     expect(filterClients(cs, { filter: "all", q: " HOLD " }).map((c) => c.name)).toEqual(["Gamma Holdings"]);
   });
+  it("treats a null or blank status as its own 'Not set' value, never dropping the row", () => {
+    const unset = [
+      client({ name: "Null Status", status: null }),
+      client({ name: "Blank Status", status: "   " }),
+      client({ name: "Active One", status: "Active" }),
+      client({ name: "Prospect One", status: "Prospect" }),
+    ];
+    expect(filterClients(unset, { filter: "not-set" }).map((c) => c.name)).toEqual(["Blank Status", "Null Status"]);
+    const s = summarize(unset, [], TODAY);
+    expect(s).toMatchObject({ activeClients: 1, prospects: 1, statusNotSet: 2 });
+    // Every client is counted in exactly one status bucket, so none can silently drop out.
+    expect(s.activeClients + s.prospects + s.statusNotSet).toBe(unset.length);
+  });
 });
 
 describe("engagements and summary", () => {

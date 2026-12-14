@@ -9,6 +9,12 @@ export type AccessConfig = {
   aud: string; // Access application AUD tag
 };
 
+/** The only host the staff workspace is served on. */
+export const WORKSPACE_HOST = "staff.sikatrix.com";
+
+/** Named staff identities allowed into the workspace (defence in depth; Access also enforces this). */
+export const WORKSPACE_ALLOWED_EMAILS = ["daniel@sikatrix.com", "bernice@sikatrix.com"] as const;
+
 export type VerifyOptions = {
   config: AccessConfig;
   getKeys: (forceRefresh: boolean) => Promise<AccessJwk[]>;
@@ -30,6 +36,23 @@ export function normaliseTeamDomain(raw: string | undefined): string | null {
   if (!raw) return null;
   const host = raw.trim().replace(/^https?:\/\//i, "").replace(/\/+$/, "");
   return /^[a-z0-9.-]+$/i.test(host) && host.includes(".") ? host.toLowerCase() : null;
+}
+
+/** Lowercase host without port or trailing dot; null when absent. */
+export function normaliseHost(raw: string | null | undefined): string | null {
+  if (!raw) return null;
+  const host = raw.trim().toLowerCase().replace(/\.$/, "").replace(/:\d+$/, "");
+  return host || null;
+}
+
+/** True only for the exact staff host on which the workspace is published. */
+export function isWorkspaceHost(raw: string | null | undefined): boolean {
+  return normaliseHost(raw) === WORKSPACE_HOST;
+}
+
+/** True only for the named staff accounts, compared case-insensitively. */
+export function isAllowedWorkspaceEmail(email: unknown): boolean {
+  return typeof email === "string" && (WORKSPACE_ALLOWED_EMAILS as readonly string[]).includes(email.trim().toLowerCase());
 }
 
 export function readAccessConfig(env: Record<string, string | undefined>): AccessConfig | null {
@@ -159,11 +182,19 @@ export const WORKSPACE_HEADERS: Record<string, string> = {
 
 export async function gateWorkspaceRequest(
   headerToken: string | null,
+  host: string | null,
   env: Record<string, string | undefined>,
   getKeysFor: (teamDomain: string) => AccessVerifyKeys = (d) => certsGetter(d)
 ): Promise<VerifyResult> {
+  // The workspace is only served on the Access-protected staff host. Every other
+  // host (including *.vercel.app and the public apex/www) is denied here as well
+  // as at the edge, so a copied token cannot open the workspace elsewhere.
+  if (!isWorkspaceHost(host)) return { ok: false, reason: "wrong host" };
   const config = readAccessConfig(env);
   if (!config) return { ok: false, reason: "access not configured" };
-  return verifyAccessJwt(headerToken, { config, getKeys: getKeysFor(config.teamDomain) });
+  const result = await verifyAccessJwt(headerToken, { config, getKeys: getKeysFor(config.teamDomain) });
+  if (!result.ok) return result;
+  if (!isAllowedWorkspaceEmail(result.claims.email)) return { ok: false, reason: "email not allowed" };
+  return result;
 }
 type AccessVerifyKeys = (forceRefresh: boolean) => Promise<AccessJwk[]>;

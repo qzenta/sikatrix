@@ -62,6 +62,7 @@ export function hasService(c: Pick<WorkspaceClient, "services">, key: ServiceKey
 
 export const isActive = (c: Pick<WorkspaceClient, "status">) => eq(c.status, "Active");
 export const isProspect = (c: Pick<WorkspaceClient, "status">) => eq(c.status, "Prospect");
+export const isStatusNotSet = (c: Pick<WorkspaceClient, "status">) => !has(c.status);
 export const isOpenEngagement = (e: Pick<WorkspaceEngagement, "status">) => !eq(e.status, "Completed");
 
 // ---------- deadlines ----------
@@ -238,10 +239,11 @@ export function onboardingGroups(clients: WorkspaceClient[]): OnboardingGroup[] 
 }
 
 // ---------- clients view ----------
-export type ClientFilter = "all" | "active" | "service" | "missing-reg";
+export type ClientFilter = "all" | "active" | "not-set" | "service" | "missing-reg";
 export const CLIENT_FILTERS: { key: ClientFilter; label: string }[] = [
   { key: "all", label: "All Clients" },
   { key: "active", label: "Active Clients" },
+  { key: "not-set", label: "Status not set" },
   { key: "service", label: "By Service Type" },
   { key: "missing-reg", label: "Missing Reg No" },
 ];
@@ -254,6 +256,7 @@ export function filterClients(
     .filter((c) => {
       switch (opts.filter ?? "all") {
         case "active": return isActive(c);
+        case "not-set": return isStatusNotSet(c);
         case "service": return !has(opts.service) || c.services.some((s) => eq(s, opts.service!));
         case "missing-reg": return !isPersonal(c) && !has(c.regNo);
         default: return true;
@@ -283,6 +286,7 @@ export function openEngagements(engagements: WorkspaceEngagement[], clients: Wor
 export type Summary = {
   activeClients: number;
   prospects: number;
+  statusNotSet: number;
   openEngagements: number;
   deadlinesOverdueOrSoon: number;
   clientsMissingInfo: number;
@@ -293,6 +297,7 @@ export function summarize(clients: WorkspaceClient[], engagements: WorkspaceEnga
   return {
     activeClients: clients.filter(isActive).length,
     prospects: clients.filter(isProspect).length,
+    statusNotSet: clients.filter(isStatusNotSet).length,
     openEngagements: engagements.filter(isOpenEngagement).length,
     deadlinesOverdueOrSoon: deadlines.filter((d) => d.status !== "upcoming").length,
     clientsMissingInfo: missingInfoRows(clients).length,

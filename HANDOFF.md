@@ -1,5 +1,17 @@
 # HANDOFF.md
 
+## 2026-12-14 — PR B5 (SIK-GOV-2026-12-13-02) workspace security
+
+- Branch `feat/workspace-b5-security`, cut from `master` at `5859386`. No commit/push yet.
+- Status count gap closed: null/blank Status is its own "Not set" value; Summary shows a "Status not set" count; Clients has `filter=not-set` and labels blank status "Not set".
+- Security hardening (small, deliberate): workspace only on `staff.sikatrix.com`; JWT email must be `daniel@` or `bernice@sikatrix.com`; other hosts/emails get 403 even with a valid token. This is defence in depth on top of Cloudflare Access.
+- Added `npm run check` (`tsc --noEmit && vitest run && next build`) and `docs/workspace-security.md` (what is protected, how, go-live checklist).
+- Evidence: `npm run check` green — tsc clean, 13 files / 196 tests, 107/107 static pages.
+- Not done: no deploy, publication, DNS, Cloudflare Access, credential or environment change. Owner approval gates production.
+- Note: `docs/workspace/b1-setup.md` is the historical B1 doc; B5 behaviour is in `docs/workspace-security.md`.
+
+---
+
 ## 2026-12-14 — PR #61 (B4) route-group isolation
 
 - Branch `feat/workspace-b4-views`. Public routes now live in `app/(site)/` with the public chrome in `app/(site)/layout.tsx`; `app/layout.tsx` is a bare shell. `app/workspace/layout.tsx` keeps the staff area free of trackers and noindex.
