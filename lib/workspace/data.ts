@@ -152,7 +152,7 @@ function mapClient(row: Obj): WorkspaceClient {
     engagementSent: checkbox(prop(row, "Engagement Sent")),
     clientReminders: checkbox(prop(row, "Client Reminders")),
     shareCertIssued: checkbox(prop(row, "Share Cert Issued")),
-    regNo: text(prop(row, "Reg No")),
+    regNo: text(prop(row, "Reg No.", "Reg No")),
     contactName: text(prop(row, "Contact")),
     email: text(prop(row, "Email")),
     phone: text(prop(row, "Phone")),

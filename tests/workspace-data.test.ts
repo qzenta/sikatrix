@@ -49,7 +49,7 @@ const clientRow = (over: Record<string, unknown> = {}) => ({
     "Engagement Sent": check(false),
     "Client Reminders": check(true),
     "Share Cert Issued": check(false),
-    "Reg No": text("2020/123456/07"),
+    "Reg No.": text("2020/123456/07"),
     Contact: text("Jane Tester"),
     Email: { type: "email", email: "jane@acme.test" },
     Phone: { type: "phone_number", phone_number: "+27 11 000 0000" },
@@ -174,7 +174,7 @@ describe("getClients", () => {
     await getClients(reader);
     const allowed = new Set([
       "Client Name", "Entity Type", "Status", "Onboarding Stage", "FYE", "Services", "Platform", "Industry",
-      "Onboarding Date", "Welcome Sent", "Engagement Sent", "Client Reminders", "Share Cert Issued", "Reg No",
+      "Onboarding Date", "Welcome Sent", "Engagement Sent", "Client Reminders", "Share Cert Issued", "Reg No.", "Reg No",
       "Contact", "Email", "Phone", "VAT No", "Engagements Log", "Engagements",
     ]);
     for (const k of accessed) expect(allowed.has(k), `unexpected property read: ${k}`).toBe(true);
