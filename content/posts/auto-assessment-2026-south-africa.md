@@ -10,8 +10,8 @@ tags:
   - provisional tax
   - eFiling
   - business owners
-featuredImage: "/photos/blog/sars-tax-documents-review.jpg"
-featuredImageAlt: "Printed tax forms with three coin stacks spelling TAX and a pencil on a desk"
+featuredImage: "/photos/blog/hr-payroll-laptop-review.jpg"
+featuredImageAlt: "Overhead view of hands pointing at printed pie charts and papers, with a phone and a cup of coffee nearby"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"

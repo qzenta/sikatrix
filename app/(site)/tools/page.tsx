@@ -73,7 +73,7 @@ export default function ToolsPage() {
         title="Tax & Accounting Calculators"
         subtitle="Practical tools to help South African business owners understand their tax obligations, estimate costs, and stay ahead of SARS deadlines."
         crumbs={[{ label: "Tools" }]}
-        bgImage="/photos/blog/sars-tax-documents-review.jpg"
+        bgImage="/photos/blog/hr-payroll-laptop-review.jpg"
         size="md"
       />
 

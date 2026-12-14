@@ -159,7 +159,7 @@ const SERVICE_HERO_POSITIONS: Record<string, string> = {
 // Content section images — drop matching file in public/photos/services/ to override
 const SERVICE_CONTENT_IMAGES: Record<string, { src: string; alt: string; position?: string }> = {
   "annual-financial-statements": { src: "/photos/blog/hr-payroll-laptop-review.jpg", alt: "Overhead view of hands pointing at printed pie charts and papers, with a phone and a cup of coffee nearby" },
-  "tax-services":                { src: "/photos/blog/sars-tax-documents-review.jpg", alt: "Printed tax forms with three coin stacks spelling TAX and a pencil on a desk" },
+  "tax-services":                { src: "/photos/blog/signing-registration-documents.jpg", alt: "A person signing a document with a pen on a dark desk" },
   "bookkeeping":                 { src: "/photos/services/bookkeeping.jpg", alt: "A Black man with glasses in a checked shirt sitting at a desk holding a printed page with pie charts" },
   "payroll":                     { src: "/photos/services/payroll-hero.jpg", alt: "Black woman with braided hair working on a laptop at a desk beside a window", position: "center 30%" },
   "cloud-accounting":            { src: "/photos/services/cloud-accounting-content.jpg", alt: "A bearded man in a beanie and glasses looking at a large monitor filled with lines of terminal text" },

@@ -83,7 +83,7 @@ When an employee is diagnosed with an occupational disease listed under COIDA, y
 
 COIDA requires employers to maintain an accident register recording every workplace injury, regardless of severity. The register must be available for inspection by a labour inspector.
 
-[img]/photos/blog/workplace-injury-report.jpg|A woman holding a clipboard sits at a small round table across from a man with locs, seen from behind|Reporting a workplace injury within 7 days is a legal obligation under COIDA — delays result in penalty assessments and may jeopardise the employee's claim
+[img]/photos/blog/workplace-injury-report.jpg|A woman holding a clipboard sits at a small round table across from a man with locs, seen from behind|Reporting a workplace injury within 7 days is a legal obligation under COIDA: delays result in penalty assessments and may jeopardise the employee's claim
 
 ---
 

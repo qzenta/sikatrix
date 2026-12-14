@@ -230,8 +230,8 @@ Every alt in `content/posts/*.md` (featuredImageAlt and inline images), `compone
 
 | Image | What it actually shows | Used by |
 |---|---|---|
-| `/photos/blog/sars-tax-documents-review.jpg` | US Form 1040 with TAX coin blocks | posts: auto-assessment-2026-south-africa, coida-return-of-earnings-guide-south-africa, sars-tax-season-2026-filing-dates-south-africa; Tax Services service page content |
-| `/photos/blog/company-registration-meeting.jpg` | A web analytics chart, not a company registration scene | posts: registering-a-company-cipc-guide |
+| `/photos/blog/sars-tax-documents-review.jpg` | US Form 1040 with TAX coin blocks | posts: auto-assessment-2026-south-africa, coida-return-of-earnings-guide-south-africa, sars-tax-season-2026-filing-dates-south-africa; Tax Services service page content. RESOLVED: all references repointed, see Section H |
+| `/photos/blog/company-registration-meeting.jpg` | A web analytics chart, not a company registration scene | posts: registering-a-company-cipc-guide. RESOLVED: reference repointed, see Section H |
 | `/photos/blog/financial-documents-calculator.jpg` | US tax forms (withholding and estimated tax) | posts: annual-financial-statements-south-africa-guide, vat-registration-mandatory-threshold-south-africa |
 | `/photos/blog/mothers-day-gifts.jpg` | US dollar notes with a laptop and calculator, not gifts | posts: mothers-day-gifts-sars-donations-tax |
 | `/photos/blog/gift-giving-hands.jpg` | Glowing cell-like shapes on black, not gift giving | posts: mothers-day-gifts-sars-donations-tax |
@@ -285,6 +285,28 @@ Every alt in `content/posts/*.md` (featuredImageAlt and inline images), `compone
 | components/home/LocationHighlights.tsx (Boksburg card) | template | `/photos/blog/bookkeeping-review-meeting.jpg` | `/photos/blog/tax-computation-documents.jpg` | Professional accounting services in Boksburg | (see Section F) |
 
 Note: the Vereeniging and Boksburg home cards and the annual-financial-statements service content image are template references to swapped photos, so they changed under this direction (Stage 3 had marked location cards as staying as they are).
+
+### H) Final clean-up (2026-12-14)
+
+Both contradiction rows in Section F (`sars-tax-documents-review.jpg`, `company-registration-meeting.jpg`) are resolved: no reference to either file remains in posts, pages or templates. The two image files themselves are not deleted or overwritten. Replacements are existing object photos opened before use; none shows a foreign tax form, a brand website or readable personal data, and no image appears twice in one post.
+
+| File | Reference | Old image | New image | Old alt | New alt |
+|---|---|---|---|---|---|
+| auto-assessment-2026-south-africa | featuredImage | `/photos/blog/sars-tax-documents-review.jpg` | `/photos/blog/hr-payroll-laptop-review.jpg` | Printed tax forms with three coin stacks spelling TAX and a pencil on a desk | Overhead view of hands pointing at printed pie charts and papers, with a phone and a cup of coffee nearby |
+| sars-tax-season-2026-filing-dates-south-africa | featuredImage | `/photos/blog/sars-tax-documents-review.jpg` | `/photos/blog/tax-computation-documents.jpg` | Printed tax forms with three coin stacks spelling TAX and a pencil on a desk | A hand writing in a squared notebook with a tick-box checklist |
+| coida-return-of-earnings-guide-south-africa | inline image | `/photos/blog/sars-tax-documents-review.jpg` | `/photos/blog/payroll-reconciliation-dual-screens.jpg` | Printed tax forms with three coin stacks spelling TAX and a pencil on a desk | Laptop showing a candlestick price chart, with a hand on the trackpad |
+| registering-a-company-cipc-guide | featuredImage | `/photos/blog/company-registration-meeting.jpg` | `/photos/blog/tax-computation-documents.jpg` | Screen showing a web analytics chart with clicks, impressions and click-through rate figures | A hand writing in a squared notebook with a tick-box checklist |
+| services/[slug] tax-services content image | template | `/photos/blog/sars-tax-documents-review.jpg` | `/photos/blog/signing-registration-documents.jpg` | Printed tax forms with three coin stacks spelling TAX and a pencil on a desk | A person signing a document with a pen on a dark desk |
+| tools page hero | template (decorative background, no alt) | `/photos/blog/sars-tax-documents-review.jpg` | `/photos/blog/hr-payroll-laptop-review.jpg` | (none) | (none) |
+
+**Caption punctuation (em dash removed, no other wording changed)**
+
+| File | Old caption fragment | New caption fragment |
+|---|---|---|
+| home-office-tax-deduction-south-africa | SARS expects a dedicated, specifically equipped room (em dash) a corner | SARS expects a dedicated, specifically equipped room: a corner |
+| tax-clearance-certificate-south-africa | verified in real time (em dash) compliance is checked | verified in real time: compliance is checked |
+| workmens-compensation-south-africa | obligation under COIDA (em dash) delays result | obligation under COIDA: delays result |
+| coida-return-of-earnings-guide-south-africa | payroll records (em dash) accurate bookkeeping | payroll records: accurate bookkeeping |
 
 ### Guardrails / next decision points
 Remaining Review rows are proposed one page group at a time, with owner approval per image before any change.

@@ -9,8 +9,8 @@ tags:
   - Pty-Ltd
   - compliance
   - SME
-featuredImage: "/photos/blog/company-registration-meeting.jpg"
-featuredImageAlt: "Screen showing a web analytics chart with clicks, impressions and click-through rate figures"
+featuredImage: "/photos/blog/tax-computation-documents.jpg"
+featuredImageAlt: "A hand writing in a squared notebook with a tick-box checklist"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
