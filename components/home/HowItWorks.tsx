@@ -39,10 +39,11 @@ export default function HowItWorks() {
         {/* Context image */}
         <AnimateIn className="relative h-52 sm:h-64 rounded-2xl overflow-hidden mb-12">
           <Image
-            src="/photos/home/how-it-works-consultation.jpg"
-            alt="Diverse South African team including a Black male professional in a cloud accounting consultation"
+            src="/photos/home/how-it-works.jpg"
+            alt="A Black businessman seated at a laptop while a man in a suit leans in to look at the screen"
             fill
-            className="object-cover object-center"
+            className="object-cover"
+            style={{ objectPosition: "center 20%" }}
             sizes="(max-width: 768px) 100vw, 1200px"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-brand-dark/60 to-transparent" />

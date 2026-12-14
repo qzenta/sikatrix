@@ -90,5 +90,25 @@ Evidence: code reference scan (`components/home/Hero.tsx`, `HowItWorks.tsx`, `Lo
 | Home hero slide 3 - Cloud accounting (`components/home/Hero.tsx`) | `/hero/slide-3.webp` (1200x800) | Replace | **3A:** "Multiethnic partners discussing project using laptop on meeting in office". Not selected. | https://www.pexels.com/photo/multiethnic-partners-discussing-project-using-laptop-on-meeting-in-office-3862089/ | Andrea Piacquadio (Pexels) | Pexels License | https://www.pexels.com/license/ (attribution not required; commercial use yes) | Not selected | - | Not selected by owner (3B approved). | Not selected |
 | Home hero slide 3 - Cloud accounting (`components/home/Hero.tsx`) | `/hero/slide-3.webp` (1200x800) | Replace | **3B:** "Photography of three women sits beside table inside room during daytime". Original Unsplash download. Final 1600x1068 JPEG, 126978 bytes, object-position center 42%. | https://unsplash.com/photos/photography-of-three-women-sits-beside-table-inside-room-during-daytime-UcZcsHSp8o4 | Christina @ wocintechchat.com (wocintechchat), Unsplash | Unsplash License | https://unsplash.com/license (attribution not required; commercial use yes) | Approved 2026-12-14 | this PR | Recognisable people: YES. Model release: not guaranteed by the platform. Cropped/resized for web. | Implemented in this PR |
 
+### C) Home (rest) and Services: Stage 3 decisions (owner approval 2026-12-14)
+
+Section C supersedes the Section A decisions for the rows below. Owner decision 14 Dec: location cards stay as they are.
+
+**Approved and implemented**
+
+| Page | Old image | New file | Source URL | Photographer | Licence | Owner approval | Implementation PR | Final size | Alt text and focal point |
+|---|---|---|---|---|---|---|---|---|---|
+| Home "How it works" (`components/home/HowItWorks.tsx`) | `/photos/home/how-it-works-consultation.jpg` | `/photos/home/how-it-works.jpg` (H1) | https://unsplash.com/photos/_SnMtRaNdI4 (original 3800x2138) | Vitaly Gariev | Unsplash License (https://unsplash.com/license): free commercial use, attribution not required. Recognisable people: yes; model release not guaranteed by the platform. | Approved 2026-12-14 | PR 70 | 1600x900 JPEG, 113218 bytes | "A Black businessman seated at a laptop while a man in a suit leans in to look at the screen"; object-position center 20% |
+| Service: Payroll hero and content (`app/(site)/services/[slug]/page.tsx`) | `/photos/services/payroll.jpg` (kept; still used elsewhere) | `/photos/services/payroll-hero.jpg` (P2) | https://unsplash.com/photos/HA-0i0E7sq4 (original 4100x2727) | Daniel Thomas | Unsplash License (https://unsplash.com/license): free commercial use, attribution not required. Recognisable people: yes; model release not guaranteed by the platform. | Approved 2026-12-14 | PR 70 | 1600x1064 JPEG, 93951 bytes | "Black woman with braided hair working on a laptop at a desk beside a window" (replaces the old alt that described a person while the photo was a calculator); hero background-position center 20%, content object-position center 30% |
+| Service: Cloud Accounting hero | `/photos/blog/sars-section-210-review.jpg` (kept; still used elsewhere) | `/photos/services/cloud-accounting-hero.jpg` (C2) | https://unsplash.com/photos/W6Xfv9Rq1j0 (original 6016x4016) | Adetola Afolabi | Unsplash License (https://unsplash.com/license): free commercial use, attribution not required. Recognisable people: yes; model release not guaranteed by the platform. | Approved 2026-12-14 | PR 70 | 1600x1068 JPEG, 60522 bytes | Hero is a decorative CSS background (no alt). Subject: Black man with glasses and a beard at a laptop, flip chart behind him. background-position 70% 35% |
+| Service: Trust Services hero | `/photos/blog/financial-documents-calculator.jpg` (kept; still used elsewhere) | `/photos/services/trust-services-hero.jpg` (T2) | https://unsplash.com/photos/zQXdDfmkevA (original 3840x2160) | Vitaly Gariev | Unsplash License (https://unsplash.com/license): free commercial use, attribution not required. Recognisable people: yes; model release not guaranteed by the platform. | Approved 2026-12-14 | PR 70 | 1600x900 JPEG, 116384 bytes | Hero is a decorative CSS background (no alt). Subject: young woman with curly hair at a laptop receiving a document folder from a colleague. background-position 40% 10% |
+
+**Not selected:** H2 (Home "How it works"), P1 (Payroll), C1 (Cloud Accounting hero), T1 (Trust Services hero). Candidate details for these were not recorded in the repo.
+
+**Retain** (owner decision 14 Dec; no change in this PR):
+- Home location cards: Alberton, Johannesburg, Sandton, Randburg, Vereeniging, Germiston, Boksburg, Midrand.
+- Services index hero.
+- Service detail: annual-financial-statements hero and content; tax-services hero and content; bookkeeping; company-secretarial; business-permit-support; import-export-license hero and content; cloud-accounting content; trust-services content.
+
 ### Guardrails / next decision points
 Remaining Review rows are proposed one page group at a time, with owner approval per image before any change.
