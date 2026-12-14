@@ -131,7 +131,7 @@ export default function Hero() {
           aria-hidden="true"
         />
 
-        <div className="container-page relative grid min-w-0 gap-10 py-12 sm:py-16 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:items-center lg:gap-14 lg:py-20">
+        <div className="container-page relative grid min-w-0 gap-5 py-6 sm:py-8 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:items-center lg:gap-8 lg:py-8 xl:py-10">
           <div className="min-w-0">
             <AnimatePresence mode="wait" initial={false}>
               <motion.div
@@ -146,16 +146,16 @@ export default function Hero() {
                   <CheckCircle size={14} aria-hidden="true" />
                   {slide.pillar}
                 </span>
-                <p className="mt-4 text-xs font-semibold uppercase tracking-[0.18em] text-brand-100">
+                <p className="mt-3 text-xs font-semibold uppercase tracking-[0.18em] text-brand-100">
                   {slide.eyebrow}
                 </p>
-                <h1 className="mt-3 max-w-2xl min-h-[90px] text-4xl font-bold leading-tight text-white text-balance sm:min-h-[96px] sm:text-5xl lg:min-h-[120px] lg:text-6xl">
+                <h1 className="mt-2 max-w-2xl min-h-[72px] text-3xl font-bold leading-tight text-white text-balance sm:min-h-[84px] sm:text-4xl lg:min-h-[96px] lg:text-5xl">
                   {slide.heading} <span className="text-accent-light">{slide.highlight}</span>
                 </h1>
-                <p className="mt-5 max-w-xl min-h-[130px] text-base leading-relaxed text-brand-100 md:min-h-[84px] md:text-lg">
+                <p className="mt-3 max-w-xl min-h-[72px] text-sm leading-relaxed text-brand-100 sm:text-base md:min-h-[56px] lg:min-h-[72px]">
                   {slide.body}
                 </p>
-                <ul className="mt-6 flex min-h-[48px] flex-wrap gap-x-6 gap-y-2">
+                <ul className="mt-4 flex min-h-[40px] flex-wrap gap-x-5 gap-y-1.5">
                   {slide.points.map((point) => (
                     <li key={point} className="flex items-center gap-1.5 text-sm text-brand-100">
                       <CheckCircle size={13} className="flex-shrink-0 text-accent-light" aria-hidden="true" />
@@ -163,15 +163,15 @@ export default function Hero() {
                     </li>
                   ))}
                 </ul>
-                <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                  <Link href="/contact" className="btn-primary justify-center px-6 py-3 text-sm">
+                <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center">
+                  <Link href="/contact" className="btn-primary justify-center px-5 py-2.5 text-sm">
                     Book Free Consultation
                     <ArrowRight size={14} aria-hidden="true" />
                   </Link>
                   {slide.secondaryCta.kind === "phone" ? (
                     <a
                       href={slide.secondaryCta.href}
-                      className="inline-flex items-center justify-center gap-2 rounded-md border border-white/25 px-6 py-3 text-sm font-semibold text-white hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-light"
+                      className="inline-flex items-center justify-center gap-2 rounded-md border border-white/25 px-5 py-2.5 text-sm font-semibold text-white hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-light"
                     >
                       <Phone size={14} aria-hidden="true" />
                       {slide.secondaryCta.label}
@@ -179,7 +179,7 @@ export default function Hero() {
                   ) : (
                     <Link
                       href={slide.secondaryCta.href}
-                      className="inline-flex items-center justify-center gap-2 rounded-md border border-white/25 px-6 py-3 text-sm font-semibold text-white hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-light"
+                      className="inline-flex items-center justify-center gap-2 rounded-md border border-white/25 px-5 py-2.5 text-sm font-semibold text-white hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-light"
                     >
                       {slide.secondaryCta.label}
                       <ArrowRight size={14} aria-hidden="true" />
@@ -189,7 +189,7 @@ export default function Hero() {
               </motion.div>
             </AnimatePresence>
 
-            <div className="mt-9 flex flex-wrap items-center gap-4" role="group" aria-label="Hero slide controls">
+            <div className="mt-5 flex flex-wrap items-center gap-4" role="group" aria-label="Hero slide controls" data-testid="hero-slide-controls">
               <div className="flex items-center gap-2">
                 {SLIDES.map((item, index) => (
                   <button
@@ -233,8 +233,8 @@ export default function Hero() {
             </div>
           </div>
 
-          <div className="relative min-w-0">
-            <div className="relative aspect-[4/3] min-w-0 overflow-hidden rounded-3xl border border-white/15 bg-brand-light shadow-2xl shadow-black/30 lg:aspect-[5/6]">
+          <div className="relative order-last min-w-0">
+            <div className="relative h-40 min-w-0 overflow-hidden rounded-2xl border border-white/15 bg-brand-light shadow-2xl shadow-black/30 sm:h-52 lg:h-[min(46svh,440px)] lg:max-h-[46svh] lg:rounded-3xl">
               <AnimatePresence mode="wait" initial={false}>
                 <motion.div
                   key={slide.image}
@@ -259,7 +259,7 @@ export default function Hero() {
                 className="absolute inset-0 bg-gradient-to-t from-brand-dark/85 via-brand-dark/10 to-transparent"
                 aria-hidden="true"
               />
-              <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6">
+              <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5">
                 <p className="inline-flex max-w-full rounded-xl border border-white/20 bg-brand-dark/80 px-3 py-2 text-xs font-semibold text-white backdrop-blur">
                   {slide.panelNote}
                 </p>
@@ -268,11 +268,11 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="relative h-1.5 bg-accent/60" aria-hidden="true" />
+        <div className="relative h-1 bg-accent/60" aria-hidden="true" />
 
-        <div className="relative bg-brand">
-          <div className="container-page py-6">
-            <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+        <div className="relative bg-brand" data-testid="hero-stats-bar">
+          <div className="container-page py-3 sm:py-4">
+            <div className="grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-3">
               {STATS.map((stat, index) => (
                 <StatCard key={stat.label} value={stat.value} label={stat.label} back={STAT_BACKS[index]} />
               ))}
