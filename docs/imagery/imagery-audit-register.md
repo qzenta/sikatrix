@@ -128,5 +128,31 @@ Section C supersedes the Section A decisions for the rows below. Owner decision 
 | Industry: Private Schools hero and content | `/photos/industries/private-schools-hero.jpg`, `/photos/industries/private-schools-content.jpg` | Retain (owner, 14 Dec) |
 | Industry: Architecture & Engineering content | `/photos/industries/architecture-engineering-content.jpg` | Retain image (owner, 14 Dec); alt corrected in PR 71 |
 
+### E) Locations: Stage 5 decisions (owner approval 2026-12-14)
+
+Owner approved reusing existing, already-approved images. No new files or downloads. Location heroes are decorative CSS backgrounds (no alt or caption). Old files stay on disk.
+
+Notes: `location-default-hero.jpg` showed Toronto and `payroll-compliance-team.jpg` showed a non-SA office, so neither should represent a South African location. In the current code every location slug has its own hero entry, so the fallback hero is not reached by any live location page.
+
+**Changed**
+
+| Location hero | Old image | New image | Source and licence | Owner approval | Focal point | Implementation PR |
+|---|---|---|---|---|---|---|
+| Fallback (unmapped slug) | `/photos/locations/location-default-hero.jpg` (kept on disk) | `/photos/locations/locations-hero.jpg` (Johannesburg skyline, existing local asset) | Existing local asset; repo provenance to confirm (as in Section A) | Approved 2026-12-14 | Default center | PR 72 |
+| Alberton | `/photos/blog/payroll-compliance-team.jpg` (kept on disk) | `/photos/home/hero-slide-2.jpg` (four Black professionals reviewing documents at a table) | Pexels, Monstera Production, https://www.pexels.com/photo/group-of-focused-black-coworkers-discussing-project-9429549/ (approved as hero 2A, PR 68). Pexels License (https://www.pexels.com/license/): attribution not required, commercial use yes. Recognisable people: yes; model release not guaranteed by the platform. | Approved 2026-12-14 | 50% 15% | PR 72 |
+| Germiston | `/photos/blog/payroll-compliance-team.jpg` (kept on disk) | `/photos/home/hero-slide-2.jpg` (same image as Alberton, owner approved) | Pexels, Monstera Production, https://www.pexels.com/photo/group-of-focused-black-coworkers-discussing-project-9429549/ (approved as hero 2A, PR 68). Pexels License (https://www.pexels.com/license/): attribution not required, commercial use yes. Recognisable people: yes; model release not guaranteed by the platform. | Approved 2026-12-14 | 50% 15% | PR 72 |
+| Midrand | `/photos/industries/industries-hero.jpg` (kept on disk; no longer used by Midrand) | `/photos/home/how-it-works.jpg` (a Black businessman at a laptop with a man in a suit leaning in) | Unsplash, Vitaly Gariev, https://unsplash.com/photos/_SnMtRaNdI4 (approved as H1, PR 70). Unsplash License (https://unsplash.com/license): free commercial use, attribution not required. Recognisable people: yes; model release not guaranteed by the platform. | Approved 2026-12-14 | 80% 8% | PR 72 |
+
+**Retain**
+
+| Page | Image | Decision |
+|---|---|---|
+| Locations index hero | `/photos/locations/locations-hero.jpg` | Retain (owner, 14 Dec) |
+| Johannesburg hero | `/photos/blog/home-office-workspace.jpg` (shows the Johannesburg skyline) | Retain (owner, 14 Dec) |
+| Sandton hero | `/photos/blog/provisional-tax-review.jpg` | Retain (owner, 14 Dec) |
+| Randburg hero | `/photos/blog/sars-penalty-review.jpg` | Retain (owner, 14 Dec) |
+| Vereeniging hero | `/photos/blog/sars-section-210-review.jpg` | Retain (owner, 14 Dec) |
+| Boksburg hero | `/photos/blog/tax-compliance-calendar-review.jpg` | Retain (owner, 14 Dec) |
+
 ### Guardrails / next decision points
 Remaining Review rows are proposed one page group at a time, with owner approval per image before any change.

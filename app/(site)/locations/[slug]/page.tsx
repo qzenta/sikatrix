@@ -11,14 +11,21 @@ import { getLatestPosts } from "@/lib/blog";
 import { buildBreadcrumbSchema } from "@/lib/metadata";
 
 const LOCATION_HERO_IMAGES: Record<string, string> = {
-  "alberton":    "/photos/blog/payroll-compliance-team.jpg",
+  "alberton":    "/photos/home/hero-slide-2.jpg",
   "johannesburg":"/photos/blog/home-office-workspace.jpg",
   "sandton":     "/photos/blog/provisional-tax-review.jpg",
   "randburg":    "/photos/blog/sars-penalty-review.jpg",
   "vereeniging": "/photos/blog/sars-section-210-review.jpg",
-  "germiston":   "/photos/blog/payroll-compliance-team.jpg",
+  "germiston":   "/photos/home/hero-slide-2.jpg",
   "boksburg":    "/photos/blog/tax-compliance-calendar-review.jpg",
-  "midrand":     "/photos/industries/industries-hero.jpg",
+  "midrand":     "/photos/home/how-it-works.jpg",
+};
+
+// Hero focal points so faces stay in frame (default: center)
+const LOCATION_HERO_POSITIONS: Record<string, string> = {
+  "alberton":  "50% 15%",
+  "germiston": "50% 15%",
+  "midrand":   "80% 8%",
 };
 
 export async function generateStaticParams() {
@@ -89,7 +96,8 @@ export default async function LocationPage({
           { label: loc.name },
         ]}
         cta={{ label: `Book a consultation in ${loc.name}`, href: "/contact" }}
-        bgImage={LOCATION_HERO_IMAGES[slug] ?? "/photos/locations/location-default-hero.jpg"}
+        bgImage={LOCATION_HERO_IMAGES[slug] ?? "/photos/locations/locations-hero.jpg"}
+        bgPosition={LOCATION_HERO_POSITIONS[slug]}
       />
 
       {/* Main content */}
