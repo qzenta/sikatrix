@@ -123,10 +123,10 @@ Section C supersedes the Section A decisions for the rows below. Owner decision 
 
 | Page | Image | Decision |
 |---|---|---|
-| Industry: NGOs & Nonprofits content image | `/photos/industries/ngo-nonprofit-content.jpg` | Owner decision 14 Dec: remove (it shows Asian children under a South African caption). NOT YET DONE: the industry template renders the content image unconditionally and `contentImage` is a required field, so removal needs a template change. Held for owner decision; no file deleted. |
+| Industry: NGOs & Nonprofits content image | `/photos/industries/ngo-nonprofit-content.jpg` | Replaced 2026-12-14 with existing /photos/services/trust-services-hero.jpg (owner delegated decision); old caption was untrue; file kept |
 | Industry: NGOs & Nonprofits hero | `/photos/industries/ngo-nonprofit-hero.jpg` | Review, replacement pending. The hero is a CSS background with no alt or caption, so there is nothing to correct. It shows volunteers unloading boxes of produce from a truck. |
 | Industry: Private Schools hero and content | `/photos/industries/private-schools-hero.jpg`, `/photos/industries/private-schools-content.jpg` | Retain (owner, 14 Dec) |
-| Industry: Architecture & Engineering content | `/photos/industries/architecture-engineering-content.jpg` | Retain (owner, 14 Dec) |
+| Industry: Architecture & Engineering content | `/photos/industries/architecture-engineering-content.jpg` | Retain image (owner, 14 Dec); alt corrected in PR 71 |
 
 ### Guardrails / next decision points
 Remaining Review rows are proposed one page group at a time, with owner approval per image before any change.
