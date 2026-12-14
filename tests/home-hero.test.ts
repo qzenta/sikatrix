@@ -10,11 +10,12 @@ const html = renderToStaticMarkup(createElement(Hero));
 
 describe("Cycle 4 home hero", () => {
   it("uses the approved slide photography and keeps slide 3", () => {
-    expect(source).toContain('"/photos/home/how-it-works-consultation.jpg"');
-    expect(source).toContain('"/photos/services/payroll.jpg"');
-    expect(source).toContain('"/hero/slide-3.webp"');
+    expect(source).toContain('"/photos/home/hero-slide-1.jpg"');
+    expect(source).toContain('"/photos/home/hero-slide-2.jpg"');
+    expect(source).toContain('"/photos/home/hero-slide-3.jpg"');
     expect(source).not.toContain('"/hero/slide-1.webp"');
     expect(source).not.toContain('"/hero/slide-2.webp"');
+    expect(source).not.toContain('"/hero/slide-3.webp"');
     expect(source.toLowerCase()).not.toMatch(/logo|wordmark/);
   });
 
@@ -22,7 +23,7 @@ describe("Cycle 4 home hero", () => {
     expect(html).toContain("Local advisory");
     expect(html).toContain("The accountant");
     expect(html).toContain("Since 2017");
-    expect(html).toContain("Accountants meeting with a business team");
+    expect(html).toContain("Black businesswoman presenting financial results to colleagues");
     expect(html).toContain("Book Free Consultation");
     expect(html).toContain("View pricing");
   });
