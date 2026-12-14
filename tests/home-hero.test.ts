@@ -54,7 +54,8 @@ describe("Cycle 4 home hero", () => {
 
   it("keeps a stable responsive visual panel", () => {
     expect(source).toContain("lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]");
-    expect(source).toContain("aspect-[4/3]");
+    expect(source).toContain("lg:h-[min(46svh,440px)]");
+    expect(source).toContain("max-h-[46svh]");
     expect(source).toContain("min-w-0");
     expect(source).toContain('sizes="(max-width: 1024px) 100vw, 42vw"');
   });
