@@ -1,3 +1,13 @@
+# NEXT_ACTIONS.md
+
+## 2026-12-14 — PR #61 (B4)
+
+- Re-run `npm test` and `npm run build` if further changes land on `feat/workspace-b4-views`.
+- When reviewing, confirm `/workspace` HTML is free of `clarity.ms`, `googletagmanager`, `gtag`, `va.vercel-scripts`, `vercel/analytics`, `speed-insights` and `wa.me` (covered by `tests/analytics-isolation.test.ts`).
+- Production build of public pages should be done with `NEXT_PUBLIC_GA_ID` set if GA is expected (unchanged behaviour).
+
+---
+
 # NEXT_ACTIONS.md — sprint cycle 2026-11-04
 
 ## Awaiting owner

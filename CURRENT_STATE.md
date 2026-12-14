@@ -1,4 +1,29 @@
-# CURRENT_STATE.md — sprint cycle 2026-11-04
+# CURRENT_STATE.md
+
+## 2026-12-14 — PR #61 (B4) workspace isolation fix
+
+Branch: `feat/workspace-b4-views`.
+
+### What changed
+- Public pages/routes moved with `git mv` into `app/(site)/`; public URLs unchanged.
+- `app/layout.tsx` reduced to a bare `<html>/<body>` shell with `globals.css` and site metadata.
+- Public chrome moved to `app/(site)/layout.tsx`: Header, Footer, CookieBanner, JSON-LD, Microsoft Clarity, Google Analytics, Vercel Analytics, Speed Insights, contact and WhatsApp floats.
+- Added `app/workspace/layout.tsx`: no third-party scripts/analytics, `robots` noindex.
+- Added `tests/analytics-isolation.test.ts`; updated `tests/dtic-article.test.ts` for the route-group path.
+
+### Evidence
+- `vitest run`: 12 files, 188 tests passed.
+- `next build`: succeeded; 107/107 static pages generated (unchanged).
+- Local `next start` probe: 94/94 prerendered public routes returned HTTP 200. `/workspace` excluded (gated 403 by middleware without Cloudflare Access).
+- `app/api` also moved under `app/(site)/api`; API and Vercel cron URLs are unchanged because route handlers are unaffected by layouts.
+- GA still requires `NEXT_PUBLIC_GA_ID` at build time, as before.
+
+### Not done
+- No production deployment or publication; no credentials, DNS or environment changes.
+
+---
+
+## Previous cycle — sprint cycle 2026-11-04
 
 Branch: `feat/sikatrix-opencode-cycle3-20261104`, cut from `origin/master` at `a83093a`.
 

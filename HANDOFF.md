@@ -1,3 +1,14 @@
+# HANDOFF.md
+
+## 2026-12-14 — PR #61 (B4) route-group isolation
+
+- Branch `feat/workspace-b4-views`. Public routes now live in `app/(site)/` with the public chrome in `app/(site)/layout.tsx`; `app/layout.tsx` is a bare shell. `app/workspace/layout.tsx` keeps the staff area free of trackers and noindex.
+- Public URLs did not change. `app/api` moved under `app/(site)/api` but API/cron URLs are unchanged.
+- Evidence: `vitest run` 12 files / 188 tests passed; `next build` 107/107 static pages; local `next start` 94/94 public routes HTTP 200.
+- Not done: no deploy, publication, credential or DNS change.
+
+---
+
 # HANDOFF.md — sprint cycle 2026-11-04
 
 Fast orientation for the next worker (or the owner). Full governance in `AGENTS.md`; MEDIA-001 handover still applies to `docs/media-001/` and is untouched by this sprint.
