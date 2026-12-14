@@ -12,6 +12,7 @@ export async function middleware(request: NextRequest) {
   if (isWorkspacePath(pathname)) {
     const result = await gateWorkspaceRequest(
       request.headers.get("cf-access-jwt-assertion"),
+      host,
       process.env as Record<string, string | undefined>
     );
     if (!result.ok) {

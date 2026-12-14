@@ -1,5 +1,27 @@
 # CURRENT_STATE.md
 
+## 2026-12-14 — PR B5 (SIK-GOV-2026-12-13-02) workspace security
+
+Branch: `feat/workspace-b5-security`, cut from `master` at `5859386` (includes merged B4).
+
+### What changed
+- Status count gap: null/blank Status is treated as its own "Not set" value. `summarize()` now returns `statusNotSet`; the Summary shows a "Status not set" card; the Clients list gains a `filter=not-set` view and labels blank status "Not set". No row silently drops out.
+- App-level security hardening in `lib/workspace/access-jwt.ts` + `middleware.ts`: the workspace is served only on `staff.sikatrix.com`, and the JWT `email` claim must be `daniel@sikatrix.com` or `bernice@sikatrix.com` (case-insensitive, defence in depth on top of Cloudflare Access). A valid token on `*.vercel.app`, `www`, apex or any other host is refused.
+- Fixed the pre-existing `tsc` error in `tests/workspace-auth.test.ts` (`kid` on `JsonWebKey`).
+- Added `npm run check` (`tsc --noEmit && vitest run && next build`).
+- New tests: `tests/workspace-security.test.ts` (raw rows with secrets load read-only and leak into no rendered view), plus auth/views/rules additions.
+- New `docs/workspace-security.md`: what is protected, how, and the go-live checklist.
+
+### Evidence
+- `npm run check`: `tsc --noEmit` clean; `vitest run` 13 files / 196 tests passed; `next build` 107/107 static pages.
+- Targeted: `workspace-auth` 16, `workspace-views` 17, `workspace-rules` 32, `workspace-security` 3.
+
+### Not done
+- No commit, push, PR, merge, deploy, DNS, Cloudflare Access, credential or environment change. Owner approval still gates production.
+- `docs/workspace/b1-setup.md` is historical (B1) and not rewritten; B5 behaviour is documented in `docs/workspace-security.md`.
+
+---
+
 ## 2026-12-14 — PR #61 (B4) workspace isolation fix
 
 Branch: `feat/workspace-b4-views`.
