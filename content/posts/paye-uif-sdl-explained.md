@@ -11,7 +11,7 @@ tags:
   - employer
   - SARS
 featuredImage: "/photos/blog/payroll-compliance-team.jpg"
-featuredImageAlt: "Diverse South African business team reviewing payroll and employer compliance obligations"
+featuredImageAlt: "Men talking around a long wooden desk with a laptop and monitor in an open-plan loft-style office"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
@@ -56,7 +56,7 @@ Contributions are capped at a monthly remuneration ceiling updated annually by t
 
 You must register your business with the Department of Employment and Labour (not SARS) for UIF purposes. However, UIF contributions are declared and paid alongside PAYE via your monthly EMP201 return on SARS eFiling. SARS collects UIF on behalf of the UIF Commissioner.
 
-[img]/photos/blog/hr-payroll-documents-desk.jpg|HR professional reviewing payroll documents on a desk|PAYE, UIF and SDL are all declared and paid together on the same monthly EMP201 return, due by the 7th of each month
+[img]/photos/blog/hr-payroll-documents-desk.jpg|Two people shaking hands, one in a blue sleeve and one in a white sleeve, in a blurred office|PAYE, UIF and SDL are all declared and paid together on the same monthly EMP201 return, due by the 7th of each month
 
 ## SDL: Skills Development Levy
 

@@ -10,7 +10,7 @@ tags:
   - compliance
   - SME
 featuredImage: "/photos/blog/company-registration-meeting.jpg"
-featuredImageAlt: "Diverse South African entrepreneurs completing company registration at a business meeting"
+featuredImageAlt: "Screen showing a web analytics chart with clicks, impressions and click-through rate figures"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
@@ -53,7 +53,7 @@ Every company is governed by a Memorandum of Incorporation. CIPC provides a stan
 
 The standard MOI allows for flexible share structures and is accepted immediately by CIPC without additional review.
 
-[img]/photos/blog/signing-registration-documents.jpg|Business owner signing company registration documents at a desk|Your Memorandum of Incorporation is a binding legal document. Understand what it permits before signing
+[img]/photos/blog/signing-registration-documents.jpg|A person signing a document with a pen on a dark desk|Your Memorandum of Incorporation is a binding legal document. Understand what it permits before signing
 
 ## Step 3: Register on the CIPC Portal
 

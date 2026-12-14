@@ -9,7 +9,7 @@ tags:
   - compliance
   - sme
 featuredImage: "/photos/blog/sars-vat-automatic-registration.jpg"
-featuredImageAlt: "South African SME owner and accountant reviewing a SARS VAT registration confirmation on a laptop"
+featuredImageAlt: "A bearded man in glasses and a dark blazer sitting by a window, on the phone and holding a clipboard"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"

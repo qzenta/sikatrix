@@ -11,7 +11,7 @@ tags:
   - foreignnationals
   - CIPC
 featuredImage: "/photos/blog/dtic-business-visa-waiver.jpg"
-featuredImageAlt: "Accountant reviewing a business visa waiver application in a South African office"
+featuredImageAlt: "A hand holding out a pen and a sheet of paper to a person with clasped hands across a table"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"

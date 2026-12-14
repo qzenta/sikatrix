@@ -12,7 +12,7 @@ tags:
   - budget 2026
   - employers
 featuredImage: "/photos/blog/hr-payroll-laptop-review.jpg"
-featuredImageAlt: "South African Black male HR manager reviewing payroll updates and tax bracket changes on a laptop"
+featuredImageAlt: "Overhead view of hands pointing at printed pie charts and papers, with a phone and a cup of coffee nearby"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
@@ -56,7 +56,7 @@ This credit reduces the PAYE withheld from each employee's salary directly. If y
 
 Update your payroll software to the 2026/27 rates immediately if you have not already done so.
 
-[img]/photos/blog/payroll-tax-tables-review.jpg|Black South African payroll manager reviewing updated tax tables and employee payslips at her desk|Payroll software must reflect updated 2026/27 brackets and medical credits from 1 March 2026
+[img]/photos/blog/payroll-reconciliation-dual-screens.jpg|Laptop showing a candlestick price chart, with a hand on the trackpad|Payroll software must reflect updated 2026/27 brackets and medical credits from 1 March 2026
 
 ## Your Monthly EMP201 Obligations
 

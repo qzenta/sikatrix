@@ -10,8 +10,8 @@ tags:
   - eFiling
   - ITR12
   - filing guide
-featuredImage: "/photos/blog/efiling-client-assistance.jpg"
-featuredImageAlt: "Black South African accountant helping a business client with SARS eFiling submission"
+featuredImage: "/photos/blog/tax-deadline-calendar.jpg"
+featuredImageAlt: "Open desk planner showing a November calendar page with a cup of coffee on top"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"

@@ -10,7 +10,7 @@ tags:
   - year-end
   - SME
 featuredImage: "/photos/blog/provisional-tax-review.jpg"
-featuredImageAlt: "Black South African male professional reviewing provisional tax obligations"
+featuredImageAlt: "A Black man in a navy blazer standing in a modern office corridor, one hand on his jacket"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"

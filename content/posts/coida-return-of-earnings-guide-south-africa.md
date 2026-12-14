@@ -11,8 +11,8 @@ tags:
   - employer compliance
   - workmen's compensation
   - payroll
-featuredImage: "/photos/blog/hr-compliance-review.jpg"
-featuredImageAlt: "South African HR professional reviewing employer compliance documentation at a desk"
+featuredImage: "/photos/blog/workplace-safety-review.jpg"
+featuredImageAlt: "Brass scales, a gavel and two black binders on a wooden desk"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
@@ -83,7 +83,7 @@ You can check your assigned class on your compensation fund registration certifi
 
 **Earnings caps:** The Compensation Fund imposes a maximum annual earnings ceiling per employee for ROE purposes. You declare actual earnings up to this ceiling. Earnings above the ceiling are excluded from your assessment calculation. As of recent assessments, this ceiling is updated annually.
 
-[img]/photos/blog/sars-tax-documents-review.jpg|Accountant reviewing payroll records and compensation fund documents|The ROE is calculated from your payroll records — accurate bookkeeping is the foundation of a correct and defensible submission
+[img]/photos/blog/sars-tax-documents-review.jpg|Printed tax forms with three coin stacks spelling TAX and a pencil on a desk|The ROE is calculated from your payroll records — accurate bookkeeping is the foundation of a correct and defensible submission
 
 ---
 

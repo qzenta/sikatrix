@@ -11,7 +11,7 @@ tags:
   - compliance
   - taxadmin
 featuredImage: "/photos/blog/sars-section-210-review.jpg"
-featuredImageAlt: "Black South African business professional reviewing a SARS Section 210 administrative penalty notice at his desk"
+featuredImageAlt: "A Black man in black clothing standing behind a wooden desk with a laptop in a bright white room"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
@@ -66,7 +66,7 @@ SARS also raises administrative penalties under Section 210 for failure to regis
 
 One point worth understanding: **SARS raises these penalties automatically, through a system process.** The fact that a penalty was raised does not mean a SARS official reviewed your affairs and made a decision about you personally. It means a system flag triggered on a missing return. This matters when you approach remission, because the process is likewise largely administrative — structured and rule-bound, not discretionary.
 
-[img]/photos/blog/tax-compliance-calendar-review.jpg|Black South African accountant filing outstanding tax returns on eFiling|Filing the outstanding return before or simultaneously with the remission request is the single most important step in the process
+[img]/photos/blog/tax-compliance-calendar-review.jpg|A Black man in a dark suit and tie writing on papers at a wooden table, with a laptop and a calculator|Filing the outstanding return before or simultaneously with the remission request is the single most important step in the process
 
 ## How the Request for Remission Works (TAA Section 215)
 

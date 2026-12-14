@@ -11,7 +11,7 @@ tags:
   - bookkeeping
   - integration
 featuredImage: "/photos/blog/payroll-accounting-meeting.jpg"
-featuredImageAlt: "Diverse South African SME team including Black professionals in a business meeting discussing payroll and accounting integration"
+featuredImageAlt: "A group of people around a wooden table with laptops, coffee cups and papers, talking in a bright office"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
@@ -57,7 +57,7 @@ Four failure modes show up again and again:
 
 **Bonuses posted to the wrong period:** A December bonus is processed in payroll in December but posted to the accounts in January when the bank statement arrives, splitting a single event across two periods.
 
-[img]/photos/blog/payroll-reconciliation-dual-screens.jpg|Black South African accountant reviewing payroll and bookkeeping reconciliation reports on dual screens in an Alberton office|The payroll journal is the bridge between your payroll provider and your accountant. If nobody owns that bridge, it becomes a gap
+[img]/photos/blog/payroll-reconciliation-dual-screens.jpg|Laptop showing a candlestick price chart, with a hand on the trackpad|The payroll journal is the bridge between your payroll provider and your accountant. If nobody owns that bridge, it becomes a gap
 
 ## The Real Cost of Misalignment
 

@@ -10,8 +10,8 @@ tags:
   - provisional tax
   - trusts
   - ITR12
-featuredImage: "/photos/blog/efiling-tax-return.jpg"
-featuredImageAlt: "South African male accountant reviewing company tax return documents on eFiling"
+featuredImage: "/photos/blog/tax-deadline-calendar.jpg"
+featuredImageAlt: "Open desk planner showing a November calendar page with a cup of coffee on top"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"

@@ -10,7 +10,7 @@ tags:
   - financial-management
   - bookkeeping
 featuredImage: "/photos/blog/professional-reviewing-documents.jpg"
-featuredImageAlt: "South African business owner reviewing cash flow statements and financial projections"
+featuredImageAlt: "A hand holding out a pen and a sheet of paper to a person with clasped hands across a table"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"

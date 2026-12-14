@@ -10,7 +10,7 @@ tags:
   - eFiling security
   - filing season 2026
 featuredImage: "/photos/blog/sars-penalty-review.jpg"
-featuredImageAlt: "Black South African professional on a laptop reviewing a suspicious email message"
+featuredImageAlt: "A Black man with locs in a dark blazer smiling at his phone in front of tall stone columns"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
@@ -76,7 +76,7 @@ If you employ staff, brief them before filing season opens. A simple message rem
 
 Business owners who use eFiling directly should also enable two-factor authentication on their eFiling profile if they have not already done so. This adds an additional layer of protection even if credentials are compromised.
 
-[img]/photos/blog/tax-compliance-calendar-review.jpg|Black South African business professional reviewing documents at his desk with a secure laptop|Always verify SARS communications directly at sars.gov.za, never through a link in an SMS or email
+[img]/photos/blog/tax-compliance-calendar-review.jpg|A Black man in a dark suit and tie writing on papers at a wooden table, with a laptop and a calculator|Always verify SARS communications directly at sars.gov.za, never through a link in an SMS or email
 
 ## Sikatrix Can Verify Any SARS Notice on Your Behalf
 

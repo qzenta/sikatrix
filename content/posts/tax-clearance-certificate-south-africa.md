@@ -10,7 +10,7 @@ tags:
   - tenders
   - eFiling
 featuredImage: "/photos/blog/tax-clearance-documents.jpg"
-featuredImageAlt: "South African professional reviewing compliance documents at a desk"
+featuredImageAlt: "Sunset over a sandy beach with a pier in the distance"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
@@ -56,7 +56,7 @@ The most common requirements:
 - **Commercial property deals** — conveyancers request TCS confirmation on large transactions
 - **Private sector onboarding** — many larger corporates include tax compliance as a supplier requirement
 
-[img]/photos/blog/sars-penalty-review.jpg|Black South African male professional reviewing tax clearance status on eFiling|The TCS PIN is verified in real time — compliance is checked at the moment of verification, not when the PIN was generated
+[img]/photos/blog/sars-penalty-review.jpg|A Black man with locs in a dark blazer smiling at his phone in front of tall stone columns|The TCS PIN is verified in real time — compliance is checked at the moment of verification, not when the PIN was generated
 
 ## How to Apply on SARS eFiling
 

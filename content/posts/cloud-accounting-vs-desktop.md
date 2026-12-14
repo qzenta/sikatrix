@@ -10,8 +10,8 @@ tags:
   - Sage
   - software
   - SME
-featuredImage: "/photos/blog/cloud-accounting-team.jpg"
-featuredImageAlt: "Diverse South African business team collaborating on cloud accounting software around a laptop"
+featuredImage: "/photos/blog/payroll-reconciliation-dual-screens.jpg"
+featuredImageAlt: "Laptop showing a candlestick price chart, with a hand on the trackpad"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
@@ -58,7 +58,7 @@ Desktop software (like older versions of Sage Pastel or QuickBooks Desktop) is i
 
 **Scalability:** Add users, features, or integrations as your business grows.
 
-[img]/photos/blog/laptop-accounting-software.jpg|Person working on a laptop with accounting software open|Cloud platforms like QuickBooks Online give your accountant and you simultaneous real-time access to the same data
+[img]/photos/blog/laptop-accounting-software.jpg|Laptop on a white desk showing lines of code in a code editor|Cloud platforms like QuickBooks Online give your accountant and you simultaneous real-time access to the same data
 
 ## Desktop Advantages
 

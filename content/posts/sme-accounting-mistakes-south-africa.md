@@ -9,8 +9,8 @@ tags:
   - accounting
   - small-business
   - cash-flow
-featuredImage: "/photos/blog/bookkeeping-review-meeting.jpg"
-featuredImageAlt: "South African small business owner reviewing financial records at a desk"
+featuredImage: "/photos/blog/payroll-reconciliation-dual-screens.jpg"
+featuredImageAlt: "Laptop showing a candlestick price chart, with a hand on the trackpad"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
