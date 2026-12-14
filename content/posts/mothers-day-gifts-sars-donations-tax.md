@@ -8,8 +8,8 @@ tags:
   - personal-finance
   - SARS
   - tax-planning
-featuredImage: "/photos/blog/mothers-day-gifts.jpg"
-featuredImageAlt: "A person typing on a laptop beside US dollar notes, a calculator and papers on a wooden desk"
+featuredImage: "/photos/blog/tax-computation-documents.jpg"
+featuredImageAlt: "A hand writing in a squared notebook with a tick-box checklist"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
@@ -45,7 +45,7 @@ Here is the practical part every South African should know: each individual has 
 
 A bunch of flowers, a spa day, a dinner at her favourite restaurant, or even a piece of jewellery well within that threshold: none of these create any tax obligation for either of you. SARS is not watching these transactions.
 
-[img]/photos/blog/gift-giving-hands.jpg|Close-up of glowing blue, pink and purple cell-like shapes on a black background|Personal gifts between family members are not subject to income tax for the recipient, and fall well within the annual donations tax exemption for most givers
+[img]/photos/blog/signing-registration-documents.jpg|A person signing a document with a pen on a dark desk|Personal gifts between family members are not subject to income tax for the recipient, and fall well within the annual donations tax exemption for most givers
 
 ## When Could a Gift Actually Attract Attention?
 
