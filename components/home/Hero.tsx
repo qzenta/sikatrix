@@ -1,16 +1,86 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Phone, ChevronLeft, ChevronRight, CheckCircle } from "lucide-react";
 import { AnimatePresence, MotionConfig, motion } from "framer-motion";
 import { SITE } from "@/lib/site";
 
+type Cta = {
+  label: string;
+  href: string;
+  kind: "link" | "phone";
+};
+
+type HeroSlide = {
+  pillar: string;
+  eyebrow: string;
+  heading: string;
+  highlight: string;
+  body: string;
+  points: string[];
+  image: string;
+  imageAlt: string;
+  imagePosition: string;
+  panelNote: string;
+  secondaryCta: Cta;
+};
+
 const STAT_BACKS = [
   "Sole traders to growing SMEs across Gauteng",
-  "Serving clients since 2017",
+  "Since 2017, serving clients across Gauteng",
   "Tax · Payroll · Cloud Accounting · Compliance",
-  "QuickBooks · Xero · Sage — anytime, anywhere",
+  "QuickBooks · Xero · Sage, anytime, anywhere",
+];
+
+const SLIDES: HeroSlide[] = [
+  {
+    pillar: "Local advisory",
+    eyebrow: "Alberton · Johannesburg · Gauteng",
+    heading: "Local accountants",
+    highlight: "you can call",
+    body: "SAIPA-registered accountants and SARS Tax Practitioners. Since 2017, we have helped Gauteng businesses with fixed-fee quotes, same-day responses and no year-end surprises.",
+    points: ["Fixed-fee quotes upfront", "Same-day responses"],
+    image: "/photos/home/how-it-works-consultation.jpg",
+    imageAlt: "Sikatrix adviser consulting with a client",
+    imagePosition: "center center",
+    panelNote: "Local advisory, built around your business",
+    secondaryCta: { label: "View pricing", href: "/pricing", kind: "link" },
+  },
+  {
+    pillar: "Tax compliance",
+    eyebrow: "SARS Registered Tax Practitioner",
+    heading: "Tax compliance",
+    highlight: "handled for you",
+    body: "Provisional tax, VAT returns and SARS disputes handled with clear deadlines and written explanations. Your filing calendar stays visible and your records stay ready.",
+    points: ["ITR12 and ITR14 returns filed on time", "Provisional tax calculated and submitted"],
+    image: "/photos/services/payroll.jpg",
+    imageAlt: "Payroll and tax records being reviewed",
+    imagePosition: "center center",
+    panelNote: "Deadlines tracked, records kept ready",
+    secondaryCta: { label: SITE.phone, href: `tel:${SITE.phoneRaw}`, kind: "phone" },
+  },
+  {
+    pillar: "Cloud accounting",
+    eyebrow: "QuickBooks · Xero · Sage",
+    heading: "Real-time financials",
+    highlight: "anywhere",
+    body: "Cloud accounting setup, migration and ongoing support. You will always know exactly where your business stands.",
+    points: ["Setup and migration managed end to end", "Bank feeds, reconciliations and management accounts"],
+    image: "/hero/slide-3.webp",
+    imageAlt: "Cloud accounting support for growing businesses",
+    imagePosition: "center center",
+    panelNote: "Cloud tools, reconciled and supported",
+    secondaryCta: { label: "Explore services", href: "/services", kind: "link" },
+  },
+];
+
+const STATS = [
+  { value: "148+", label: "Happy Clients" },
+  { value: "2017", label: "Serving Clients Since" },
+  { value: "8+", label: "Core Services" },
+  { value: "100%", label: "Cloud-Based" },
 ];
 
 function StatCard({ value, label, back }: { value: string; label: string; back: string }) {
@@ -20,7 +90,6 @@ function StatCard({ value, label, back }: { value: string; label: string; back: 
         className="relative w-full transition-transform duration-500 group-hover:[transform:rotateY(180deg)]"
         style={{ transformStyle: "preserve-3d", minHeight: "80px" }}
       >
-        {/* Front */}
         <div
           className="absolute inset-0 flex flex-col items-center justify-center rounded-lg border border-white/10 bg-white/5 px-3 py-4 text-center"
           style={{ backfaceVisibility: "hidden" }}
@@ -28,7 +97,6 @@ function StatCard({ value, label, back }: { value: string; label: string; back: 
           <div className="text-2xl font-bold text-accent-light">{value}</div>
           <div className="text-xs text-brand-100 mt-1">{label}</div>
         </div>
-        {/* Back */}
         <div
           className="absolute inset-0 flex items-center justify-center rounded-lg bg-accent px-3 py-4 text-center"
           style={{ backfaceVisibility: "hidden", transform: "rotateY(180deg)" }}
@@ -40,217 +108,178 @@ function StatCard({ value, label, back }: { value: string; label: string; back: 
   );
 }
 
-const SLIDES = [
-  {
-    tag: "Alberton · Johannesburg · Gauteng",
-    heading: "The accountant",
-    highlight: "Alberton calls first",
-    body: "SAIPA-registered accountants and SARS Tax Practitioners in practice since 2017. Fixed-fee quotes. Same-day responses. No year-end surprises.",
-    points: [
-      "SAIPA Registered Professional Accountant",
-      "SARS Registered Tax Practitioner",
-    ],
-    bgImage: "/hero/slide-1.webp",
-    bgPosition: "center center",
-  },
-  {
-    tag: "SARS Registered Tax Practitioner",
-    heading: "Tax Compliance,",
-    highlight: "Handled for You",
-    body: "From provisional tax to VAT returns and SARS disputes. Every deadline met, every time.",
-    points: [
-      "ITR12 & ITR14 returns filed on time",
-      "Provisional tax calculated & submitted",
-    ],
-    bgImage: "/hero/slide-2.webp",
-    bgPosition: "center top",
-  },
-  {
-    tag: "QuickBooks · Xero · Sage",
-    heading: "Real-Time Financials,",
-    highlight: "Anywhere",
-    body: "Cloud accounting setup, migration, and ongoing support. You will always know exactly where your business stands.",
-    points: [
-      "Setup & migration managed end-to-end",
-      "Bank feeds, reconciliations & management accounts",
-    ],
-    bgImage: "/hero/slide-3.webp",
-    bgPosition: "center center",
-  },
-];
-
-const STATS = [
-  { value: "148+", label: "Happy Clients" },
-  { value: "2017", label: "Serving Clients Since" },
-  { value: "8+",  label: "Core Services" },
-  { value: "100%", label: "Cloud-Based" },
-];
-
 export default function Hero() {
   const [current, setCurrent] = useState(0);
-  // CSS entrance plays on the first slide's initial render only (no JS needed for it).
-  const [intro, setIntro] = useState(true);
-  const enter = (step: number) =>
-    intro ? { className: "hero-enter", style: { "--hero-step": step } as React.CSSProperties } : {};
-
   const goTo = (index: number) => setCurrent(index);
-  const next = () => setCurrent((c) => (c + 1) % SLIDES.length);
-  const prev = () => setCurrent((c) => (c - 1 + SLIDES.length) % SLIDES.length);
-
-  // Auto-advance — resets whenever slide changes
-  useEffect(() => {
-    if (current !== 0) setIntro(false);
-    const t = setTimeout(next, 6000);
-    return () => clearTimeout(t);
-  // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [current]);
-
+  const next = () => setCurrent((index) => (index + 1) % SLIDES.length);
+  const prev = () => setCurrent((index) => (index - 1 + SLIDES.length) % SLIDES.length);
   const slide = SLIDES[current];
 
   return (
-    // reducedMotion="user": framer skips transform animations when the OS asks for reduced motion
     <MotionConfig reducedMotion="user">
-    <div className="px-3 sm:px-4 pt-3 md:pt-4">
-    <section className="relative bg-brand-dark overflow-hidden rounded-2xl">
-
-      {/* ── Background image (AnimatePresence crossfade; initial={false} keeps SSR fully visible) ── */}
-      <AnimatePresence mode="wait" initial={false}>
-        <motion.div
-          key={slide.bgImage}
-          className="absolute inset-0 bg-cover"
-          style={{ backgroundImage: `url(${slide.bgImage})`, backgroundPosition: slide.bgPosition }}
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          exit={{ opacity: 0 }}
-          transition={{ duration: 0.7, ease: "easeInOut" }}
+      <section
+        className="relative isolate overflow-hidden bg-brand-dark text-white"
+        aria-label="Sikatrix advisory highlights"
+        aria-roledescription="carousel"
+      >
+        <div
+          className="absolute inset-0 bg-[radial-gradient(circle_at_80%_20%,rgba(36,82,164,0.45),transparent_45%)]"
+          aria-hidden="true"
         />
-      </AnimatePresence>
+        <div
+          className="absolute inset-0 opacity-[0.04] [background-image:radial-gradient(circle_at_1px_1px,white_1px,transparent_0)] [background-size:30px_30px]"
+          aria-hidden="true"
+        />
 
-      {/* ── Gradient overlays — ensures text stays readable on any photo ── */}
-      {/* Strong left-side cover fades to semi-transparent on right */}
-      <div className="absolute inset-0 bg-gradient-to-r from-brand-dark/95 via-brand-dark/85 to-brand-dark/55" />
-      {/* Bottom fade into stats bar */}
-      <div className="absolute bottom-0 inset-x-0 h-24 bg-gradient-to-t from-brand-dark/80 to-transparent" />
-      {/* Subtle dot grid texture */}
-      <div className="absolute inset-0 opacity-[0.04] [background-image:radial-gradient(circle_at_1px_1px,white_1px,transparent_0)] [background-size:30px_30px]" />
-      {/* Accent glow */}
-      <div className="absolute -top-40 -right-40 w-[520px] h-[520px] bg-brand-light/20 rounded-full blur-3xl pointer-events-none" />
-
-      <div className="container-page relative py-4 md:py-5 lg:py-6">
-        {/* Slide content */}
-        <AnimatePresence mode="wait" initial={false}>
-        <motion.div
-          key={current}
-          className="max-w-2xl"
-          initial={{ opacity: 0, y: 18 }}
-          animate={{ opacity: 1, y: 0 }}
-          exit={{ opacity: 0, y: -12 }}
-          transition={{ duration: 0.45, ease: "easeOut" }}
-        >
-          <div {...enter(0)}>
-          <span className="inline-block text-accent-light text-xs font-semibold uppercase tracking-widest mb-4">
-            {slide.tag}
-          </span>
-
-          <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold text-white leading-tight mb-5 text-balance">
-            {slide.heading}{" "}
-            <span className="text-accent-light">{slide.highlight}</span>
-          </h1>
-          </div>
-
-          <div {...enter(1)}>
-          <p className="text-base md:text-lg text-brand-100 leading-relaxed mb-7 max-w-xl">
-            {slide.body}
-          </p>
-
-          <ul className="flex flex-wrap gap-x-6 gap-y-2 mb-8">
-            {slide.points.map((p) => (
-              <li key={p} className="flex items-center gap-1.5 text-sm text-brand-100">
-                <CheckCircle size={13} className="text-accent-light flex-shrink-0" />
-                {p}
-              </li>
-            ))}
-          </ul>
-          </div>
-
-          <div className={`flex flex-col sm:flex-row gap-3 ${intro ? "hero-enter" : ""}`} style={intro ? ({ "--hero-step": 2 } as React.CSSProperties) : undefined}>
-            <Link href="/contact" className="btn-primary text-sm px-6 py-3">
-              Book Free Consultation
-              <ArrowRight size={14} />
-            </Link>
-            {current === 0 ? (
-              <Link
-                href="/pricing"
-                className="btn-motion inline-flex items-center justify-center gap-2 px-6 py-3 rounded-md border border-white/25 text-white font-semibold text-sm hover:bg-white/10"
+        <div className="container-page relative grid min-w-0 gap-10 py-12 sm:py-16 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:items-center lg:gap-14 lg:py-20">
+          <div className="min-w-0">
+            <AnimatePresence mode="wait" initial={false}>
+              <motion.div
+                key={current}
+                initial={{ opacity: 0, y: 12 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -8 }}
+                transition={{ duration: 0.35, ease: "easeOut" }}
+                className="min-w-0"
               >
-                View pricing <ArrowRight size={14} />
-              </Link>
-            ) : (
-              <a
-                href={`tel:${SITE.phoneRaw}`}
-                className="btn-motion inline-flex items-center justify-center gap-2 px-6 py-3 rounded-md border border-white/25 text-white font-semibold text-sm hover:bg-white/10"
-              >
-                <Phone size={14} />
-                {SITE.phone}
-              </a>
-            )}
-          </div>
-        </motion.div>
-        </AnimatePresence>
+                <span className="inline-flex items-center gap-2 rounded-full border border-accent-light/40 bg-accent-light/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-accent-light">
+                  <CheckCircle size={14} aria-hidden="true" />
+                  {slide.pillar}
+                </span>
+                <p className="mt-4 text-xs font-semibold uppercase tracking-[0.18em] text-brand-100">
+                  {slide.eyebrow}
+                </p>
+                <h1 className="mt-3 max-w-2xl min-h-[90px] text-4xl font-bold leading-tight text-white text-balance sm:min-h-[96px] sm:text-5xl lg:min-h-[120px] lg:text-6xl">
+                  {slide.heading} <span className="text-accent-light">{slide.highlight}</span>
+                </h1>
+                <p className="mt-5 max-w-xl min-h-[130px] text-base leading-relaxed text-brand-100 md:min-h-[84px] md:text-lg">
+                  {slide.body}
+                </p>
+                <ul className="mt-6 flex min-h-[48px] flex-wrap gap-x-6 gap-y-2">
+                  {slide.points.map((point) => (
+                    <li key={point} className="flex items-center gap-1.5 text-sm text-brand-100">
+                      <CheckCircle size={13} className="flex-shrink-0 text-accent-light" aria-hidden="true" />
+                      {point}
+                    </li>
+                  ))}
+                </ul>
+                <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+                  <Link href="/contact" className="btn-primary justify-center px-6 py-3 text-sm">
+                    Book Free Consultation
+                    <ArrowRight size={14} aria-hidden="true" />
+                  </Link>
+                  {slide.secondaryCta.kind === "phone" ? (
+                    <a
+                      href={slide.secondaryCta.href}
+                      className="inline-flex items-center justify-center gap-2 rounded-md border border-white/25 px-6 py-3 text-sm font-semibold text-white hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-light"
+                    >
+                      <Phone size={14} aria-hidden="true" />
+                      {slide.secondaryCta.label}
+                    </a>
+                  ) : (
+                    <Link
+                      href={slide.secondaryCta.href}
+                      className="inline-flex items-center justify-center gap-2 rounded-md border border-white/25 px-6 py-3 text-sm font-semibold text-white hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-light"
+                    >
+                      {slide.secondaryCta.label}
+                      <ArrowRight size={14} aria-hidden="true" />
+                    </Link>
+                  )}
+                </div>
+              </motion.div>
+            </AnimatePresence>
 
-        {/* Controls */}
-        <div className="flex items-center gap-3 mt-10">
-          {/* Dots */}
-          <div className="flex gap-2">
-            {SLIDES.map((_, i) => (
-              <button
-                key={i}
-                onClick={() => goTo(i)}
-                className={`h-1.5 rounded-full transition-all duration-300 ${
-                  i === current
-                    ? "w-6 bg-accent"
-                    : "w-1.5 bg-white/30 hover:bg-white/50"
-                }`}
-                aria-label={`Slide ${i + 1}`}
+            <div className="mt-9 flex flex-wrap items-center gap-4" role="group" aria-label="Hero slide controls">
+              <div className="flex items-center gap-2">
+                {SLIDES.map((item, index) => (
+                  <button
+                    key={item.image}
+                    type="button"
+                    onClick={() => goTo(index)}
+                    className={`h-2 rounded-full transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-light focus-visible:ring-offset-2 focus-visible:ring-offset-brand-dark ${
+                      index === current ? "w-7 bg-accent-light" : "w-2 bg-white/30 hover:bg-white/50"
+                    }`}
+                    aria-label={`Go to slide ${index + 1}: ${item.pillar}`}
+                    aria-current={index === current ? "true" : undefined}
+                    aria-pressed={index === current}
+                  />
+                ))}
+              </div>
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={prev}
+                  className="flex h-9 w-9 items-center justify-center rounded-full border border-white/20 text-white/70 hover:border-white/50 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-light"
+                  aria-label="Previous slide"
+                >
+                  <ChevronLeft size={16} aria-hidden="true" />
+                </button>
+                <button
+                  type="button"
+                  onClick={next}
+                  className="flex h-9 w-9 items-center justify-center rounded-full border border-white/20 text-white/70 hover:border-white/50 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-light"
+                  aria-label="Next slide"
+                >
+                  <ChevronRight size={16} aria-hidden="true" />
+                </button>
+              </div>
+              <span
+                className="ml-auto text-sm font-semibold tabular-nums text-brand-100"
+                aria-live="polite"
+                aria-atomic="true"
+              >
+                {current + 1}/{SLIDES.length}
+              </span>
+            </div>
+          </div>
+
+          <div className="relative min-w-0">
+            <div className="relative aspect-[4/3] min-w-0 overflow-hidden rounded-3xl border border-white/15 bg-brand-light shadow-2xl shadow-black/30 lg:aspect-[5/6]">
+              <AnimatePresence mode="wait" initial={false}>
+                <motion.div
+                  key={slide.image}
+                  className="absolute inset-0"
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  exit={{ opacity: 0 }}
+                  transition={{ duration: 0.35, ease: "easeInOut" }}
+                >
+                  <Image
+                    src={slide.image}
+                    alt={slide.imageAlt}
+                    fill
+                    priority={current === 0}
+                    sizes="(max-width: 1024px) 100vw, 42vw"
+                    className="object-cover"
+                    style={{ objectPosition: slide.imagePosition }}
+                  />
+                </motion.div>
+              </AnimatePresence>
+              <div
+                className="absolute inset-0 bg-gradient-to-t from-brand-dark/85 via-brand-dark/10 to-transparent"
+                aria-hidden="true"
               />
-            ))}
-          </div>
-
-          {/* Arrows */}
-          <div className="flex gap-1.5 ml-2">
-            <button
-              onClick={prev}
-              className="w-8 h-8 rounded-full border border-white/20 flex items-center justify-center text-white/60 hover:border-white/50 hover:text-white transition-colors"
-              aria-label="Previous slide"
-            >
-              <ChevronLeft size={15} />
-            </button>
-            <button
-              onClick={next}
-              className="w-8 h-8 rounded-full border border-white/20 flex items-center justify-center text-white/60 hover:border-white/50 hover:text-white transition-colors"
-              aria-label="Next slide"
-            >
-              <ChevronRight size={15} />
-            </button>
+              <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6">
+                <p className="inline-flex max-w-full rounded-xl border border-white/20 bg-brand-dark/80 px-3 py-2 text-xs font-semibold text-white backdrop-blur">
+                  {slide.panelNote}
+                </p>
+              </div>
+            </div>
           </div>
         </div>
-      </div>
 
-      {/* Navy separator bar */}
-      <div className="relative h-1.5 bg-accent/60" />
+        <div className="relative h-1.5 bg-accent/60" aria-hidden="true" />
 
-      {/* Stats cards — 4 flip cards */}
-      <div className="bg-brand relative">
-        <div className="container-page py-6">
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-            {STATS.map((s, i) => (
-              <StatCard key={s.label} value={s.value} label={s.label} back={STAT_BACKS[i]} />
-            ))}
+        <div className="relative bg-brand">
+          <div className="container-page py-6">
+            <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+              {STATS.map((stat, index) => (
+                <StatCard key={stat.label} value={stat.value} label={stat.label} back={STAT_BACKS[index]} />
+              ))}
+            </div>
           </div>
         </div>
-      </div>
-    </section>
-    </div>
+      </section>
     </MotionConfig>
   );
 }
