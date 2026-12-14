@@ -20,9 +20,9 @@ describe("Cycle 4 home hero", () => {
 
   it("renders the advisory pillar, headline, copy and two calls to action", () => {
     expect(html).toContain("Local advisory");
-    expect(html).toContain("Local accountants");
+    expect(html).toContain("The accountant");
     expect(html).toContain("Since 2017");
-    expect(html).toContain("Sikatrix adviser consulting with a client");
+    expect(html).toContain("Accountants meeting with a business team");
     expect(html).toContain("Book Free Consultation");
     expect(html).toContain("View pricing");
   });
