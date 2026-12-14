@@ -10,8 +10,8 @@ tags:
   - compliance
   - tax
   - SME
-featuredImage: "/photos/blog/financial-documents-calculator.jpg"
-featuredImageAlt: "Hands holding printed tax forms beside a pen and a phone showing a calculator"
+featuredImage: "/photos/blog/tax-deadline-calendar.jpg"
+featuredImageAlt: "Open desk planner showing a November calendar page with a cup of coffee on top"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"

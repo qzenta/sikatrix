@@ -9,8 +9,8 @@ tags:
   - compliance
   - tenders
   - eFiling
-featuredImage: "/photos/blog/tax-clearance-documents.jpg"
-featuredImageAlt: "Sunset over a sandy beach with a pier in the distance"
+featuredImage: "/photos/blog/signing-registration-documents.jpg"
+featuredImageAlt: "A person signing a document with a pen on a dark desk"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"

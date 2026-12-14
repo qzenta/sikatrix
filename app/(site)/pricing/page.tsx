@@ -190,7 +190,7 @@ export default function PricingPage() {
         subtitle="Fixed-fee accounting is our default, so you know what you are paying before we start. Hourly billing at R950 per hour applies only to advice, SARS audits, and objections."
         crumbs={[{ label: "Pricing" }]}
         size="sm"
-        bgImage="/photos/blog/financial-documents-calculator.jpg"
+        bgImage="/photos/blog/hr-payroll-laptop-review.jpg"
       />
 
       {/* Intro note */}

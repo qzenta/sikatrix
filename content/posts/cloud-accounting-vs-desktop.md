@@ -58,7 +58,7 @@ Desktop software (like older versions of Sage Pastel or QuickBooks Desktop) is i
 
 **Scalability:** Add users, features, or integrations as your business grows.
 
-[img]/photos/blog/laptop-accounting-software.jpg|Laptop on a white desk showing lines of code in a code editor|Cloud platforms like QuickBooks Online give your accountant and you simultaneous real-time access to the same data
+[img]/photos/blog/hr-payroll-laptop-review.jpg|Overhead view of hands pointing at printed pie charts and papers, with a phone and a cup of coffee nearby|Cloud platforms like QuickBooks Online give your accountant and you simultaneous real-time access to the same data
 
 ## Desktop Advantages
 

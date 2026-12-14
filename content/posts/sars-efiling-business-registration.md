@@ -9,8 +9,8 @@ tags:
   - company-registration
   - tax
   - compliance
-featuredImage: "/photos/blog/sars-efiling-laptop.jpg"
-featuredImageAlt: "Hands on a laptop keyboard showing a social media profile page, with a smartphone in the other hand"
+featuredImage: "/photos/blog/signing-registration-documents.jpg"
+featuredImageAlt: "A person signing a document with a pen on a dark desk"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
@@ -56,7 +56,7 @@ On the 'Manage Tax Types' screen, select 'Register New' or 'Add Tax Type'. Enter
 
 If the company has multiple tax types (PAYE, VAT), repeat this step for each, entering the relevant reference number and selecting the correct tax type. Each type may require a separate activation step.
 
-[img]/photos/blog/sars-efiling-laptop.jpg|Hands on a laptop keyboard showing a social media profile page, with a smartphone in the other hand|Once you add your company's tax reference number to your eFiling profile, all returns and correspondence become accessible online
+[img]/photos/blog/tax-computation-documents.jpg|A hand writing in a squared notebook with a tick-box checklist|Once you add your company's tax reference number to your eFiling profile, all returns and correspondence become accessible online
 
 ## Step 3: Activate the Correct Tax Types
 

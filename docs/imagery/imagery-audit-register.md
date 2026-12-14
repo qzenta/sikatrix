@@ -232,13 +232,13 @@ Every alt in `content/posts/*.md` (featuredImageAlt and inline images), `compone
 |---|---|---|
 | `/photos/blog/sars-tax-documents-review.jpg` | US Form 1040 with TAX coin blocks | posts: auto-assessment-2026-south-africa, coida-return-of-earnings-guide-south-africa, sars-tax-season-2026-filing-dates-south-africa; Tax Services service page content. RESOLVED: all references repointed, see Section H |
 | `/photos/blog/company-registration-meeting.jpg` | A web analytics chart, not a company registration scene | posts: registering-a-company-cipc-guide. RESOLVED: reference repointed, see Section H |
-| `/photos/blog/financial-documents-calculator.jpg` | US tax forms (withholding and estimated tax) | posts: annual-financial-statements-south-africa-guide, vat-registration-mandatory-threshold-south-africa |
-| `/photos/blog/mothers-day-gifts.jpg` | US dollar notes with a laptop and calculator, not gifts | posts: mothers-day-gifts-sars-donations-tax |
-| `/photos/blog/gift-giving-hands.jpg` | Glowing cell-like shapes on black, not gift giving | posts: mothers-day-gifts-sars-donations-tax |
-| `/photos/blog/tax-clearance-documents.jpg` | A beach sunset, not documents | posts: tax-clearance-certificate-south-africa |
-| `/photos/blog/sars-efiling-laptop.jpg` | A social media profile page on a laptop (a brand's website), not SARS eFiling | posts: sars-efiling-business-registration |
-| `/photos/blog/laptop-accounting-software.jpg` | A code editor, not accounting software | posts: cloud-accounting-vs-desktop |
-| `/photos/blog/tax-invoice-handover.jpg` | A warehouse interior, not an invoice handover | posts: vat-registration-when-and-how |
+| `/photos/blog/financial-documents-calculator.jpg` | US tax forms (withholding and estimated tax) | posts: annual-financial-statements-south-africa-guide, vat-registration-mandatory-threshold-south-africa. RESOLVED: all references repointed, see Section I |
+| `/photos/blog/mothers-day-gifts.jpg` | US dollar notes with a laptop and calculator, not gifts | posts: mothers-day-gifts-sars-donations-tax. RESOLVED: all references repointed, see Section I |
+| `/photos/blog/gift-giving-hands.jpg` | Glowing cell-like shapes on black, not gift giving | posts: mothers-day-gifts-sars-donations-tax. RESOLVED: all references repointed, see Section I |
+| `/photos/blog/tax-clearance-documents.jpg` | A beach sunset, not documents | posts: tax-clearance-certificate-south-africa. RESOLVED: all references repointed, see Section I |
+| `/photos/blog/sars-efiling-laptop.jpg` | A social media profile page on a laptop (a brand's website), not SARS eFiling | posts: sars-efiling-business-registration. RESOLVED: all references repointed, see Section I |
+| `/photos/blog/laptop-accounting-software.jpg` | A code editor, not accounting software | posts: cloud-accounting-vs-desktop. RESOLVED: all references repointed, see Section I |
+| `/photos/blog/tax-invoice-handover.jpg` | A warehouse interior, not an invoice handover | posts: vat-registration-when-and-how. RESOLVED: all references repointed, see Section I |
 | `/photos/blog/payroll-reconciliation-dual-screens.jpg` | A candlestick price chart on one laptop, not payroll reconciliation on dual screens | posts: cloud-accounting-vs-desktop, outsourced-payroll-accounting-how-they-connect, paye-payroll-updates-south-africa-2026-2027, sme-accounting-mistakes-south-africa |
 | `/photos/blog/hr-payroll-laptop-review.jpg` | Printed pages in a non-English language (remote-work statistics), not payroll or HR records | posts: bookkeeping-vs-accounting-sme-south-africa, paye-payroll-updates-south-africa-2026-2027, roe-deadline-employer-guide-2026, small-business-bookkeeping-mistakes |
 | `/photos/blog/vat-threshold-tablet-review.jpg` | A woman tearing a sheet of paper, no tablet | posts: vat-registration-threshold-2026-south-africa |
@@ -307,6 +307,25 @@ Both contradiction rows in Section F (`sars-tax-documents-review.jpg`, `company-
 | tax-clearance-certificate-south-africa | verified in real time (em dash) compliance is checked | verified in real time: compliance is checked |
 | workmens-compensation-south-africa | obligation under COIDA (em dash) delays result | obligation under COIDA: delays result |
 | coida-return-of-earnings-guide-south-africa | payroll records (em dash) accurate bookkeeping | payroll records: accurate bookkeeping |
+
+### I) Remaining contradictions (2026-12-14)
+
+Section F rows resolved here: `financial-documents-calculator.jpg`, `mothers-day-gifts.jpg`, `gift-giving-hands.jpg`, `tax-clearance-documents.jpg`, `sars-efiling-laptop.jpg`, `laptop-accounting-software.jpg`, `tax-invoice-handover.jpg`. No reference to any of them remains in posts, pages or templates; the image files are not deleted or overwritten. Replacements are existing object photos opened before use; none shows a foreign tax form, currency, a brand website or readable personal data, and no image appears twice in one post.
+
+Section F rows left open (not resolvable with an existing object photo in `public/photos/blog/`): `payroll-reconciliation-dual-screens.jpg` and `hr-payroll-laptop-review.jpg` (they are themselves the remaining object photos), `vat-threshold-tablet-review.jpg` (people photo), `/photos/locations/locations-hero.jpg`, and the services and industries images (`cloud-accounting-content.jpg`, `company-sec.jpg`, `smes.jpg`, `property.jpg`). These need new owner-approved photos.
+
+| File | Reference | Old image | New image | Old alt | New alt |
+|---|---|---|---|---|---|
+| annual-financial-statements-south-africa-guide | featuredImage | `/photos/blog/financial-documents-calculator.jpg` | `/photos/blog/tax-computation-documents.jpg` | Hands holding printed tax forms beside a pen and a phone showing a calculator | A hand writing in a squared notebook with a tick-box checklist |
+| vat-registration-mandatory-threshold-south-africa | featuredImage | `/photos/blog/financial-documents-calculator.jpg` | `/photos/blog/tax-deadline-calendar.jpg` | Hands holding printed tax forms beside a pen and a phone showing a calculator | Open desk planner showing a November calendar page with a cup of coffee on top |
+| mothers-day-gifts-sars-donations-tax | featuredImage | `/photos/blog/mothers-day-gifts.jpg` | `/photos/blog/tax-computation-documents.jpg` | A person typing on a laptop beside US dollar notes, a calculator and papers on a wooden desk | A hand writing in a squared notebook with a tick-box checklist |
+| mothers-day-gifts-sars-donations-tax | inline image | `/photos/blog/gift-giving-hands.jpg` | `/photos/blog/signing-registration-documents.jpg` | Close-up of glowing blue, pink and purple cell-like shapes on a black background | A person signing a document with a pen on a dark desk |
+| tax-clearance-certificate-south-africa | featuredImage | `/photos/blog/tax-clearance-documents.jpg` | `/photos/blog/signing-registration-documents.jpg` | Sunset over a sandy beach with a pier in the distance | A person signing a document with a pen on a dark desk |
+| sars-efiling-business-registration | featuredImage | `/photos/blog/sars-efiling-laptop.jpg` | `/photos/blog/signing-registration-documents.jpg` | Hands on a laptop keyboard showing a social media profile page, with a smartphone in the other hand | A person signing a document with a pen on a dark desk |
+| sars-efiling-business-registration | inline image | `/photos/blog/sars-efiling-laptop.jpg` | `/photos/blog/tax-computation-documents.jpg` | Hands on a laptop keyboard showing a social media profile page, with a smartphone in the other hand | A hand writing in a squared notebook with a tick-box checklist |
+| cloud-accounting-vs-desktop | inline image | `/photos/blog/laptop-accounting-software.jpg` | `/photos/blog/hr-payroll-laptop-review.jpg` | Laptop on a white desk showing lines of code in a code editor | Overhead view of hands pointing at printed pie charts and papers, with a phone and a cup of coffee nearby |
+| vat-registration-when-and-how | inline image | `/photos/blog/tax-invoice-handover.jpg` | `/photos/blog/tax-computation-documents.jpg` | Warehouse aisles with shelving racks holding boxes and yellow storage bins | A hand writing in a squared notebook with a tick-box checklist |
+| pricing page hero | template (decorative background, no alt) | `/photos/blog/financial-documents-calculator.jpg` | `/photos/blog/hr-payroll-laptop-review.jpg` | (none) | (none) |
 
 ### Guardrails / next decision points
 Remaining Review rows are proposed one page group at a time, with owner approval per image before any change.
