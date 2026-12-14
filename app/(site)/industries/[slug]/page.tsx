@@ -27,6 +27,7 @@ type IndustryDetail = {
   heroTitle: string;
   heroSubtitle: string;
   bgImage: string;
+  bgPosition?: string;
   contentImage: string;
   contentImageAlt: string;
   outcome: string;
@@ -218,8 +219,8 @@ const INDUSTRY_DATA: Record<string, IndustryDetail> = {
     heroTitle: "Accounting That Supports Your Mission",
     heroSubtitle: "We help NGOs achieve PBO status, prepare donor-ready financial statements, and maintain the compliance records that funders and SARS require.",
     bgImage: "/photos/industries/ngo-nonprofit-hero.jpg",
-    contentImage: "/photos/industries/ngo-nonprofit-content.jpg",
-    contentImageAlt: "Diverse South African NGO team and community volunteers working together on a project",
+    contentImage: "/photos/services/trust-services-hero.jpg",
+    contentImageAlt: "A young woman with curly hair at a desk with a laptop, taking a document folder from a colleague standing beside her",
     outcome: "With PBO status in place and annual accounts prepared to donor standards, your organisation is positioned to attract and retain funding. We ensure the financials never stand in the way of your mission.",
     highlight: "We've registered multiple NPOs for SARS PBO tax exemption status. We know the process.",
     services: [
@@ -287,9 +288,10 @@ const INDUSTRY_DATA: Record<string, IndustryDetail> = {
     metaDesc: "Project-based bookkeeping, WIP accounting, payroll, and tax for South African architects, engineers, quantity surveyors, and construction professionals.",
     heroTitle: "Accounting for Project-Based Professionals",
     heroSubtitle: "Architecture and engineering firms face unique financial challenges: WIP, project cost tracking, and professional practice compliance. We handle all of it.",
-    bgImage: "/photos/industries/architecture-engineering-hero.jpg",
+    bgImage: "/photos/industries/architecture-engineering-hero-v2.jpg",
+    bgPosition: "50% 30%",
     contentImage: "/photos/industries/architecture-engineering-content.jpg",
-    contentImageAlt: "Diverse South African architects and engineers reviewing project plans and financial schedules",
+    contentImageAlt: "A person with glasses seen from above at a white desk, typing on a laptop that shows charts, with a calculator, printed documents, a notebook and a cup of coffee",
     outcome: "Your project costs are tracked correctly, WIP is accounted for on every active contract, and you receive a clear monthly picture of which projects are profitable and which need attention.",
     highlight: "We track project profitability and keep your practice financially healthy.",
     services: [
@@ -389,6 +391,7 @@ export default async function IndustryPage({
         ]}
         cta={{ label: "Book a Free Consultation", href: "/contact" }}
         bgImage={data.bgImage}
+        bgPosition={data.bgPosition}
       />
 
       {/* Sidebar + main content */}

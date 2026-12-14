@@ -67,7 +67,8 @@ export default function IndustriesPage() {
         title="Accounting Built Around Your Industry"
         subtitle="Every sector has its own compliance rules. We know yours and apply them directly — from healthcare billing to NGO donor reporting."
         crumbs={[{ label: "Industries" }]}
-        bgImage="/photos/industries/industries-hero.jpg"
+        bgImage="/photos/industries/industries-hero-v2.jpg"
+        bgPosition="65% 15%"
       />
 
       {/* Grid */}

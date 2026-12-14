@@ -110,5 +110,23 @@ Section C supersedes the Section A decisions for the rows below. Owner decision 
 - Services index hero.
 - Service detail: annual-financial-statements hero and content; tax-services hero and content; bookkeeping; company-secretarial; business-permit-support; import-export-license hero and content; cloud-accounting content; trust-services content.
 
+### D) Industries: Stage 4 decisions (owner approval 2026-12-14)
+
+**Approved and implemented**
+
+| Page | Old image | New file | Source URL | Photographer | Licence | Owner approval | Implementation PR | Final size | Subject and focal point |
+|---|---|---|---|---|---|---|---|---|---|
+| Industries index hero (`app/(site)/industries/page.tsx`) | `/photos/industries/industries-hero.jpg` (kept; still used by the Midrand location hero) | `/photos/industries/industries-hero-v2.jpg` (I1) | https://unsplash.com/photos/ws6CJRzdOg8 (original 6016x4016) | Christina @ wocintechchat.com | Unsplash License (https://unsplash.com/license): free commercial use, attribution not required. Recognisable people: yes; model release not guaranteed by the platform. | Approved 2026-12-14 | PR 71 | 1600x1068 JPEG, 115863 bytes | Decorative CSS background (no alt). Subject: Black women in a meeting room, one seated in a teal jacket and one in the foreground speaking, with a presentation screen behind. background-position 65% 15% |
+| Industry: Architecture & Engineering hero (`app/(site)/industries/[slug]/page.tsx`) | `/photos/industries/architecture-engineering-hero.jpg` (kept) | `/photos/industries/architecture-engineering-hero-v2.jpg` (A1) | https://unsplash.com/photos/MThcHX1xBAs (original 6000x3376) | Wesley Pacifico | Unsplash License (https://unsplash.com/license): free commercial use, attribution not required. Recognisable people: yes; model release not guaranteed by the platform. | Approved 2026-12-14 | PR 71 | 1600x900 JPEG, 61965 bytes | Decorative CSS background (no alt). Subject: person in a white hard hat, seen from behind, holding up a site plan against a blue sky (face not visible). background-position 50% 30% |
+
+**Other rows**
+
+| Page | Image | Decision |
+|---|---|---|
+| Industry: NGOs & Nonprofits content image | `/photos/industries/ngo-nonprofit-content.jpg` | Replaced 2026-12-14 with existing /photos/services/trust-services-hero.jpg (owner delegated decision); old caption was untrue; file kept |
+| Industry: NGOs & Nonprofits hero | `/photos/industries/ngo-nonprofit-hero.jpg` | Review, replacement pending. The hero is a CSS background with no alt or caption, so there is nothing to correct. It shows volunteers unloading boxes of produce from a truck. |
+| Industry: Private Schools hero and content | `/photos/industries/private-schools-hero.jpg`, `/photos/industries/private-schools-content.jpg` | Retain (owner, 14 Dec) |
+| Industry: Architecture & Engineering content | `/photos/industries/architecture-engineering-content.jpg` | Retain image (owner, 14 Dec); alt corrected in PR 71 |
+
 ### Guardrails / next decision points
 Remaining Review rows are proposed one page group at a time, with owner approval per image before any change.
