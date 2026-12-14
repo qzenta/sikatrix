@@ -62,7 +62,7 @@ Regardless of employment status, the space claimed must be used **regularly and 
 
 A study that doubles as a children's homework room does not meet the test. A bedroom with a desk in the corner does not meet the test. If SARS audits the claim, they may request photographs and a floor plan — and those documents need to show a room that is unambiguously a dedicated office.
 
-[img]/photos/blog/tax-compliance-calendar-review.jpg|A Black man in a dark suit and tie writing on papers at a wooden table, with a laptop and a calculator|SARS expects a dedicated, specifically equipped room — a corner of a shared space does not satisfy the regularly and exclusively requirement
+[img]/photos/blog/tax-compliance-calendar-review.jpg|A Black man in a dark suit and tie writing on papers at a wooden table, with a laptop and a calculator|SARS expects a dedicated, specifically equipped room: a corner of a shared space does not satisfy the regularly and exclusively requirement
 
 ## What Expenses Can You Deduct?
 

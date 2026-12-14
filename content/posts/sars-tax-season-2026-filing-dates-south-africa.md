@@ -10,8 +10,8 @@ tags:
   - provisional tax
   - auto assessment
   - filing dates
-featuredImage: "/photos/blog/sars-tax-documents-review.jpg"
-featuredImageAlt: "Printed tax forms with three coin stacks spelling TAX and a pencil on a desk"
+featuredImage: "/photos/blog/tax-computation-documents.jpg"
+featuredImageAlt: "A hand writing in a squared notebook with a tick-box checklist"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
