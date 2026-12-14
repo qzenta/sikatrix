@@ -27,6 +27,7 @@ type IndustryDetail = {
   heroTitle: string;
   heroSubtitle: string;
   bgImage: string;
+  bgPosition?: string;
   contentImage: string;
   contentImageAlt: string;
   outcome: string;
@@ -287,7 +288,8 @@ const INDUSTRY_DATA: Record<string, IndustryDetail> = {
     metaDesc: "Project-based bookkeeping, WIP accounting, payroll, and tax for South African architects, engineers, quantity surveyors, and construction professionals.",
     heroTitle: "Accounting for Project-Based Professionals",
     heroSubtitle: "Architecture and engineering firms face unique financial challenges: WIP, project cost tracking, and professional practice compliance. We handle all of it.",
-    bgImage: "/photos/industries/architecture-engineering-hero.jpg",
+    bgImage: "/photos/industries/architecture-engineering-hero-v2.jpg",
+    bgPosition: "50% 30%",
     contentImage: "/photos/industries/architecture-engineering-content.jpg",
     contentImageAlt: "Diverse South African architects and engineers reviewing project plans and financial schedules",
     outcome: "Your project costs are tracked correctly, WIP is accounted for on every active contract, and you receive a clear monthly picture of which projects are profitable and which need attention.",
@@ -389,6 +391,7 @@ export default async function IndustryPage({
         ]}
         cta={{ label: "Book a Free Consultation", href: "/contact" }}
         bgImage={data.bgImage}
+        bgPosition={data.bgPosition}
       />
 
       {/* Sidebar + main content */}
