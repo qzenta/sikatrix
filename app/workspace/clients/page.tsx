@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { loadWorkspace } from "@/lib/workspace/load";
-import { allServices, CLIENT_FILTERS, filterClients, type ClientFilter } from "@/lib/workspace/rules";
+import { allServices, CLIENT_FILTERS, filterClients, NOT_SET, type ClientFilter } from "@/lib/workspace/rules";
 import Shell from "../_components/Shell";
 import { Table, Td, dash } from "../_components/ui";
 
@@ -56,7 +56,7 @@ export default async function ClientsPage({ searchParams }: { searchParams: SP }
                 <tr key={c.id ?? i}>
                   <Td>{c.id ? <Link className="font-medium text-brand underline" href={`/workspace/clients/${c.id}`}>{dash(c.name)}</Link> : dash(c.name)}</Td>
                   <Td>{dash(c.entityType)}</Td>
-                  <Td>{dash(c.status)}</Td>
+                  <Td>{c.status?.trim() ? c.status : NOT_SET}</Td>
                   <Td>{dash(c.onboardingStage)}</Td>
                   <Td>{c.services.length ? c.services.join(", ") : "–"}</Td>
                   <Td>{dash(c.fye)}</Td>

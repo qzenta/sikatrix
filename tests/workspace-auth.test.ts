@@ -19,7 +19,7 @@ const b64u = (b: ArrayBuffer | string) => {
 const alg = { name: "RSASSA-PKCS1-v1_5", modulusLength: 2048, publicExponent: new Uint8Array([1, 0, 1]), hash: "SHA-256" } as const;
 let good: CryptoKeyPair;
 let other: CryptoKeyPair;
-let jwks: { keys: JsonWebKey[] };
+let jwks: { keys: (JsonWebKey & { kid?: string })[] };
 
 async function sign(pair: CryptoKeyPair, claims: Record<string, unknown>) {
   const h = b64u(JSON.stringify({ alg: "RS256", kid: KID, typ: "JWT" }));
@@ -32,7 +32,7 @@ const validClaims = () => ({
   aud: [AUD],
   exp: Math.floor(Date.now() / 1000) + 600,
   iat: Math.floor(Date.now() / 1000),
-  email: "staff@example.com",
+  email: "daniel@sikatrix.com",
 });
 
 function req(path: string, host: string, token?: string) {
@@ -121,6 +121,29 @@ describe("workspace middleware (Cloudflare Access JWT)", () => {
       expect(res.status, path).toBe(200);
       expect(res.headers.get("x-robots-tag")).toContain("noindex");
       expect(res.headers.get("cache-control")).toContain("no-store");
+    }
+  });
+
+  it("allows only the named staff emails", async () => {
+    for (const email of ["daniel@sikatrix.com", "bernice@sikatrix.com", "Daniel@Sikatrix.com"]) {
+      const token = await sign(good, { ...validClaims(), email });
+      expect((await middleware(req("/workspace", "staff.sikatrix.com", token))).status, email).toBe(200);
+    }
+    for (const email of ["staff@example.com", "daniel@example.com", "", undefined]) {
+      const token = await sign(good, { ...validClaims(), email });
+      expect((await middleware(req("/workspace", "staff.sikatrix.com", token))).status, String(email)).toBe(403);
+    }
+  });
+
+  it("denies the workspace on every non-staff host even with a valid staff token", async () => {
+    const token = await sign(good, validClaims());
+    for (const host of ["sikatrix-git-feat.vercel.app", "sikatrix.vercel.app", "www.sikatrix.com", "sikatrix.com", "evil.example"]) {
+      for (const path of ["/workspace", "/workspace/clients", "/api/workspace/x"]) {
+        const res = await middleware(req(path, host, token));
+        expect(res.status, `${host}${path}`).toBe(403);
+        expect(res.headers.get("cache-control")).toContain("no-store");
+        expect(res.headers.get("x-robots-tag")).toContain("noindex");
+      }
     }
   });
 

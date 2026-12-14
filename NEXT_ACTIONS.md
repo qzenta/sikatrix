@@ -1,5 +1,17 @@
 # NEXT_ACTIONS.md
 
+## 2026-12-14 — PR B5 (SIK-GOV-2026-12-13-02) workspace security
+
+Branch: `feat/workspace-b5-security`.
+
+- Re-run `npm run check` after any further change; it must stay green (tsc, vitest, next build).
+- Review the intended security change: only `staff.sikatrix.com` and only `daniel@`/`bernice@sikatrix.com` may reach `/workspace`. Confirm this matches the Access policy before go-live.
+- Owner only: production env vars (`CF_ACCESS_TEAM_DOMAIN`, `CF_ACCESS_AUD`, `NOTION_CLIENT_WORKSPACE_TOKEN`), the Access app on `staff.sikatrix.com`, DNS, and the Vercel domain. Checklist in `docs/workspace-security.md`.
+- Open the PR for review with the B5 summary; do not merge or deploy without owner approval.
+- If `staff.sikatrix.com` is not the final host, update `WORKSPACE_HOST` in `lib/workspace/access-jwt.ts` before deployment.
+
+---
+
 ## 2026-12-14 — PR #61 (B4)
 
 - Re-run `npm test` and `npm run build` if further changes land on `feat/workspace-b4-views`.

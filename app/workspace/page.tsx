@@ -19,6 +19,7 @@ export default async function WorkspaceSummary() {
         const cards: [string, number, string][] = [
           ["Active clients", s.activeClients, "/workspace/clients?filter=active"],
           ["Prospects", s.prospects, "/workspace/clients"],
+          ["Status not set", s.statusNotSet, "/workspace/clients?filter=not-set"],
           ["Open engagements", s.openEngagements, "/workspace/engagements"],
           ["Deadlines overdue or due in 30 days", s.deadlinesOverdueOrSoon, "/workspace/deadlines"],
           ["Clients with missing items", s.clientsMissingInfo, "/workspace/missing-info"],

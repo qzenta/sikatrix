@@ -29,7 +29,7 @@ let jwks: { keys: JsonWebKey[] };
 
 async function token() {
   const h = b64u(JSON.stringify({ alg: "RS256", kid: KID }));
-  const p = b64u(JSON.stringify({ iss: `https://${TEAM}`, aud: [AUD], exp: Math.floor(Date.now() / 1000) + 600 }));
+  const p = b64u(JSON.stringify({ iss: `https://${TEAM}`, aud: [AUD], exp: Math.floor(Date.now() / 1000) + 600, email: "daniel@sikatrix.com" }));
   const sig = await crypto.subtle.sign("RSASSA-PKCS1-v1_5", pair.privateKey, new TextEncoder().encode(`${h}.${p}`));
   return `${h}.${p}.${b64u(sig)}`;
 }
@@ -72,6 +72,15 @@ describe("B1 gate covers every B4 route", () => {
     const sig = await crypto.subtle.sign("RSASSA-PKCS1-v1_5", other.privateKey, new TextEncoder().encode(`${h}.${p}`));
     const res = await middleware(req("/workspace/clients/abc-123", HOSTS[1], `${h}.${p}.${b64u(sig)}`));
     expect(res.status).toBe(403);
+  });
+
+  it("a valid staff token still fails every route on non-staff hosts", async () => {
+    const t = await token();
+    for (const host of HOSTS.filter((h) => h !== "staff.sikatrix.com")) {
+      for (const route of ROUTES) {
+        expect((await middleware(req(route, host, t))).status, `${host}${route}`).toBe(403);
+      }
+    }
   });
 
   it("a valid token passes every route and the response is private, no-store", async () => {
@@ -187,6 +196,17 @@ describe("rendered views (synthetic data)", () => {
     state.value = { ok: false };
     const out = await html("../app/workspace/page");
     expect(out).toContain("Workspace data is unavailable");
+  });
+
+  it("summary shows a 'Status not set' count and the not-set filter lists those clients", async () => {
+    state.value = { ...ok(), clients: [c({ id: "u1", name: "Unset Co", status: null }), c({ id: "cid-2", name: "Other Co", status: "Prospect", onboardingStage: null, vatRegistered: false })] };
+    const summary = await html("../app/workspace/page");
+    expect(summary).toContain("Status not set");
+    expect(summary).toContain("/workspace/clients?filter=not-set");
+    const listed = await html("../app/workspace/clients/page", { searchParams: Promise.resolve({ filter: "not-set" }) });
+    expect(listed).toContain("Unset Co");
+    expect(listed).toContain(">Not set<");
+    expect(listed).not.toContain("Other Co");
   });
 
   it("deadlines view lists VAT clients with the standard note and no VAT dates", async () => {
