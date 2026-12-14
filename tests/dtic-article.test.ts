@@ -70,7 +70,7 @@ describe("DTIC article update", () => {
 
   it("the post template emits Article schema", () => {
     const route = fs.readFileSync(
-      path.join(process.cwd(), "app", "resources", "[slug]", "page.tsx"),
+      path.join(process.cwd(), "app", "(site)", "resources", "[slug]", "page.tsx"),
       "utf8"
     );
     expect(route).toContain('"@type": "Article"');
