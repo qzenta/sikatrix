@@ -14,6 +14,7 @@ interface PageHeroProps {
   cta?: { label: string; href: string };
   size?: "sm" | "md" | "lg";
   bgImage?: string;
+  bgPosition?: string;
   goldLabel?: boolean;
 }
 
@@ -25,6 +26,7 @@ export default function PageHero({
   cta,
   size = "md",
   bgImage,
+  bgPosition = "center",
   goldLabel = false,
 }: PageHeroProps) {
   const padding =
@@ -36,8 +38,8 @@ export default function PageHero({
       {bgImage && (
         <>
           <div
-            className="absolute inset-0 bg-cover bg-center"
-            style={{ backgroundImage: `url(${bgImage})` }}
+            className="absolute inset-0 bg-cover"
+            style={{ backgroundImage: `url(${bgImage})`, backgroundPosition: bgPosition }}
           />
           {/* Base dark layer */}
           <div className="absolute inset-0 bg-brand-dark/70" />

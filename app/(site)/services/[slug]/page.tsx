@@ -141,20 +141,27 @@ const SERVICE_HERO_IMAGES: Record<string, string> = {
   "annual-financial-statements": "/photos/blog/tax-compliance-calendar-review.jpg",
   "tax-services":                "/photos/blog/efiling-tax-return.jpg",
   "bookkeeping":                 "/photos/services/bookkeeping.jpg",
-  "payroll":                     "/photos/services/payroll.jpg",
-  "cloud-accounting":            "/photos/blog/sars-section-210-review.jpg",
+  "payroll":                     "/photos/services/payroll-hero.jpg",
+  "cloud-accounting":            "/photos/services/cloud-accounting-hero.jpg",
   "company-secretarial":         "/photos/services/company-sec.jpg",
   "business-permit-support":     "/photos/services/permit-support.jpg",
   "import-export-license":       "/photos/services/import-export-hero.jpg",
-  "trust-services":              "/photos/blog/financial-documents-calculator.jpg",
+  "trust-services":              "/photos/services/trust-services-hero.jpg",
+};
+
+// Hero background focal points so faces stay in frame (default: center)
+const SERVICE_HERO_POSITIONS: Record<string, string> = {
+  "payroll":          "center 20%",
+  "cloud-accounting": "70% 35%",
+  "trust-services":   "40% 10%",
 };
 
 // Content section images — drop matching file in public/photos/services/ to override
-const SERVICE_CONTENT_IMAGES: Record<string, { src: string; alt: string }> = {
+const SERVICE_CONTENT_IMAGES: Record<string, { src: string; alt: string; position?: string }> = {
   "annual-financial-statements": { src: "/photos/blog/bookkeeping-review-meeting.jpg", alt: "Black South African accountant preparing annual financial statements at his desk" },
   "tax-services":                { src: "/photos/blog/sars-tax-documents-review.jpg", alt: "Tax practitioner reviewing SARS returns on a laptop with documents" },
   "bookkeeping":                 { src: "/photos/services/bookkeeping.jpg", alt: "Black South African male bookkeeper reviewing accounts and financial records on his desk" },
-  "payroll":                     { src: "/photos/services/payroll.jpg", alt: "Black South African male business professional managing payroll on a laptop" },
+  "payroll":                     { src: "/photos/services/payroll-hero.jpg", alt: "Black woman with braided hair working on a laptop at a desk beside a window", position: "center 30%" },
   "cloud-accounting":            { src: "/photos/services/cloud-accounting-content.jpg", alt: "Business owner accessing real-time financial data on cloud accounting software" },
   "company-secretarial":         { src: "/photos/services/company-sec.jpg", alt: "Black South African male professional reviewing CIPC company registration documents at his desk" },
   "business-permit-support":     { src: "/photos/services/permit-support.jpg", alt: "Black South African professional preparing financial documentation for a work permit application" },
@@ -544,6 +551,7 @@ export default async function ServicePage({
         ]}
         cta={{ label: "Book a Consultation", href: "/contact" }}
         bgImage={SERVICE_HERO_IMAGES[slug] ?? "/photos/services/service-default-hero.jpg"}
+        bgPosition={SERVICE_HERO_POSITIONS[slug]}
       />
 
       {/* Sidebar + Main content */}
@@ -638,6 +646,7 @@ export default async function ServicePage({
                         alt={SERVICE_CONTENT_IMAGES[slug].alt}
                         fill
                         className="object-cover"
+                        style={SERVICE_CONTENT_IMAGES[slug].position ? { objectPosition: SERVICE_CONTENT_IMAGES[slug].position } : undefined}
                         sizes="(max-width: 1024px) 100vw, 700px"
                         priority
                       />
