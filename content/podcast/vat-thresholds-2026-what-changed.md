@@ -12,7 +12,7 @@ featuredImage: "/photos/podcast/vat-thresholds-2026-what-changed-cover.png"
 featuredImageAlt: "Sikatrix brand mark"
 author:
   name: "Sikatrix Business Accountants"
-  title: "SAIPA Professional Accountants (SA)"
+  title: "Led by Daniel Amoah, SAIPA Professional Accountant (SA)"
 publishDate: "2026-09-13"
 rssGeneratedDate: "2026-09-12"
 sourceArticles:

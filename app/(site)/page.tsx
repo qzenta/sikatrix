@@ -15,7 +15,7 @@ import { buildWebSiteSchema } from "@/lib/metadata";
 export const metadata: Metadata = {
   title: { absolute: "Accountants in Alberton | Sikatrix Business Accountants" },
   description:
-    "SAIPA-registered accountants and SARS Tax Practitioners serving SMEs, startups and NGOs across Alberton, Johannesburg and Gauteng. Cloud accounting, tax, payroll and compliance.",
+    "Led by Daniel Amoah, SAIPA-registered Professional Accountant (SA) and SARS Tax Practitioner. Serving SMEs, startups and NGOs across Alberton, Johannesburg and Gauteng. Cloud accounting, tax, payroll and compliance.",
   alternates: { canonical: "https://www.sikatrix.com" },
 };
 

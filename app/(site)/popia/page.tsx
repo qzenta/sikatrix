@@ -49,7 +49,7 @@ export default function PopiaPage() {
             <ul>
               <li>To provide accounting, bookkeeping, payroll, and tax services</li>
               <li>To submit returns to SARS and documents to CIPC on your behalf</li>
-              <li>To meet our professional obligations as SAIPA members and SARS Tax Practitioners</li>
+              <li>To meet our professional obligations as a SAIPA member and SARS Tax Practitioner</li>
               <li>To communicate service-related information, deadline reminders, and compliance alerts</li>
               <li>To comply with anti-money laundering (FICA) obligations where applicable</li>
               <li>To send marketing communications (with your consent)</li>

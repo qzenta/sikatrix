@@ -144,7 +144,7 @@ Practically, that means starting your renewal paperwork well before your existin
 
 ## How Sikatrix Assists With DTIC Waiver and Renewal Applications
 
-We are SAIPA-registered accountants and SARS-registered Tax Practitioners based in Alberton, Gauteng, with direct experience preparing DTIC recommendation and waiver documentation. Our support covers:
+Sikatrix is led by Daniel Amoah, a SAIPA-registered Professional Accountant (SA) and SARS-registered Tax Practitioner, based in Alberton, Gauteng, with direct experience preparing DTIC recommendation and waiver documentation. Our support covers:
 
 - **Factual Findings Reports** prepared under ISRS 4400, scoped correctly for either a first-time application or a renewal.
 - **Representation letters** drafted for your signature, matching DTIC's requirements.

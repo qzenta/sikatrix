@@ -40,7 +40,7 @@ const SLIDES: HeroSlide[] = [
     eyebrow: "Alberton · Johannesburg · Gauteng",
     heading: "The accountant",
     highlight: "Alberton calls first",
-    body: "SAIPA-registered accountants and SARS Tax Practitioners. Since 2017, we have helped Gauteng businesses with fixed-fee quotes, same-day responses and no year-end surprises.",
+    body: "Led by Daniel Amoah, SAIPA-registered Professional Accountant (SA) and SARS Tax Practitioner. Since 2017, we have helped Gauteng businesses with fixed-fee quotes, same-day responses and no year-end surprises.",
     points: ["Fixed-fee quotes upfront", "Same-day responses"],
     image: "/photos/home/hero-slide-1.jpg",
     imageAlt: "Black businesswoman presenting financial results to colleagues",

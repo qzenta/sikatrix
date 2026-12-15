@@ -82,7 +82,7 @@ export async function GET() {
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="${feedUrl}" rel="self" type="application/rss+xml" />
     <language>en-za</language>
     <copyright>© ${new Date().getFullYear()} Sikatrix Business Accountants</copyright>
-    <description>Short, practical audio briefings from Sikatrix Business Accountants — SAIPA-registered Professional Accountants and SARS-registered Tax Practitioners based in Alberton, Gauteng — on SARS compliance, tax, and bookkeeping for South African SMEs.</description>
+    <description>Short, practical audio briefings from Sikatrix Business Accountants, led by Daniel Amoah, a SAIPA-registered Professional Accountant (SA) and SARS-registered Tax Practitioner, based in Alberton, Gauteng, on SARS compliance, tax, and bookkeeping for South African SMEs.</description>
     <lastBuildDate>${lastBuildDate}</lastBuildDate>
     <itunes:author>Sikatrix Business Accountants</itunes:author>
     <itunes:type>episodic</itunes:type>

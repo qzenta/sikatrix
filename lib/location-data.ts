@@ -23,13 +23,13 @@ export const LOCATION_DETAILS: LocationDetail[] = [
     isHQ: true,
     metaTitle: "Accountants in Alberton | Sikatrix Business Accountants",
     metaDescription:
-      "Sikatrix Business Accountants is based in Alberton, Gauteng. SAIPA-registered accountants and SARS Tax Practitioners serving Alberton SMEs, sole proprietors, NGOs and professionals. Call (011) 867-2550.",
+      "Sikatrix Business Accountants is based in Alberton, Gauteng. Led by Daniel Amoah, SAIPA-registered Professional Accountant (SA) and SARS Tax Practitioner, serving Alberton SMEs, sole proprietors, NGOs and professionals. Call (011) 867-2550.",
     headline: "Your Trusted Accountants in Alberton — Based Right Here",
     intro:
       "Sikatrix Business Accountants is headquartered at 42 Hennie Alberts Street, Brackenhurst, Alberton. We're not a remote firm operating from another province. We're your neighbours, and we've been part of the Alberton business community since 2017.",
     bodyParagraphs: [
       "Alberton is home to a diverse and growing business community — from established manufacturers in New Redruth and Alrode to professional practices in Eden Glen and retailers across Brackendowns. We've served them all, and we understand the financial pressures and opportunities unique to this area.",
-      "As SAIPA-registered Professional Accountants and SARS Tax Practitioners, we provide Alberton businesses with the same quality of financial services you'd expect from a Sandton firm — without the Sandton rates or the impersonal service.",
+      "As a practice led by a SAIPA-registered Professional Accountant (SA) and SARS Tax Practitioner, we provide Alberton businesses with the same quality of financial services you'd expect from a Sandton firm, without the Sandton rates or the impersonal service.",
       "Whether you're a sole trader just starting out, an established SME needing monthly bookkeeping and payroll, or a nonprofit requiring donor-compliant financial statements — Sikatrix is your local partner.",
       "We've built our reputation in Alberton on one simple principle: be the accountant your business actually needs, not the one who only surfaces at year-end.",
     ],
@@ -69,7 +69,7 @@ export const LOCATION_DETAILS: LocationDetail[] = [
     isHQ: false,
     metaTitle: "Accountants in Johannesburg | Sikatrix Business Accountants",
     metaDescription:
-      "Cloud-based accounting and tax services for Johannesburg businesses. SAIPA-registered accountants and SARS Tax Practitioners. Bookkeeping, payroll, tax returns and compliance.",
+      "Cloud-based accounting and tax services for Johannesburg businesses. Led by Daniel Amoah, SAIPA-registered Professional Accountant (SA) and SARS Tax Practitioner. Bookkeeping, payroll, tax returns and compliance.",
     headline: "Cloud-Based Accounting for Johannesburg Businesses",
     intro:
       "Greater Johannesburg is South Africa's commercial engine — and its businesses deserve accounting partners who can keep pace. Sikatrix delivers professional, cloud-based financial management to Johannesburg SMEs with the speed and responsiveness the city demands.",
@@ -115,7 +115,7 @@ export const LOCATION_DETAILS: LocationDetail[] = [
     isHQ: false,
     metaTitle: "Accountants in Sandton | Sikatrix Business Accountants",
     metaDescription:
-      "Professional accounting and tax services for Sandton businesses. SAIPA-registered accountants providing bookkeeping, payroll, tax planning and SARS compliance. Cloud-based delivery.",
+      "Professional accounting and tax services for Sandton businesses. Led by Daniel Amoah, SAIPA-registered Professional Accountant (SA) and SARS Tax Practitioner, providing bookkeeping, payroll, tax planning and SARS compliance. Cloud-based delivery.",
     headline: "Professional Tax & Accounting Services for Sandton Businesses",
     intro:
       "Sandton is the financial hub of Africa — and the businesses that operate here expect financial partners who match their pace and professionalism. Sikatrix brings SAIPA-registered accounting expertise to Sandton companies via a modern, cloud-based delivery model.",
@@ -253,7 +253,7 @@ export const LOCATION_DETAILS: LocationDetail[] = [
     isHQ: false,
     metaTitle: "Accountants in Germiston | Sikatrix Business Accountants",
     metaDescription:
-      "Professional accounting, bookkeeping, payroll and tax services for Germiston businesses. SAIPA-registered accountants and SARS Tax Practitioners. Cloud-based delivery from our Alberton office.",
+      "Professional accounting, bookkeeping, payroll and tax services for Germiston businesses. Led by Daniel Amoah, SAIPA-registered Professional Accountant (SA) and SARS Tax Practitioner. Cloud-based delivery from our Alberton office.",
     headline: "Professional Accounting & Tax Services in Germiston",
     intro:
       "Sikatrix Business Accountants serves Germiston's diverse business community — from Wadeville's industrial operators to Germiston CBD's growing SMEs. Our cloud-based model delivers professional, responsive accounting and tax services with the personal touch of a local firm.",
@@ -299,7 +299,7 @@ export const LOCATION_DETAILS: LocationDetail[] = [
     isHQ: false,
     metaTitle: "Accountants in Boksburg | Sikatrix Business Accountants",
     metaDescription:
-      "Professional accounting, bookkeeping, payroll and tax services for Boksburg businesses. SAIPA-registered accountants and SARS Tax Practitioners serving the East Rand. Cloud-based delivery from our Alberton office.",
+      "Professional accounting, bookkeeping, payroll and tax services for Boksburg businesses. Led by Daniel Amoah, SAIPA-registered Professional Accountant (SA) and SARS Tax Practitioner, serving the East Rand. Cloud-based delivery from our Alberton office.",
     headline: "Professional Accounting & Tax Services in Boksburg",
     intro:
       "Boksburg sits at the commercial and logistical heart of Ekurhuleni — and its businesses deserve accounting partners who understand the pace of the East Rand. Sikatrix brings SAIPA-registered accounting expertise to Boksburg SMEs through a modern, cloud-based delivery model.",
@@ -345,7 +345,7 @@ export const LOCATION_DETAILS: LocationDetail[] = [
     isHQ: false,
     metaTitle: "Accountants in Midrand | Sikatrix Business Accountants",
     metaDescription:
-      "Professional accounting, payroll, and tax services for Midrand businesses. Specialising in manufacturing, plastics, and industrial sectors. SAIPA-registered accountants and SARS Tax Practitioners. Cloud-based delivery.",
+      "Professional accounting, payroll, and tax services for Midrand businesses. Specialising in manufacturing, plastics, and industrial sectors. Led by Daniel Amoah, SAIPA-registered Professional Accountant (SA) and SARS Tax Practitioner. Cloud-based delivery.",
     headline: "Professional Accounting for Midrand's Growing Business Community",
     intro:
       "Midrand has evolved from a commuter corridor into one of Gauteng's most strategically valuable business addresses — home to manufacturers, logistics operators, tech companies, and a growing base of professional services firms. Sikatrix brings SAIPA-registered accounting and tax expertise to Midrand businesses through a modern, cloud-based model.",

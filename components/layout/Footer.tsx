@@ -32,7 +32,7 @@ export default function Footer() {
             />
           </Link>
           <p className="text-sm leading-relaxed text-neutral-400 mb-5">
-            SAIPA-registered accountants and SARS Tax Practitioners. Cloud-based accounting,
+            Led by Daniel Amoah, SAIPA-registered Professional Accountant (SA) and SARS Tax Practitioner. Cloud-based accounting,
             tax, and compliance for South African businesses.
           </p>
           <div className="flex gap-3">

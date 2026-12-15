@@ -13,7 +13,7 @@ import { buildPersonSchema, buildBreadcrumbSchema } from "@/lib/metadata";
 export const metadata: Metadata = {
   title: { absolute: "About Sikatrix Business Accountants | SAIPA-Registered, Alberton" },
   description:
-    "Learn about Sikatrix Business Accountants — SAIPA-registered professionals serving SMEs, startups, and NGOs across Gauteng since 2017.",
+    "Learn about Sikatrix Business Accountants, led by Daniel Amoah, a SAIPA-registered Professional Accountant (SA), serving SMEs, startups, and NGOs across Gauteng since 2017.",
   alternates: { canonical: "https://www.sikatrix.com/about" },
 };
 
