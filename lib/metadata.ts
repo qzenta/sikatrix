@@ -149,12 +149,12 @@ export function buildLocalBusinessSchema(locationName?: string) {
     ],
     geo: {
       "@type": "GeoCoordinates",
-      latitude: -26.2844,
-      longitude: 28.1218,
+      latitude: -26.3138525,
+      longitude: 28.0959574,
     },
     hasMap: "https://maps.google.com/?q=42+Hennie+Alberts+Street,+Brackenhurst,+Alberton,+1448",
     currenciesAccepted: "ZAR",
-    paymentAccepted: "Cash, EFT, Credit Card",
+    paymentAccepted: "EFT",
     image: `${SITE.url}/logo.png`,
     sameAs: [
       SITE.social.facebook,

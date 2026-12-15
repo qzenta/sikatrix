@@ -3,6 +3,7 @@ import Hero from "@/components/home/Hero";
 import TrustBar from "@/components/home/TrustBar";
 import ServicesGrid from "@/components/home/ServicesGrid";
 import HowItWorks from "@/components/home/HowItWorks";
+import GoogleReviews from "@/components/home/GoogleReviews";
 import PricingTeaser from "@/components/home/PricingTeaser";
 import LeadMagnet from "@/components/home/LeadMagnet";
 import Reveal from "@/components/Reveal";
@@ -29,6 +30,7 @@ export default function HomePage() {
       <Hero />
       <ServicesGrid limit={4} />
       <HowItWorks />
+      <GoogleReviews />
       <PricingTeaser />
       <TrustBar />
       <LeadMagnet />
