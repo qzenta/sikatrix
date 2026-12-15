@@ -3,7 +3,7 @@ export const SITE = {
   shortName: "Sikatrix",
   tagline: "Accounting That Works for Your World",
   description:
-    "SAIPA-registered accountants and SARS Tax Practitioners serving SMEs, startups, and NGOs across South Africa. Cloud-based accounting, tax, payroll and compliance.",
+    "Led by Daniel Amoah, SAIPA-registered Professional Accountant (SA) and SARS Tax Practitioner. Serving SMEs, startups, and NGOs across South Africa. Cloud-based accounting, tax, payroll and compliance.",
   url: "https://www.sikatrix.com",
   email: "info@sikatrix.com",
   phone: "(011) 867-2550",
@@ -55,7 +55,7 @@ export const SERVICES = [
     summary:
       "Individual and corporate tax returns, provisional tax, and SARS dispute resolution.",
     description:
-      "Our SARS-registered Tax Practitioners handle everything from ITR12 personal returns to provisional tax submissions — minimising your liability and keeping you compliant.",
+      "Daniel Amoah, our SARS-registered Tax Practitioner, handles everything from ITR12 personal returns to provisional tax submissions, minimising your liability and keeping you compliant.",
   },
   {
     slug: "bookkeeping",

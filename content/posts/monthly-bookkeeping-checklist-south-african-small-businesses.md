@@ -119,7 +119,7 @@ The businesses that fall behind on this usually don't fail at any single step �
 
 ## How Sikatrix Helps
 
-We are SAIPA-registered Professional Accountants based in Alberton, Gauteng. If you'd rather not run this checklist yourself every month, our bookkeeping service covers the full list above as a standing monthly engagement — transaction capture, reconciliations, debtor and creditor management, and monthly management reports — reviewed by a qualified accountant, not just a data-entry function.
+Sikatrix is led by Daniel Amoah, a SAIPA-registered Professional Accountant (SA) and SARS-registered Tax Practitioner, based in Alberton, Gauteng. If you'd rather not run this checklist yourself every month, our bookkeeping service covers the full list above as a standing monthly engagement: transaction capture, reconciliations, debtor and creditor management, and monthly management reports, reviewed by a qualified accountant, not just a data-entry function.
 
 ---
 

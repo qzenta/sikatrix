@@ -82,7 +82,7 @@ This is not a decision to make from a rule of thumb — it needs an actual look 
 
 ## How Sikatrix Helps
 
-We are SAIPA-registered Professional Accountants and SARS-registered Tax Practitioners based in Alberton, Gauteng. When clients are weighing voluntary VAT registration, we:
+Sikatrix is led by Daniel Amoah, a SAIPA-registered Professional Accountant (SA) and SARS-registered Tax Practitioner, based in Alberton, Gauteng. When clients are weighing voluntary VAT registration, we:
 
 - Model the actual cash flow impact of registering — input VAT claims against the compliance cost — using your real numbers, not a generic rule of thumb
 - Assess whether your customer base makes voluntary registration a net positive or a net cost

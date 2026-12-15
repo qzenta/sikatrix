@@ -99,7 +99,7 @@ A rough guide, though every business is different:
 
 ## How Sikatrix Helps
 
-We are SAIPA-registered Professional Accountants and SARS-registered Tax Practitioners based in Alberton, Gauteng. We offer both functions, structured around what your business actually needs:
+Sikatrix is led by Daniel Amoah, a SAIPA-registered Professional Accountant (SA) and SARS-registered Tax Practitioner, based in Alberton, Gauteng. We offer both functions, structured around what your business actually needs:
 
 - **Monthly bookkeeping** — transaction capture, bank reconciliations, debtor and creditor management, and monthly management reports
 - **Annual Financial Statements** compiled to IFRS for SMEs, signed by a SAIPA Professional Accountant

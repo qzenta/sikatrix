@@ -114,7 +114,7 @@ Some applicants try to use a sole proprietorship to satisfy the business visa re
 
 ## How Sikatrix Assists With Permit Applications
 
-We are SAIPA-registered accountants and SARS-registered Tax Practitioners based in Alberton, Gauteng. Our permit support service covers:
+Sikatrix is led by Daniel Amoah, a SAIPA-registered Professional Accountant (SA) and SARS-registered Tax Practitioner, based in Alberton, Gauteng. Our permit support service covers:
 
 **CIPC company registration** — Setting up the correct entity type, appointing directors, and obtaining the registration certificate and COR14.3 (Certificate to Commence Business).
 

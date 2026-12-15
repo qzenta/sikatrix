@@ -161,7 +161,7 @@ export default function TaxCalculatorPage() {
               <div className="rounded-xl bg-accent p-5 text-white">
                 <p className="text-sm font-semibold mb-1">Not sure what applies to you?</p>
                 <p className="text-xs text-white/80 mb-4 leading-relaxed">
-                  Our tax practitioners handle everything — returns, provisional tax, objections, and more.
+                  Daniel Amoah, our SARS-registered tax practitioner, handles everything: returns, provisional tax, objections, and more.
                 </p>
                 <a href="/contact" className="inline-flex items-center gap-2 bg-white text-accent text-xs font-bold px-4 py-2 rounded-lg hover:bg-white/90 transition-colors">
                   Book free consultation →

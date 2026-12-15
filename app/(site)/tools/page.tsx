@@ -152,8 +152,8 @@ export default function ToolsPage() {
             Need a calculation we don&apos;t cover yet?{" "}
             <Link href="/contact" className="text-accent-light hover:underline font-medium">
               Ask us directly
-            </Link>{" "}
-            — our tax practitioners handle complex scenarios every day.
+            </Link>
+            . Daniel Amoah, our SARS-registered tax practitioner, handles complex scenarios every day.
           </p>
         </div>
       </section>
