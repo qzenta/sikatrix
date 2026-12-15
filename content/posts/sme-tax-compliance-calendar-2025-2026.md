@@ -13,28 +13,29 @@ tags:
   - payroll
   - CIPC
 featuredImage: "/photos/blog/tax-compliance-calendar-review.jpg"
-featuredImageAlt: "A Black businessman and businesswoman in a wood-panelled meeting room, looking at a tablet together and smiling"
+featuredImageAlt: "A Black man in a dark suit and tie writing on papers at a wooden table, with a laptop and a calculator"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
-publishDate: "2026-02-23"
+publishDate: "2026-05-11"
 updatedDate: "2026-12-15"
-readTime: "8 min read"
-featured: false
-topicCluster: "tax-planning"
+readTime: "10 min read"
+featured: true
+topicCluster: "sars"
 relatedServices:
   - "tax-services"
-  - "sars-representation"
-  - "company-secretarial"
+  - "bookkeeping"
+  - "payroll"
+  - "cloud-accounting"
 relatedPosts:
-  - "sars-compliance-calendar-2026-27-2027-28"
   - "sars-provisional-tax-guide-2025"
-  - "payroll-tax-registration-sars-south-africa"
+  - "paye-uif-sdl-explained"
+  - "vat-registration-when-and-how"
 social:
-  ogTitle: "SA SME Tax & Compliance Calendar 2025/2026 | Sikatrix"
-  ogDescription: "Every SARS, CIPC, and payroll deadline for South African small businesses in 2025/2026. Month-by-month guide."
+  ogTitle: "SA SME Tax & Compliance Calendar 2025/2026 | Every Deadline | Sikatrix"
+  ogDescription: "Month-by-month guide to every SARS, CIPC, and payroll deadline for South African small businesses. Never miss a submission again."
   twitterCard: "summary_large_image"
-newsletterSegment: "sars-compliance"
+newsletterSegment: "sars"
 ---
 
 *This calendar covers the 2025/26 tax year, which ended on 28 February 2026. For current deadlines, use our [SARS Compliance Calendar for 2026/27 and 2027/28](/tools/sars-compliance-calendar).*

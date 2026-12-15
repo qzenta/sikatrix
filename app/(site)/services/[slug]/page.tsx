@@ -256,7 +256,7 @@ const SERVICE_DETAILS: Record<string, { outcome: string; benefits: string[]; faq
       },
       {
         q: "How long does a SARS VAT refund take?",
-        a: "SARS is required to pay VAT refunds within 21 days of receiving a valid return. In practice, refunds may take longer if SARS selects the return for verification. We submit VAT returns with complete supporting documentation to minimise the risk of delays.",
+        a: "SARS is required to pay VAT refunds within 21 business days of receiving a valid return. In practice, refunds may take longer if SARS selects the return for verification. We submit VAT returns with complete supporting documentation to minimise the risk of delays.",
       },
     ],
   },

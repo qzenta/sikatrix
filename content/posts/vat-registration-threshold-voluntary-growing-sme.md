@@ -20,17 +20,15 @@ readTime: "6 min read"
 featured: false
 topicCluster: "vat"
 relatedServices:
-  - "vat-registration-sars"
   - "tax-services"
+  - "bookkeeping"
 relatedPosts:
-  - "vat-registration-threshold-2026-south-africa"
-  - "vat-registration-mandatory-threshold-south-africa"
+  - "vat-registration-when-and-how"
   - "sars-automatic-vat-registration-2026"
 social:
-  ogTitle: "VAT Registration Thresholds and Voluntary Registration for a Growing SME | Sikatrix"
-  ogDescription: "The compulsory and voluntary VAT thresholds, and when registering early actually makes sense for a growing SME."
+  ogTitle: "VAT Thresholds and Voluntary Registration for SMEs | Sikatrix"
+  ogDescription: "Compulsory VAT registration isn't the only option. A practising accountant explains when voluntary registration actually benefits a growing South African SME."
   twitterCard: "summary_large_image"
-newsletterSegment: "vat"
 ---
 
 Most conversations about VAT registration treat it as something that happens to you — you cross a threshold, SARS notices, you register. That's true for compulsory registration. What gets overlooked is that voluntary registration is also available well before you hit that threshold, and for the right business, registering early can genuinely work in your favour rather than being an administrative burden you're avoiding for as long as possible.
@@ -44,7 +42,7 @@ Following the 2026 Budget, the VAT registration thresholds changed effective 1 A
 - **Compulsory registration threshold:** R2.3 million in taxable supplies over any rolling 12-month period (up from R1 million before 1 April 2026)
 - **Voluntary registration threshold:** R120,000 in taxable supplies over any rolling 12-month period (up from R50,000 before 1 April 2026)
 
-Compulsory registration is not optional once you cross R2.3 million — you're legally required to apply within 21 days of crossing the threshold, and SARS can and does register businesses automatically if you don't. Voluntary registration, by contrast, is available to any business with taxable supplies above R120,000 that chooses to register before being forced to.
+Compulsory registration is not optional once you cross R2.3 million, you're legally required to apply within 21 days of crossing the threshold, and SARS can and does register businesses automatically if you don't. Voluntary registration, by contrast, is available to any business with taxable supplies above R120,000 that chooses to register before being forced to.
 
 ## Why Would You Register Before You Have To?
 
