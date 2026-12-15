@@ -171,9 +171,13 @@ describe("workspace middleware (Cloudflare Access JWT)", () => {
 
 describe("workspace noindex configuration", () => {
   it("robots.txt disallows /workspace", () => {
-    const rules = robots().rules as { disallow: string[] };
-    expect(rules.disallow).toContain("/workspace");
-    expect(rules.disallow).toContain("/api/");
+    const rules = robots().rules as { userAgent?: string | string[]; disallow?: string | string[] }[];
+    const star = rules.find((r) => r.userAgent === "*");
+    const disallow = Array.isArray(star?.disallow) ? star.disallow : [star?.disallow];
+    expect(disallow).toContain("/workspace");
+    expect(disallow).toContain("/api/");
+    const gpt = rules.find((r) => r.userAgent === "GPTBot");
+    expect(gpt?.disallow).toBe("/");
   });
 
   it("next.config sets noindex and no-store headers for workspace routes", async () => {

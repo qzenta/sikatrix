@@ -14,7 +14,7 @@ import {
   getRelatedPosts,
 } from "@/lib/blog";
 import { SERVICES, LOCATIONS, SITE } from "@/lib/site";
-import { buildBreadcrumbSchema } from "@/lib/metadata";
+import { buildBreadcrumbSchema, ORG_ID, PERSON_ID } from "@/lib/metadata";
 
 // Deliberate internal backlinking: each article links to its most relevant services
 const ARTICLE_SERVICE_MAP: Record<string, string[]> = {
@@ -162,23 +162,16 @@ export default async function BlogPostPage({
     description: post.description,
     datePublished: post.publishDate,
     dateModified: post.updatedDate ?? post.publishDate,
-    image: post.featuredImage || undefined,
+    image: post.featuredImage ? `${SITE.url}${post.featuredImage}` : undefined,
     keywords: post.tags.join(", "),
     author: {
       "@type": "Person",
+      "@id": PERSON_ID,
       name: post.author.name,
       jobTitle: post.author.title,
-      worksFor: {
-        "@type": "AccountingService",
-        name: SITE.name,
-        url: SITE.url,
-      },
+      url: `${SITE.url}/about`,
     },
-    publisher: {
-      "@type": "AccountingService",
-      name: SITE.name,
-      url: SITE.url,
-    },
+    publisher: { "@id": ORG_ID },
     url: articleUrl,
   };
 

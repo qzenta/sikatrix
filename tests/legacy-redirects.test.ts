@@ -238,8 +238,9 @@ describe("WordPress dead paths", () => {
 describe("robots.txt", () => {
   it("disallows legacy WordPress and query patterns and points at the sitemap", () => {
     const result = robots();
-    const rules = result.rules as { disallow?: string | string[] };
-    const disallow = Array.isArray(rules.disallow) ? rules.disallow : [rules.disallow];
+    const rules = result.rules as { userAgent?: string | string[]; disallow?: string | string[] }[];
+    const star = rules.find((r) => r.userAgent === "*");
+    const disallow = Array.isArray(star?.disallow) ? star.disallow : [star?.disallow];
     for (const p of [
       "/api/",
       "/wp-admin/",
@@ -257,6 +258,8 @@ describe("robots.txt", () => {
     ]) {
       expect(disallow, `robots should disallow ${p}`).toContain(p);
     }
+    const gpt = rules.find((r) => r.userAgent === "GPTBot");
+    expect(gpt?.disallow).toBe("/");
     expect(result.sitemap).toBe(`${SITE.url}/sitemap.xml`);
   });
 });

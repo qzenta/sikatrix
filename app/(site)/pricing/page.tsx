@@ -129,7 +129,7 @@ export default function PricingPage() {
   const offersSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "Accounting & Tax Service Pricing — Sikatrix Business Accountants",
+    name: "Accounting and Tax Service Pricing, Sikatrix Business Accountants",
     itemListElement: SERVICES.map((svc, idx) => ({
       "@type": "ListItem",
       position: idx + 1,
@@ -143,9 +143,10 @@ export default function PricingPage() {
               "@type": "Offer",
               name: tier.label,
               priceCurrency: "ZAR",
-              price: tier.price.replace(/[^0-9]/g, ""),
               priceSpecification: {
                 "@type": "PriceSpecification",
+                minPrice: Number(tier.price.replace(/[^0-9]/g, "")),
+                priceCurrency: "ZAR",
                 description: `${tier.label}: from ${tier.price} ${svc.period}`,
               },
               url: "https://www.sikatrix.com/pricing",
@@ -155,8 +156,12 @@ export default function PricingPage() {
           : {
               "@type": "Offer",
               priceCurrency: "ZAR",
-              price: svc.from.replace(/[^0-9]/g, ""),
-              priceSpecification: { "@type": "PriceSpecification", description: `From ${svc.from} ${svc.period}` },
+              priceSpecification: {
+                "@type": "PriceSpecification",
+                minPrice: Number(svc.from.replace(/[^0-9]/g, "")),
+                priceCurrency: "ZAR",
+                description: `From ${svc.from} ${svc.period}`,
+              },
               url: "https://www.sikatrix.com/pricing",
               availability: "https://schema.org/InStock",
               areaServed: { "@type": "State", name: "Gauteng" },
