@@ -153,7 +153,7 @@ export default function Hero() {
                 </ul>
                 <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center">
                   <Link href="/contact" className="btn-primary justify-center px-5 py-2.5 text-sm">
-                    Book Free Consultation
+                    Book a free consultation
                     <ArrowRight size={14} aria-hidden="true" />
                   </Link>
                   {slide.secondaryCta.kind === "phone" ? (

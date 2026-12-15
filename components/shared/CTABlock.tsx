@@ -13,7 +13,7 @@ interface CTABlockProps {
 
 export default function CTABlock({
   title = "Talk to a SAIPA-registered accountant today",
-  subtitle = "Book a free 30-minute consultation. No obligation — just straight answers about your compliance and tax position.",
+  subtitle = "Book a free 30-minute consultation. No obligation. Just straight answers about your compliance and tax position.",
   primaryLabel = "Book Free Consultation",
   primaryHref = "/contact",
   variant = "brand",
@@ -41,7 +41,7 @@ export default function CTABlock({
         <div className="flex flex-col sm:flex-row gap-3 justify-center">
           <Link
             href={primaryHref}
-            className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-md bg-accent text-white font-semibold text-sm hover:bg-accent-dark transition-colors shadow-sm"
+            className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-md bg-accent text-brand-dark font-semibold text-sm hover:bg-accent-light transition-colors shadow-sm"
           >
             {primaryLabel}
             <ArrowRight size={14} />
