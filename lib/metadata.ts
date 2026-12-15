@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import { SITE } from "./site";
 
+export const ORG_ID = `${SITE.url}/#organization`;
+export const WEBSITE_ID = `${SITE.url}/#website`;
+export const PERSON_ID = `${SITE.url}/#daniel-amoah`;
+
 export function buildWebSiteSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": WEBSITE_ID,
     name: SITE.name,
     url: SITE.url,
+    publisher: { "@id": ORG_ID },
   };
 }
 
@@ -33,7 +39,6 @@ export function buildOrganizationSchema() {
       SITE.social.twitter,
     ],
     foundingDate: "2017",
-    numberOfEmployees: { "@type": "QuantitativeValue", value: 5 },
   };
 }
 
@@ -41,13 +46,10 @@ export function buildPersonSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "Person",
+    "@id": PERSON_ID,
     name: "Daniel Amoah",
     jobTitle: "Founder & Professional Accountant (SA)",
-    worksFor: {
-      "@type": "AccountingService",
-      name: SITE.name,
-      url: SITE.url,
-    },
+    worksFor: { "@id": ORG_ID },
     address: {
       "@type": "PostalAddress",
       addressLocality: SITE.address.city,
@@ -101,11 +103,14 @@ export function buildLocalBusinessSchema(locationName?: string) {
   return {
     "@context": "https://schema.org",
     "@type": "AccountingService",
+    "@id": ORG_ID,
     name: SITE.name,
     description: SITE.description,
     url: SITE.url,
     telephone: SITE.phone,
     email: SITE.email,
+    logo: `${SITE.url}/logo.png`,
+    foundingDate: "2017",
     address: {
       "@type": "PostalAddress",
       streetAddress: SITE.address.street,
@@ -128,7 +133,10 @@ export function buildLocalBusinessSchema(locationName?: string) {
         closes: "13:00",
       },
     ],
-    hasCredential: SITE.certifications,
+    hasCredential: [
+      { "@type": "EducationalOccupationalCredential", credentialCategory: "SAIPA Professional Accountant (SA)" },
+      { "@type": "EducationalOccupationalCredential", credentialCategory: "SARS Registered Tax Practitioner" },
+    ],
     areaServed: [
       { "@type": "City", name: "Alberton", containedInPlace: { "@type": "State", name: "Gauteng" } },
       { "@type": "City", name: "Johannesburg", containedInPlace: { "@type": "State", name: "Gauteng" } },
@@ -145,7 +153,6 @@ export function buildLocalBusinessSchema(locationName?: string) {
       longitude: 28.1218,
     },
     hasMap: "https://maps.google.com/?q=42+Hennie+Alberts+Street,+Brackenhurst,+Alberton,+1448",
-    priceRange: "$$",
     currenciesAccepted: "ZAR",
     paymentAccepted: "Cash, EFT, Credit Card",
     image: `${SITE.url}/logo.png`,
@@ -172,20 +179,7 @@ export function buildServiceSchema({
     name,
     description,
     url,
-    provider: {
-      "@type": "AccountingService",
-      name: SITE.name,
-      url: SITE.url,
-      telephone: SITE.phone,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: SITE.address.street,
-        addressLocality: SITE.address.city,
-        addressRegion: SITE.address.province,
-        postalCode: SITE.address.postalCode,
-        addressCountry: "ZA",
-      },
-    },
+    provider: { "@id": ORG_ID },
     areaServed: { "@type": "State", name: "Gauteng", containedInPlace: { "@type": "Country", name: "South Africa" } },
     serviceType: "Accounting",
   };
