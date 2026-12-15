@@ -55,7 +55,7 @@ export const SERVICES = [
     summary:
       "Individual and corporate tax returns, provisional tax, and SARS dispute resolution.",
     description:
-      "Our SARS-registered Tax Practitioners handle everything from ITR12 personal returns to provisional tax submissions — minimising your liability and keeping you compliant.",
+      "Daniel Amoah, our SARS-registered Tax Practitioner, handles everything from ITR12 personal returns to provisional tax submissions, minimising your liability and keeping you compliant.",
   },
   {
     slug: "bookkeeping",
