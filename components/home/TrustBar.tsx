@@ -7,20 +7,19 @@ const PARTNERS = [
   { name: "Draftworx",  logo: "/partners/draftworx.webp", w: 444, h: 113 },
   { name: "SimplePay",  logo: "/partners/simplepay.webp", w: 422, h: 119 },
   { name: "Syft",       logo: "/partners/syft.png",       w: 264, h: 191 },
-  { name: "CIPC",       logo: "/partners/cipc.webp",      w: 250, h: 190 },
 ];
 
 export default function TrustBar() {
   // Two copies inside ONE flex container — keyframe translates exactly -50% to loop seamlessly.
   // Each slot has a FIXED width (192px) so max-content is stable and -50% always lands
-  // precisely on the first item of the second copy (6 × 192 = 1152px = 50% of 2304px).
+  // precisely on the first item of the second copy (6 x 192 = 1152px = 50% of 2304px).
   const items = [...PARTNERS, ...PARTNERS];
 
   return (
     <section className="border-b border-neutral-100 bg-neutral-50 py-4 overflow-hidden">
       <div className="container-page mb-3">
         <span className="text-xs font-medium text-neutral-400 uppercase tracking-wider">
-          Software Partners
+          Software we work with
         </span>
       </div>
 

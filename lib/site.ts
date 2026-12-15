@@ -31,7 +31,6 @@ export const SITE = {
   certifications: ["SAIPA", "SARS Tax Practitioner"],
   partners: ["QuickBooks", "Xero", "Sage", "Draftworx", "SimplePay", "Syft"],
   stats: {
-    clients: "148+",
     since: "2017",
     services: "8+",
   },
@@ -216,36 +215,3 @@ export const INDUSTRIES = [
   { slug: "architecture-engineering",  shortTitle: "Architecture & Engineering", name: "Architecture & Engineering", icon: "Compass",       desc: "Project-based bookkeeping and professional practice financials." },
 ];
 
-export const TESTIMONIALS = [
-  {
-    name: "Thabo M.",
-    role: "Director, TM Construction",
-    location: "Alberton",
-    body: "Sikatrix turned our messy books into a clear picture we could actually present to funders. The team is professional, fast, and always reachable.",
-    rating: 5,
-  },
-  {
-    name: "Priya N.",
-    role: "Owner, Greenleaf Pharmacy",
-    location: "Johannesburg South",
-    body: "Filing tax returns used to stress me out every year. Since working with Sikatrix I don't even think about it — they handle everything and flag nothing.",
-    rating: 5,
-  },
-  {
-    name: "Carel van Wyk",
-    role: "MD, Van Wyk Engineering",
-    location: "Vereeniging",
-    body: "Payroll used to take two days a month. Now Sikatrix handles it end-to-end and my EMP201s are always submitted on time. Highly recommended.",
-    rating: 5,
-  },
-  {
-    name: "Nandi Dlamini",
-    role: "Executive Director, Thrive NPO",
-    location: "Sandton",
-    body: "They helped us get our PBO status and now prepare our donor-ready financial statements. Exceptional expertise for the nonprofit sector.",
-    rating: 5,
-  },
-];
-
-// Blog posts are now managed in content/posts/*.md and served via lib/blog.ts.
-// Use getAllPosts() / getBlogPostsCompat() from lib/blog.ts wherever blog data is needed.

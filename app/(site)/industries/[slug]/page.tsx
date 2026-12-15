@@ -63,7 +63,7 @@ const INDUSTRY_DATA: Record<string, IndustryDetail> = {
       },
       {
         q: "Do I need to register for VAT as an SME?",
-        a: "VAT registration is compulsory once your taxable turnover exceeds R2.3 million in any 12-month period. This threshold was increased from R1 million effective 1 April 2026. Voluntary registration is possible from R50,000. We assess your position and advise on the timing and implications.",
+        a: "VAT registration is compulsory once your taxable turnover exceeds R2.3 million in any 12-month period. This threshold was increased from R1 million effective 1 April 2026. Voluntary registration is possible once taxable supplies exceed R120,000 in a 12-month period (R50,000 before 1 April 2026). We assess your position and advise on the timing and implications.",
       },
       {
         q: "What are management accounts and why do I need them?",
@@ -309,7 +309,7 @@ const INDUSTRY_DATA: Record<string, IndustryDetail> = {
       },
       {
         q: "Must I register for VAT as an architect or engineer?",
-        a: "Yes, if your taxable professional fee income exceeds R2.3 million in any 12-month period (increased from R1 million effective 1 April 2026), VAT registration is compulsory. Voluntary registration from R50,000 is also possible. We assess your position and handle the full VAT101 registration process.",
+        a: "Yes, if your taxable professional fee income exceeds R2.3 million in any 12-month period (increased from R1 million effective 1 April 2026), VAT registration is compulsory. Voluntary registration is also possible once taxable supplies exceed R120,000 in a 12-month period. We assess your position and handle the full VAT101 registration process.",
       },
       {
         q: "How do we allocate costs correctly across multiple projects?",

@@ -18,6 +18,7 @@ author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
 publishDate: "2026-05-11"
+updatedDate: "2026-12-15"
 readTime: "10 min read"
 featured: true
 topicCluster: "sars"
@@ -36,6 +37,8 @@ social:
   twitterCard: "summary_large_image"
 newsletterSegment: "sars"
 ---
+
+*This calendar covers the 2025/26 tax year, which ended on 28 February 2026. For current deadlines, use our [SARS Compliance Calendar for 2026/27 and 2027/28](/tools/sars-compliance-calendar).*
 
 Running a business in South Africa means managing a steady stream of tax and compliance deadlines throughout the year. Miss one, and you're looking at SARS penalties, interest, or — in serious cases — prosecution. Stay on top of them, and you keep your cash flow predictable, your records clean, and your business in good standing.
 

@@ -10,11 +10,6 @@ export interface LocationDetail {
   bodyParagraphs: string[];
   keyServices: string[];
   localContext: string;
-  testimonial: {
-    name: string;
-    role: string;
-    body: string;
-  };
   nearbyLocations: string[];
   schemaCity: string;
   faqs?: { q: string; a: string }[];
@@ -50,11 +45,6 @@ export const LOCATION_DETAILS: LocationDetail[] = [
     ],
     localContext:
       "Alberton's industrial base — particularly the Alrode and New Redruth industrial zones — creates strong demand for import/export code assistance, payroll management for medium-sized workforces, and corporate tax planning. We're experienced in all three.",
-    testimonial: {
-      name: "Thabo M.",
-      role: "Director, TM Construction CC — Alberton",
-      body: "Sikatrix turned our messy books into a clean set of management accounts we could actually use to grow the business. Having them just down the road means they know exactly what's happening in Alberton's construction market.",
-    },
     nearbyLocations: ["johannesburg", "vereeniging", "germiston"],
     schemaCity: "Alberton",
     faqs: [
@@ -101,11 +91,6 @@ export const LOCATION_DETAILS: LocationDetail[] = [
     ],
     localContext:
       "Johannesburg's concentration of financial services, tech startups, and professional firms creates demand for sophisticated cloud accounting, multi-entity structures, and proactive tax planning — all areas where Sikatrix delivers.",
-    testimonial: {
-      name: "Priya N.",
-      role: "Owner, Greenleaf Pharmacy — Johannesburg South",
-      body: "Running a pharmacy comes with endless compliance obligations. Sikatrix handles all our financial submissions — I haven't missed a SARS deadline since working with them.",
-    },
     nearbyLocations: ["alberton", "sandton", "randburg"],
     schemaCity: "Johannesburg",
     faqs: [
@@ -152,11 +137,6 @@ export const LOCATION_DETAILS: LocationDetail[] = [
     ],
     localContext:
       "Sandton's high concentration of professional services firms, financial institutions, and multinational subsidiaries drives demand for sophisticated tax planning, multi-entity accounting, and SARS dispute resolution.",
-    testimonial: {
-      name: "Nandi D.",
-      role: "Executive Director, Thrive NPO — Sandton",
-      body: "Sikatrix helped us achieve our PBO status and prepare the donor-ready financials our funders required. Their knowledge of the nonprofit compliance environment is exceptional.",
-    },
     nearbyLocations: ["johannesburg", "randburg"],
     schemaCity: "Sandton",
     faqs: [
@@ -203,11 +183,6 @@ export const LOCATION_DETAILS: LocationDetail[] = [
     ],
     localContext:
       "Randburg's retail and professional services concentration means payroll compliance and VAT management are among the most in-demand services. We help business owners stay on top of both without the administrative burden.",
-    testimonial: {
-      name: "Mia van der Merwe",
-      role: "Owner, Randburg Beauty Studio",
-      body: "I used to dread month-end because of the books. Sikatrix took over completely — now I get a clean management report every month and my tax is sorted before deadlines. Game-changer.",
-    },
     nearbyLocations: ["johannesburg", "sandton"],
     schemaCity: "Randburg",
     faqs: [
@@ -254,11 +229,6 @@ export const LOCATION_DETAILS: LocationDetail[] = [
     ],
     localContext:
       "Vereeniging's industrial base — including steel, chemicals, and manufacturing — drives demand for payroll management and corporate tax planning for medium-to-large workforces. Sikatrix has experience serving precisely these businesses.",
-    testimonial: {
-      name: "Carel van Wyk",
-      role: "MD, Van Wyk Engineering — Vereeniging",
-      body: "Our payroll used to take two days a month internally. Sikatrix took it over completely — EMP201 submissions are always on time, payslips go out on the right day, and I haven't had a SARS penalty since.",
-    },
     nearbyLocations: ["alberton", "johannesburg", "germiston"],
     schemaCity: "Vereeniging",
     faqs: [
@@ -305,11 +275,6 @@ export const LOCATION_DETAILS: LocationDetail[] = [
     ],
     localContext:
       "Germiston's manufacturing and logistics base, particularly around Wadeville and the East Rand industrial zones, drives demand for payroll management, import/export licensing, and corporate tax compliance — all services Sikatrix handles with expertise.",
-    testimonial: {
-      name: "Kevin Nkosi",
-      role: "Owner, KN Logistics — Germiston",
-      body: "Switching to Sikatrix was one of the best business decisions I made. They cleaned up two years of messy books, got our SARS submissions up to date, and now I get monthly reports I can actually use to manage my fleet.",
-    },
     nearbyLocations: ["alberton", "johannesburg", "vereeniging"],
     schemaCity: "Germiston",
     faqs: [
@@ -356,11 +321,6 @@ export const LOCATION_DETAILS: LocationDetail[] = [
     ],
     localContext:
       "Boksburg's position adjacent to OR Tambo International Airport drives strong demand for import/export licensing, freight-related payroll, and corporate tax compliance. The area's large retail and automotive sectors add VAT compliance and multi-employee payroll to the mix — all services Sikatrix handles with experience.",
-    testimonial: {
-      name: "Lindiwe M.",
-      role: "Owner, East Rand Distribution — Boksburg",
-      body: "We were dealing with a SARS backlog and chaotic bookkeeping when we found Sikatrix. Within three months they had everything reconciled, our EMP201s current, and our books in order. Worth every cent.",
-    },
     nearbyLocations: ["germiston", "alberton", "johannesburg"],
     schemaCity: "Boksburg",
     faqs: [
@@ -407,11 +367,6 @@ export const LOCATION_DETAILS: LocationDetail[] = [
     ],
     localContext:
       "Midrand's manufacturing corridor — encompassing plastics, packaging, food processing, and light engineering — generates strong demand for cost accounting, inventory management, payroll compliance, and import/export licensing. The area's fast-growing tech and commercial sectors add cloud accounting setup, provisional tax, and company secretarial filings to the mix. Sikatrix is experienced across all of these.",
-    testimonial: {
-      name: "Ziyanda M.",
-      role: "Manager, CK Plastics Technologies (Pty) Ltd — Midrand",
-      body: "Our plastic bottle manufacturing business has a complex cost structure — raw materials, production waste, and multi-shift payroll. Sikatrix brought order to our books, got our VAT claims right first time, and now we have monthly management accounts we actually use to run the business.",
-    },
     nearbyLocations: ["johannesburg", "sandton", "randburg"],
     schemaCity: "Midrand",
     faqs: [

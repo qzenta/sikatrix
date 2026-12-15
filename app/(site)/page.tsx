@@ -2,16 +2,15 @@ import type { Metadata } from "next";
 import Hero from "@/components/home/Hero";
 import TrustBar from "@/components/home/TrustBar";
 import ServicesGrid from "@/components/home/ServicesGrid";
+import HowItWorks from "@/components/home/HowItWorks";
 import PricingTeaser from "@/components/home/PricingTeaser";
 import LeadMagnet from "@/components/home/LeadMagnet";
-import TestimonialsGrid from "@/components/shared/TestimonialsGrid";
-import ProofModules from "@/components/home/ProofModules";
 import Reveal from "@/components/Reveal";
 import { getLatestPosts } from "@/lib/blog";
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, Calendar, Calculator, Percent, ClipboardList } from "lucide-react";
-import { buildWebSiteSchema, buildOrganizationSchema, buildLocalBusinessSchema } from "@/lib/metadata";
+import { buildWebSiteSchema } from "@/lib/metadata";
 
 export const metadata: Metadata = {
   title: { absolute: "Accountants in Alberton | Sikatrix Business Accountants" },
@@ -23,19 +22,14 @@ export const metadata: Metadata = {
 export default function HomePage() {
   const latestPosts = getLatestPosts(2);
   const webSiteSchema = buildWebSiteSchema();
-  const orgSchema = buildOrganizationSchema();
-  const localBizSchema = buildLocalBusinessSchema();
 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBizSchema) }} />
       <Hero />
       <ServicesGrid limit={4} />
+      <HowItWorks />
       <PricingTeaser />
-      <ProofModules limit={3} variant="strip" />
-      <TestimonialsGrid />
       <TrustBar />
       <LeadMagnet />
 
