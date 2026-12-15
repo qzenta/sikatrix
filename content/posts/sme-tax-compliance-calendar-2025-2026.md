@@ -13,29 +13,31 @@ tags:
   - payroll
   - CIPC
 featuredImage: "/photos/blog/tax-compliance-calendar-review.jpg"
-featuredImageAlt: "A Black man in a dark suit and tie writing on papers at a wooden table, with a laptop and a calculator"
+featuredImageAlt: "A Black businessman and businesswoman in a wood-panelled meeting room, looking at a tablet together and smiling"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
-publishDate: "2026-05-11"
-readTime: "10 min read"
-featured: true
-topicCluster: "sars"
+publishDate: "2026-02-23"
+updatedDate: "2026-12-15"
+readTime: "8 min read"
+featured: false
+topicCluster: "tax-planning"
 relatedServices:
   - "tax-services"
-  - "bookkeeping"
-  - "payroll"
-  - "cloud-accounting"
+  - "sars-representation"
+  - "company-secretarial"
 relatedPosts:
+  - "sars-compliance-calendar-2026-27-2027-28"
   - "sars-provisional-tax-guide-2025"
-  - "paye-uif-sdl-explained"
-  - "vat-registration-when-and-how"
+  - "payroll-tax-registration-sars-south-africa"
 social:
-  ogTitle: "SA SME Tax & Compliance Calendar 2025/2026 | Every Deadline | Sikatrix"
-  ogDescription: "Month-by-month guide to every SARS, CIPC, and payroll deadline for South African small businesses. Never miss a submission again."
+  ogTitle: "SA SME Tax & Compliance Calendar 2025/2026 | Sikatrix"
+  ogDescription: "Every SARS, CIPC, and payroll deadline for South African small businesses in 2025/2026. Month-by-month guide."
   twitterCard: "summary_large_image"
-newsletterSegment: "sars"
+newsletterSegment: "sars-compliance"
 ---
+
+*This calendar covers the 2025/26 tax year, which ended on 28 February 2026. For current deadlines, use our [SARS Compliance Calendar for 2026/27 and 2027/28](/tools/sars-compliance-calendar).*
 
 Running a business in South Africa means managing a steady stream of tax and compliance deadlines throughout the year. Miss one, and you're looking at SARS penalties, interest, or — in serious cases — prosecution. Stay on top of them, and you keep your cash flow predictable, your records clean, and your business in good standing.
 

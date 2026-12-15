@@ -4,23 +4,23 @@ import { AnimateIn } from "@/components/ui/AnimateIn";
 const STEPS = [
   {
     number: "01",
-    title: "Book a Free Consultation",
-    desc: "Tell us about your business. We'll assess your needs, identify compliance gaps, and recommend the right service package.",
+    title: "Initial assessment",
+    desc: "A free 30-minute consultation by phone, video or at our Alberton office. We look at your records, deadlines and any SARS letters.",
   },
   {
     number: "02",
-    title: "We Set Up Your System",
-    desc: "We onboard you to the right cloud platform (QuickBooks, Xero, or Sage), migrate your data, and establish your reporting structure.",
+    title: "Scope and fixed fee",
+    desc: "You receive a written scope and a fixed-fee quote before any work starts. Hourly billing applies only to advice, SARS audits and objections.",
   },
   {
     number: "03",
-    title: "We Handle the Numbers",
-    desc: "Monthly bookkeeping, payroll, VAT returns and PAYE. Every deadline met, every submission filed — you focus on your business.",
+    title: "Onboarding",
+    desc: "We agree an engagement letter, collect your documents and set up or connect your cloud accounting system.",
   },
   {
     number: "04",
-    title: "You Get Clarity & Growth",
-    desc: "Monthly management accounts, tax planning advice, and one accountant who knows your file. Clear numbers, confident decisions.",
+    title: "Delivery and reporting",
+    desc: "We prepare and file your returns on time and send regular reports, so you always know where your business stands.",
   },
 ];
 

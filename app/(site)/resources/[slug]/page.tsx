@@ -300,7 +300,7 @@ export default async function BlogPostPage({
                 <h3 className="font-semibold mb-2">Need help with this?</h3>
                 <p className="text-sm text-brand-100 mb-4">
                   Sikatrix Business Accountants handles{" "}
-                  {post.category.toLowerCase()} matters for 148+ South African
+                  {post.category.toLowerCase()} matters for South African
                   businesses. Book a free consultation.
                 </p>
                 <Link

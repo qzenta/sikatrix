@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { MapPin, CheckCircle, Star, ArrowRight, Phone } from "lucide-react";
+import { MapPin, CheckCircle, ArrowRight, Phone } from "lucide-react";
 import PageHero from "@/components/shared/PageHero";
 import CTABlock from "@/components/shared/CTABlock";
 import GoogleMap from "@/components/shared/GoogleMap";
@@ -149,21 +149,6 @@ export default async function LocationPage({
                 </div>
               </div>
 
-              {/* Testimonial */}
-              <div className="card p-7">
-                <div className="flex gap-0.5 mb-3">
-                  {[1, 2, 3, 4, 5].map((s) => (
-                    <Star key={s} size={13} className="fill-accent text-accent" />
-                  ))}
-                </div>
-                <blockquote className="text-sm text-neutral-700 leading-relaxed italic mb-4">
-                  "{loc.testimonial.body}"
-                </blockquote>
-                <div>
-                  <div className="text-sm font-semibold text-neutral-900">{loc.testimonial.name}</div>
-                  <div className="text-xs text-neutral-400">{loc.testimonial.role}</div>
-                </div>
-              </div>
 
               {/* FAQs */}
               {loc.faqs?.length && (

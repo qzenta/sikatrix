@@ -61,7 +61,7 @@ const FAQS = [
     items: [
       {
         q: "Are you registered with SARS as a Tax Practitioner?",
-        a: "Yes. Sikatrix Business Accountants is a SARS-registered Tax Practitioner and a SAIPA-registered Professional Accountant (SA). We are authorised to represent clients before SARS, submit returns on your behalf, and correspond with SARS on compliance matters.",
+        a: "Yes. Our founder, Daniel Amoah, is a SAIPA Professional Accountant (SA) and a SARS-registered tax practitioner. We are authorised to represent clients before SARS, submit returns on your behalf, and correspond with SARS on compliance matters.",
       },
       {
         q: "Can you help if SARS has sent me a query or audit notice?",
@@ -69,7 +69,7 @@ const FAQS = [
       },
       {
         q: "When do I need to register for VAT?",
-        a: "You must register for VAT once your taxable turnover has exceeded R2.3 million in any 12-month period, or is expected to do so. This threshold was increased from R1 million effective 1 April 2026. Voluntary registration is possible from R50,000. We handle VAT registrations and submissions for our clients and can advise on whether voluntary registration makes sense for your business.",
+        a: "You must register for VAT once your taxable turnover has exceeded R2.3 million in any 12-month period, or is expected to do so. This threshold was increased from R1 million effective 1 April 2026. Voluntary registration is possible once taxable supplies exceed R120,000 in a 12-month period (R50,000 before 1 April 2026). We handle VAT registrations and submissions for our clients and can advise on whether voluntary registration makes sense for your business.",
       },
       {
         q: "Do I need to register for provisional tax?",

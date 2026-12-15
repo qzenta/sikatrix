@@ -44,7 +44,7 @@ const FAQS = [
   },
   {
     question: "When must a business register for VAT in South Africa?",
-    answer: "You must register for VAT with SARS when your taxable supplies exceed R2,300,000 in any consecutive 12-month period. This threshold was increased from R1,000,000 effective 1 April 2026. You may also voluntarily register if your supplies exceed R50,000 per year. Failure to register on time attracts penalties.",
+    answer: "You must register for VAT with SARS when your taxable supplies exceed R2,300,000 in any consecutive 12-month period. This threshold was increased from R1,000,000 effective 1 April 2026. You may also voluntarily register if your taxable supplies exceed R120,000 in a 12-month period (R50,000 before 1 April 2026). Failure to register on time attracts penalties.",
   },
   {
     question: "What is zero-rated VAT vs exempt?",
@@ -105,7 +105,7 @@ export default function VatCalculatorPage() {
                     { label: "Standard rate", value: "15%", sub: "since 1 April 2018" },
                     { label: "Zero rate", value: "0%", sub: "basic foods, exports" },
                     { label: "Mandatory threshold", value: "R2.3M", sub: "12-month taxable supplies" },
-                    { label: "Voluntary threshold", value: "R50k", sub: "minimum for voluntary reg." },
+                    { label: "Voluntary threshold", value: "R120k", sub: "minimum for voluntary reg." },
                     { label: "Return frequency", value: "Monthly / Bi-monthly", sub: "assigned by SARS on registration" },
                     { label: "VAT201 due date", value: "25th of month", sub: "following the tax period" },
                   ].map((item) => (

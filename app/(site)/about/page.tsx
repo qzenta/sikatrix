@@ -7,7 +7,6 @@ import CTABlock from "@/components/shared/CTABlock";
 import TrustBar from "@/components/home/TrustBar";
 import CredentialsGrid from "@/components/about/CredentialsGrid";
 import Reveal from "@/components/Reveal";
-import ProofModules from "@/components/home/ProofModules";
 import { SITE } from "@/lib/site";
 import { buildPersonSchema, buildBreadcrumbSchema } from "@/lib/metadata";
 
@@ -54,7 +53,7 @@ export default function AboutPage() {
       <PageHero
         label="About Us"
         title="Qualified. Local. Personally Accountable."
-        subtitle="In practice since 2017, with 148+ businesses served across Gauteng. One accountant who knows your file, not a rotating team."
+        subtitle="In practice since 2017, serving businesses across Gauteng and beyond. One accountant who knows your file, not a rotating team."
         bgImage="/photos/blog/sars-section-210-review.jpg"
         crumbs={[{ label: "About" }]}
         goldLabel
@@ -96,7 +95,7 @@ export default function AboutPage() {
             {/* Stats */}
             <Reveal className="grid grid-cols-2 gap-5">
               {[
-                { value: "148+", label: "Clients Served", sub: "Across Gauteng & beyond" },
+                { value: "SAIPA", label: "Professional Accountant (SA)", sub: "Founder Daniel Amoah" },
                 { value: "2017", label: "Serving Clients Since", sub: "In public practice" },
                 { value: "8", label: "Core Services", sub: "Under one roof" },
                 { value: "6", label: "Cloud Platforms", sub: "QuickBooks, Xero, Sage & more" },
@@ -195,11 +194,6 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
-
-      {/* Client results — full set, anchored for the homepage "View more" link */}
-      <div id="client-results">
-        <ProofModules />
-      </div>
 
       <TrustBar />
 

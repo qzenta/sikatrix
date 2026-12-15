@@ -232,7 +232,7 @@ const SERVICE_DETAILS: Record<string, { outcome: string; benefits: string[]; faq
       },
       {
         q: "Can SARS audit me after submission?",
-        a: "Yes. SARS selects returns for audit or verification based on risk profiling, discrepancies in third-party data, or random selection. An audit can cover up to 5 years of returns under normal circumstances, or up to 15 years in cases involving fraud or willful negligence. We represent clients in SARS audits and ensure all correspondence is handled professionally.",
+        a: "Yes. SARS selects returns for audit or verification based on risk profiling, discrepancies in third-party data, or random selection. SARS can generally reopen an assessment within 3 years, or 5 years for self-assessed taxes such as VAT and PAYE. Where fraud, misrepresentation or non-disclosure of material facts is involved, no time limit applies. We represent clients in SARS audits and ensure all correspondence is handled professionally.",
       },
       {
         q: "What records do I need to keep and for how long?",
@@ -248,7 +248,7 @@ const SERVICE_DETAILS: Record<string, { outcome: string; benefits: string[]; faq
       },
       {
         q: "Am I required to register for VAT?",
-        a: "You must register for VAT once your taxable turnover exceeds R2.3 million in any 12-month period, or is reasonably expected to do so. This threshold was increased from R1 million effective 1 April 2026. Voluntary registration is possible from R50,000. We handle VAT registrations and all VAT201 submissions for our clients.",
+        a: "You must register for VAT once your taxable turnover exceeds R2.3 million in any 12-month period, or is reasonably expected to do so. This threshold was increased from R1 million effective 1 April 2026. Voluntary registration is possible once taxable supplies exceed R120,000 in a 12-month period (R50,000 before 1 April 2026). We handle VAT registrations and all VAT201 submissions for our clients.",
       },
       {
         q: "What is the difference between input and output VAT?",
@@ -256,7 +256,7 @@ const SERVICE_DETAILS: Record<string, { outcome: string; benefits: string[]; faq
       },
       {
         q: "How long does a SARS VAT refund take?",
-        a: "SARS is required to pay VAT refunds within 21 business days of receiving a valid return. In practice, refunds may take longer if SARS selects the return for verification. We submit VAT returns with complete supporting documentation to minimise the risk of delays.",
+        a: "SARS is required to pay VAT refunds within 21 days of receiving a valid return. In practice, refunds may take longer if SARS selects the return for verification. We submit VAT returns with complete supporting documentation to minimise the risk of delays.",
       },
     ],
   },

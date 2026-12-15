@@ -15,6 +15,7 @@ author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
 publishDate: "2024-10-22"
+updatedDate: "2026-12-15"
 readTime: "6 min read"
 featured: false
 topicCluster: "vat"
@@ -35,7 +36,7 @@ newsletterSegment: "vat"
 
 VAT (Value-Added Tax) is a consumption tax levied at 15% on the supply of most goods and services in South Africa. As a VAT vendor, you collect VAT from your customers (output tax), offset it against the VAT you paid to your suppliers (input tax), and pay the difference to SARS. Getting this right matters, and getting it wrong is expensive.
 
-## The R1 Million Threshold: When Registration is Mandatory
+## The R2.3 Million Threshold: When Registration is Mandatory
 
 > **April 2026 update:** The compulsory VAT registration threshold increased to R2.3 million from 1 April 2026. See [VAT Registration Threshold 2026](/resources/vat-registration-threshold-2026-south-africa) for what changed and whether your business is affected.
 

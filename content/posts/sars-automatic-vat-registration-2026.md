@@ -14,6 +14,7 @@ author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
 publishDate: "2026-07-27"
+updatedDate: "2026-12-15"
 readTime: "5 min read"
 featured: false
 topicCluster: "vat"
@@ -32,7 +33,7 @@ It's a fair thing to be alarmed by. But it isn't a scam, and it isn't a SARS err
 
 ## What Is Automatic VAT Registration?
 
-Under the VAT Act, any business making taxable supplies above the compulsory threshold in any rolling 12-month period is legally required to apply for VAT registration within 21 business days of crossing it. Automatic registration is what happens when a business doesn't do this — either because it didn't realise it had crossed the threshold, or simply never got around to applying.
+Under the VAT Act, any business making taxable supplies above the compulsory threshold in any rolling 12-month period is legally required to apply for VAT registration within 21 days of crossing it. Automatic registration is what happens when a business doesn't do this — either because it didn't realise it had crossed the threshold, or simply never got around to applying.
 
 SARS's own published guidance confirms that if its data — drawn from banks, CIPC company records, and other third-party submissions — shows a business's taxable supplies exceed the compulsory threshold, SARS may register that business as a VAT vendor without a formal application ever being submitted. The business is then notified and must link the VAT tax type on eFiling and begin filing returns from the effective date SARS sets.
 

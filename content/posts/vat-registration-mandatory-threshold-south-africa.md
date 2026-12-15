@@ -1,6 +1,6 @@
 ---
 title: "VAT Registration in South Africa: When It Becomes Mandatory and What to Do Next"
-description: "Approaching the R1 million threshold? Here is exactly when VAT registration becomes a legal obligation, what the 21-day clock means, the most common mistakes businesses make, and a practical checklist for what to do before and after you register."
+description: "Approaching the R2.3 million threshold? Here is exactly when VAT registration becomes a legal obligation, what the 21-day clock means, the most common mistakes businesses make, and a practical checklist for what to do before and after you register."
 slug: "vat-registration-mandatory-threshold-south-africa"
 category: "SARS Compliance"
 tags:
@@ -16,6 +16,7 @@ author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
 publishDate: "2026-05-27"
+updatedDate: "2026-12-15"
 readTime: "7 min read"
 featured: false
 topicCluster: "vat"
@@ -29,7 +30,7 @@ relatedPosts:
   - "sars-efiling-business-registration"
 social:
   ogTitle: "VAT Registration: When It Becomes Mandatory and What to Do | Sikatrix"
-  ogDescription: "Approaching R1 million in turnover? Here is when VAT registration becomes compulsory, how the 21-day deadline works, and what to do before SARS finds out you should have registered."
+  ogDescription: "Approaching R2.3 million in turnover? Here is when VAT registration becomes compulsory, how the 21-day deadline works, and what to do before SARS finds out you should have registered."
   twitterCard: "summary_large_image"
 newsletterSegment: "vat"
 ---
@@ -38,25 +39,25 @@ newsletterSegment: "vat"
 
 > **Threshold update — April 2026:** Budget 2026 raised the compulsory VAT registration threshold from R1 million to R2.3 million, effective 1 April 2026. The R1 million figures in this article reflect the historic threshold that applied before that date. For the current threshold and what it means for your business, see [VAT Registration Threshold 2026: What the R2.3 Million Change Means](/resources/vat-registration-threshold-2026-south-africa). The process rules — the 21-day deadline, rolling turnover measurement, penalties, and the Voluntary Disclosure Programme — all remain the same under the new threshold.
 
-Most small business owners know roughly that VAT registration kicks in somewhere around R1 million. What they often do not know is exactly when the clock starts, what counts towards that figure, how quickly they need to act once they cross it, and what SARS does to businesses that register late. The details matter — because the consequences of getting this wrong are not just a fine. They are a retroactive VAT liability on every invoice you issued from the day you should have registered, regardless of whether you charged your customers VAT or not.
+Most small business owners know roughly that VAT registration kicks in somewhere around R2.3 million. What they often do not know is exactly when the clock starts, what counts towards that figure, how quickly they need to act once they cross it, and what SARS does to businesses that register late. The details matter — because the consequences of getting this wrong are not just a fine. They are a retroactive VAT liability on every invoice you issued from the day you should have registered, regardless of whether you charged your customers VAT or not.
 
 If your business is growing and your monthly revenue is climbing, this is the article to read before you hit the threshold, not after.
 
-## The R1 Million Threshold: What It Actually Measures
+## The R2.3 Million Threshold: What It Actually Measures
 
-The obligation to register for VAT arises when your **taxable turnover exceeds R1 million in any consecutive 12-month period**, or when it is **reasonably expected to exceed** R1 million in the next 12 months.
+The obligation to register for VAT arises when your **taxable turnover exceeds R2.3 million in any consecutive 12-month period**, or when it is **reasonably expected to exceed** R2.3 million in the next 12 months.
 
 Two things in that sentence trip businesses up.
 
 **"Consecutive 12-month period" is not the financial year.** This is a rolling window, not a calendar year or tax year measurement. You need to be monitoring your taxable turnover on a rolling basis — adding the most recent month and dropping the oldest — every single month. A business that earns R70,000 per month would cross the threshold partway through month 15, but depending on seasonality, a business with R60,000 average monthly revenue could cross it earlier in a strong quarter.
 
-**"Taxable turnover" is not the same as total revenue.** Taxable supplies include standard-rated supplies (15% VAT) and zero-rated supplies (0% VAT, but still counted as taxable). They exclude exempt supplies, which include residential rental income, certain financial services, and educational services provided by registered institutions. If your revenue includes a mix of taxable and exempt supplies, only the taxable portion counts toward the R1 million threshold.
+**"Taxable turnover" is not the same as total revenue.** Taxable supplies include standard-rated supplies (15% VAT) and zero-rated supplies (0% VAT, but still counted as taxable). They exclude exempt supplies, which include residential rental income, certain financial services, and educational services provided by registered institutions. If your revenue includes a mix of taxable and exempt supplies, only the taxable portion counts toward the R2.3 million threshold.
 
-There is also the forward-looking test: if at any point it is **reasonably expected** that your taxable supplies will exceed R1 million in the next 12 months — for example, because you have signed a large contract — the registration obligation arises immediately, even if you have not yet crossed the threshold historically.
+There is also the forward-looking test: if at any point it is **reasonably expected** that your taxable supplies will exceed R2.3 million in the next 12 months — for example, because you have signed a large contract, the registration obligation arises immediately, even if you have not yet crossed the threshold historically.
 
 ## The 21-Day Clock
 
-Once you cross the threshold — or once it is reasonably certain you will — you have **21 days to apply for VAT registration** with SARS. This is not a soft target. It is a statutory deadline in the Value-Added Tax Act, and it runs from the date your turnover first exceeded R1 million (or from the date on which the expectation of exceeding it arose).
+Once you cross the threshold — or once it is reasonably certain you will — you have **21 days to apply for VAT registration** with SARS. This is not a soft target. It is a statutory deadline in the Value-Added Tax Act, and it runs from the date your turnover first exceeded R2.3 million (or from the date on which the expectation of exceeding it arose).
 
 If you miss the 21-day deadline, SARS is empowered to raise a VAT assessment covering all periods from the date you should have registered. Every sale you made after that date is deemed to have included output VAT — even though you did not charge your customers 15% VAT. You absorb the liability.
 
@@ -98,7 +99,7 @@ Note that SARS also assigns you a **VAT category** (A, B, or C) determining how 
 - **Category A and B** — bi-monthly (every two months), on different month-end cycles
 - **Category C** — monthly (for businesses with taxable supplies exceeding R30 million per year)
 
-Most SMEs registering around the R1 million mark are placed in Category A or B.
+Most SMEs registering around the R2.3 million mark are placed in Category A or B.
 
 ## Common Mistakes — and How They Create Problems
 

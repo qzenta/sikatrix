@@ -119,9 +119,9 @@ export default function ResourcesPage() {
                   },
                   {
                     icon: <Download size={13} className="text-accent flex-shrink-0" />,
-                    label: "SME Tax Compliance Calendar",
-                    desc: "All key SARS deadlines for 2025/26",
-                    href: "/resources/sme-tax-compliance-calendar-2025-2026",
+                    label: "SARS Compliance Calendar",
+                    desc: "Key SARS deadlines for 2026/27 and 2027/28",
+                    href: "/tools/sars-compliance-calendar",
                     external: false,
                   },
                   {
