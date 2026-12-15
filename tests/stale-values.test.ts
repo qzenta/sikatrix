@@ -15,9 +15,7 @@ const EXT = /\.(tsx?|md)$/;
 // "previous" or "was R" no longer exempts a line.
 const HISTORICAL = /\b(\d{1,2} )?(January|February|March|April|May|June|July|August|September|October|November|December) 20\d{2}\b/i;
 // Files that are deliberately historical in whole or in part.
-const FILE_ALLOWLIST = [
-  "content/posts/vat-registration-mandatory-threshold-south-africa.md",
-];
+const FILE_ALLOWLIST: string[] = [];
 
 function walk(dir: string, out: string[] = []): string[] {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
