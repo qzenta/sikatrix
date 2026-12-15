@@ -4,6 +4,8 @@ import TrustBar from "@/components/home/TrustBar";
 import ServicesGrid from "@/components/home/ServicesGrid";
 import HowItWorks from "@/components/home/HowItWorks";
 import GoogleReviews from "@/components/home/GoogleReviews";
+import ManagementPack from "@/components/home/ManagementPack";
+import CTABlock from "@/components/shared/CTABlock";
 import PricingTeaser from "@/components/home/PricingTeaser";
 import LeadMagnet from "@/components/home/LeadMagnet";
 import Reveal from "@/components/Reveal";
@@ -31,6 +33,7 @@ export default function HomePage() {
       <ServicesGrid limit={4} />
       <HowItWorks />
       <GoogleReviews />
+      <ManagementPack />
       <PricingTeaser />
       <TrustBar />
       <LeadMagnet />
@@ -115,6 +118,12 @@ export default function HomePage() {
         </div>
       </section>
 
+      <div className="container-page py-12 md:py-16">
+        <CTABlock
+          primaryLabel="Book a free consultation"
+          subtitle="A free consultation, with no obligation. Straight answers about your compliance and tax position."
+        />
+      </div>
     </>
   );
 }

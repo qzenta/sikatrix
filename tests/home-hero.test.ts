@@ -24,7 +24,7 @@ describe("Cycle 4 home hero", () => {
     expect(html).toContain("The accountant");
     expect(html).toContain("Since 2017");
     expect(html).toContain("Black businesswoman presenting financial results to colleagues");
-    expect(html).toContain("Book Free Consultation");
+    expect(html).toContain("Book a free consultation");
     expect(html).toContain("View pricing");
     expect(html).toContain("Slide 1 of 3: Local advisory");
     expect((html.match(/<h1/g) || []).length).toBe(1);
