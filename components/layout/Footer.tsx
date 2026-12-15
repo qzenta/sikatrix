@@ -21,7 +21,7 @@ export default function Footer() {
 
       <div className="container-page relative py-8 md:py-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-6">
         {/* Brand */}
-        <div className="sm:col-span-2 lg:col-span-3">
+        <div className="sm:col-span-2 lg:col-span-4">
           <Link href="/" className="flex items-center gap-2.5 mb-4">
             <img
               src="/logo-footer.webp"
@@ -95,9 +95,9 @@ export default function Footer() {
         </div>
 
         {/* Services */}
-        <div className="lg:col-span-3">
+        <div className="lg:col-span-2">
           <h4 className="text-white font-semibold text-sm mb-3">Services</h4>
-          <ul className="grid grid-cols-2 gap-x-4 gap-y-1.5">
+          <ul className="space-y-1.5">
             {SERVICES.map((s) => (
               <li key={s.slug}>
                 <Link
