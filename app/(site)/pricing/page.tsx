@@ -145,7 +145,7 @@ export default function PricingPage() {
               priceCurrency: "ZAR",
               priceSpecification: {
                 "@type": "PriceSpecification",
-                minPrice: tier.price.replace(/[^0-9]/g, ""),
+                minPrice: Number(tier.price.replace(/[^0-9]/g, "")),
                 priceCurrency: "ZAR",
                 description: `${tier.label}: from ${tier.price} ${svc.period}`,
               },
@@ -158,7 +158,7 @@ export default function PricingPage() {
               priceCurrency: "ZAR",
               priceSpecification: {
                 "@type": "PriceSpecification",
-                minPrice: svc.from.replace(/[^0-9]/g, ""),
+                minPrice: Number(svc.from.replace(/[^0-9]/g, "")),
                 priceCurrency: "ZAR",
                 description: `From ${svc.from} ${svc.period}`,
               },

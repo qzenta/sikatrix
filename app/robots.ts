@@ -19,7 +19,7 @@ const DISALLOW = [
 ];
 
 export default function robots(): MetadataRoute.Robots {
-  const rules = [
+  const rules: MetadataRoute.Robots["rules"] = [
     {
       userAgent: "*",
       allow: "/",
@@ -35,8 +35,6 @@ export default function robots(): MetadataRoute.Robots {
       disallow: "/",
     },
   ];
-
-  (rules as unknown as { disallow: string[] }).disallow = DISALLOW;
 
   return {
     rules,
