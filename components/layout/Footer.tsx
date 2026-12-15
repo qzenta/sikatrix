@@ -12,16 +12,16 @@ export default function Footer() {
         {/* Sikatrix wordmark — decorative, behind all content */}
         <div className="pointer-events-none select-none absolute inset-0 flex items-center justify-center overflow-hidden">
           <span
-            className="text-[8rem] sm:text-[12rem] lg:text-[16rem] font-black uppercase tracking-tighter whitespace-nowrap"
+            className="text-[8rem] sm:text-[12rem] lg:text-[12rem] font-black uppercase tracking-tighter whitespace-nowrap"
             style={{ color: "rgba(255,255,255,0.03)", lineHeight: 1 }}
           >
             SIKATRIX
           </span>
         </div>
 
-      <div className="container-page relative py-10 md:py-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10 lg:gap-6">
+      <div className="container-page relative py-8 md:py-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-6">
         {/* Brand */}
-        <div className="sm:col-span-2 lg:col-span-1">
+        <div className="sm:col-span-2 lg:col-span-3">
           <Link href="/" className="flex items-center gap-2.5 mb-4">
             <img
               src="/logo-footer.webp"
@@ -31,7 +31,7 @@ export default function Footer() {
               style={{ height: "36px", width: "auto", maxWidth: "140px", objectFit: "contain" }}
             />
           </Link>
-          <p className="text-sm leading-relaxed text-neutral-400 mb-5">
+          <p className="text-sm leading-relaxed text-neutral-400 mb-4">
             Led by Daniel Amoah, SAIPA-registered Professional Accountant (SA) and SARS Tax Practitioner. Cloud-based accounting,
             tax, and compliance for South African businesses.
           </p>
@@ -64,12 +64,40 @@ export default function Footer() {
               <Twitter size={14} />
             </a>
           </div>
+          <div className="mt-4">
+            <span className="block text-2xs font-semibold uppercase tracking-widest text-neutral-600 mb-2">
+              Professional Memberships
+            </span>
+            <div className="flex flex-wrap items-center gap-2">
+              {[
+                { name: "SAIPA, Registered Professional Accountant", logo: "/partners/saipa.webp" },
+                { name: "IBASA, Member",                             logo: "/partners/ibasa.webp" },
+                { name: "SARS, Registered Tax Practitioner",         logo: "/partners/sars.webp"  },
+              ].map((m) => (
+                <div
+                  key={m.name}
+                  title={m.name}
+                  className="flex items-center justify-center bg-white rounded px-2 py-1"
+                  style={{ height: 36 }}
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={m.logo}
+                    alt={m.name}
+                    width={276}
+                    height={90}
+                    style={{ height: 22, width: "auto", maxWidth: 72, objectFit: "contain" }}
+                  />
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
 
         {/* Services */}
-        <div>
-          <h4 className="text-white font-semibold text-sm mb-4">Services</h4>
-          <ul className="space-y-2">
+        <div className="lg:col-span-3">
+          <h4 className="text-white font-semibold text-sm mb-3">Services</h4>
+          <ul className="grid grid-cols-2 gap-x-4 gap-y-1.5">
             {SERVICES.map((s) => (
               <li key={s.slug}>
                 <Link
@@ -84,9 +112,9 @@ export default function Footer() {
         </div>
 
         {/* Company */}
-        <div>
-          <h4 className="text-white font-semibold text-sm mb-4">Company</h4>
-          <ul className="space-y-2">
+        <div className="lg:col-span-2">
+          <h4 className="text-white font-semibold text-sm mb-3">Company</h4>
+          <ul className="space-y-1.5">
             {[
               { label: "Home", href: "/" },
               { label: "About Us", href: "/about" },
@@ -106,9 +134,9 @@ export default function Footer() {
         </div>
 
         {/* Locations */}
-        <div>
-          <h4 className="text-white font-semibold text-sm mb-4">Locations</h4>
-          <ul className="space-y-2">
+        <div className="lg:col-span-2">
+          <h4 className="text-white font-semibold text-sm mb-3">Locations</h4>
+          <ul className="space-y-1.5">
             {LOCATIONS.map((l) => (
               <li key={l.slug}>
                 <Link
@@ -123,9 +151,9 @@ export default function Footer() {
         </div>
 
         {/* Contact */}
-        <div>
-          <h4 className="text-white font-semibold text-sm mb-4">Contact Us</h4>
-          <ul className="space-y-3">
+        <div className="lg:col-span-2">
+          <h4 className="text-white font-semibold text-sm mb-3">Contact Us</h4>
+          <ul className="space-y-2">
             <li className="flex gap-2.5 text-sm text-neutral-400">
               <MapPin size={14} className="mt-0.5 text-accent flex-shrink-0" />
               <span>{SITE.address.full}</span>
@@ -161,41 +189,9 @@ export default function Footer() {
       </div>
       </div>{/* end watermark wrapper */}
 
-      {/* Professional memberships — actual logos, uniform 80 × 36 px boxes */}
-      <div className="border-t border-neutral-700">
-        <div className="container-page py-5 flex flex-col sm:flex-row items-center gap-4 sm:gap-8">
-          <span className="text-2xs font-semibold uppercase tracking-widest text-neutral-600 flex-shrink-0">
-            Professional Memberships
-          </span>
-          <div className="flex flex-wrap items-center gap-4">
-            {[
-              { name: "SAIPA — Registered Professional Accountant", logo: "/partners/saipa.webp" },
-              { name: "IBASA — Member",                             logo: "/partners/ibasa.webp" },
-              { name: "SARS — Registered Tax Practitioner",         logo: "/partners/sars.webp"  },
-            ].map((m) => (
-              <div
-                key={m.name}
-                title={m.name}
-                className="flex items-center justify-center bg-white rounded px-3 py-1.5"
-                style={{ height: 44 }}
-              >
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={m.logo}
-                  alt={m.name}
-                  width={276}
-                  height={90}
-                  style={{ height: 28, width: "auto", maxWidth: 100, objectFit: "contain" }}
-                />
-              </div>
-            ))}
-          </div>
-        </div>
-      </div>
-
       {/* Legal bar */}
       <div className="border-t border-neutral-700">
-        <div className="container-page py-4 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-neutral-600">
+        <div className="container-page py-3 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-neutral-600">
           <span>© {year} Sikatrix. All rights reserved.</span>
           <div className="flex flex-wrap gap-4">
             <Link href="/privacy-policy" className="hover:text-neutral-400 transition-colors">
