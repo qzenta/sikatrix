@@ -102,9 +102,9 @@ export default function Footer() {
               <li key={s.slug}>
                 <Link
                   href={`/services/${s.slug}`}
-                  className="link-slide text-sm text-neutral-300 hover:text-white"
+                  className="link-slide whitespace-nowrap text-sm text-neutral-300 hover:text-white"
                 >
-                  {s.shortTitle}
+                  {s.shortTitle === "Financial Statements" ? "Financials" : s.shortTitle}
                 </Link>
               </li>
             ))}
