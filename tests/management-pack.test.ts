@@ -15,6 +15,13 @@ describe("Example management pack", () => {
     expect(html).toContain("Your month on one page");
   });
 
+  it("is the short version", () => {
+    expect(html).not.toContain("Top expenses");
+    expect(html).not.toContain("Of which over 60 days");
+    expect(html).toContain("R153 000");
+    expect(html).toContain("R535 000");
+  });
+
   it("contains no em dash", () => {
     expect(html).not.toContain("—");
   });

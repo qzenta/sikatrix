@@ -201,6 +201,15 @@
   animation-play-state: paused;
 }
 
+/* Google reviews marquee: slower, pauses on hover and focus */
+.reviews-track {
+  animation: marquee-scroll 80s linear infinite;
+}
+.reviews-marquee:hover .reviews-track,
+.reviews-marquee:focus-within .reviews-track {
+  animation-play-state: paused;
+}
+
 /* Tax calculator results: fade and rise 8px when values change */
 @keyframes result-rise {
   from { opacity: 0; transform: translate3d(0, 8px, 0); }
@@ -226,6 +235,15 @@
   }
   .marquee-track {
     animation: none !important;
+  }
+  .reviews-track {
+    animation: none !important;
+  }
+  .reviews-marquee {
+    overflow-x: auto;
+  }
+  .reviews-dup {
+    display: none;
   }
   .hero-enter,
   .result-rise,

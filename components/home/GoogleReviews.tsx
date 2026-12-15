@@ -1,13 +1,26 @@
-import { Star, BadgeCheck, ExternalLink } from "lucide-react";
+import { Star, ExternalLink } from "lucide-react";
 import { GOOGLE_REVIEWS, GOOGLE_REVIEWS_URL } from "@/lib/google-reviews";
 
-const CREDENTIAL_LINES = [
-  "Professional Accountant (SA), SAIPA no. 45969",
-  "SARS Tax Practitioner, PR-0104889",
-  "IBASA member",
-  "Serving clients since 2017",
-  "Written fixed-fee quote before work starts",
-];
+function ReviewList({ duplicate = false }: { duplicate?: boolean }) {
+  return (
+    <div className={`flex gap-6 pr-6${duplicate ? " reviews-dup" : ""}`} aria-hidden={duplicate ? "true" : undefined}>
+      {GOOGLE_REVIEWS.map((r) => (
+        <figure key={r.name} className="card p-6 flex flex-col h-full w-80 flex-shrink-0">
+          <div className="flex gap-0.5 mb-3" role="img" aria-label={`${r.rating} out of 5 stars`}>
+            {Array.from({ length: r.rating }).map((_, i) => (
+              <Star key={i} size={14} className="text-accent fill-accent" aria-hidden="true" />
+            ))}
+          </div>
+          <blockquote className="text-sm text-neutral-700 leading-relaxed flex-1">{r.text}</blockquote>
+          <figcaption className="mt-4 text-xs text-neutral-500">
+            <span className="block font-semibold text-neutral-900 text-sm">{r.name}</span>
+            Google review, {r.date}
+          </figcaption>
+        </figure>
+      ))}
+    </div>
+  );
+}
 
 export default function GoogleReviews() {
   return (
@@ -17,40 +30,16 @@ export default function GoogleReviews() {
           <span className="section-label">Google reviews</span>
           <h2 className="section-title mt-2">What our clients say on Google</h2>
         </div>
+      </div>
 
-        <div className="grid lg:grid-cols-3 gap-6 items-start">
-          <div className="card p-6 lg:col-span-1">
-            <div className="flex items-center gap-2 mb-3">
-              <BadgeCheck size={18} className="text-accent" aria-hidden="true" />
-              <h3 className="text-base font-semibold text-neutral-900">Daniel Amoah</h3>
-            </div>
-            <ul className="space-y-2 text-sm text-neutral-600">
-              {CREDENTIAL_LINES.map((line) => (
-                <li key={line}>{line}</li>
-              ))}
-            </ul>
-          </div>
-
-          <div className="lg:col-span-2 grid sm:grid-cols-2 gap-6">
-            {GOOGLE_REVIEWS.map((r) => (
-              <figure key={r.name} className="card p-6 flex flex-col h-full">
-                <div className="flex gap-0.5 mb-3" role="img" aria-label={`${r.rating} out of 5 stars`}>
-                  {Array.from({ length: r.rating }).map((_, i) => (
-                    <Star key={i} size={14} className="text-accent fill-accent" aria-hidden="true" />
-                  ))}
-                </div>
-                <blockquote className="text-sm text-neutral-700 leading-relaxed flex-1">
-                  {r.text}
-                </blockquote>
-                <figcaption className="mt-4 text-xs text-neutral-500">
-                  <span className="block font-semibold text-neutral-900 text-sm">{r.name}</span>
-                  Google review, {r.date}
-                </figcaption>
-              </figure>
-            ))}
-          </div>
+      <div className="reviews-marquee overflow-hidden">
+        <div className="reviews-track flex w-max">
+          <ReviewList />
+          <ReviewList duplicate />
         </div>
+      </div>
 
+      <div className="container-page">
         <div className="text-center mt-8">
           <a
             href={GOOGLE_REVIEWS_URL}
