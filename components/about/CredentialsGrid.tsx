@@ -4,25 +4,25 @@ const CREDENTIALS = [
   {
     badge: "SAIPA",
     title: "Professional Accountant (SA)",
-    desc: "Registered member of the South African Institute of Professional Accountants — your assurance of professional and ethical practice.",
+    desc: "Registered member of the South African Institute of Professional Accountants, membership no. 45969.",
     color: "bg-brand",
   },
   {
     badge: "SARS",
     title: "Registered Tax Practitioner",
-    desc: "Officially registered with the South African Revenue Service to act as your tax practitioner and submit on your behalf.",
+    desc: "Registered with the South African Revenue Service as a tax practitioner, PR-0104889, to submit on your behalf.",
     color: "bg-accent",
   },
   {
     badge: "IBASA",
     title: "Registered Business Adviser",
-    desc: "Member of the Institute of Business Advisors Southern Africa — qualified to provide structured business advisory and mentorship services to SMEs.",
+    desc: "Member of the Institute of Business Advisors Southern Africa, qualified to provide structured business advisory and mentorship services to SMEs.",
     color: "bg-brand-dark",
   },
   {
     badge: "Cloud",
     title: "Cloud Accounting Specialist",
-    desc: "Certified on QuickBooks, Xero, and Sage — bringing you real-time financial management without the spreadsheet chaos.",
+    desc: "Certified on QuickBooks, Xero, and Sage, bringing you real-time financial management without the spreadsheet chaos.",
     color: "bg-neutral-700",
   },
 ];

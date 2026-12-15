@@ -19,7 +19,7 @@ export default function TrustBar() {
     <section className="border-b border-neutral-100 bg-neutral-50 py-4 overflow-hidden">
       <div className="container-page mb-3">
         <span className="text-xs font-medium text-neutral-400 uppercase tracking-wider">
-          Software we work with
+          Software partners
         </span>
       </div>
 

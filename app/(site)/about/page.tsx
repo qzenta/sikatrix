@@ -25,8 +25,8 @@ const VALUES = [
   },
   {
     icon: Clock,
-    title: "Same-day response, always",
-    desc: "We respond to client queries the same business day. No queues, no call centres — a direct line to the accountant who knows your file.",
+    title: "Same-day response on business days",
+    desc: "We aim to answer client queries the same business day. No queues, no call centres, a direct line to the accountant who knows your file.",
   },
   {
     icon: Users,
