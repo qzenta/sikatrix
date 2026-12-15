@@ -26,6 +26,10 @@ describe("Cycle 4 home hero", () => {
     expect(html).toContain("Black businesswoman presenting financial results to colleagues");
     expect(html).toContain("Book Free Consultation");
     expect(html).toContain("View pricing");
+    expect(html).toContain("Slide 1 of 3: Local advisory");
+    expect((html.match(/<h1/g) || []).length).toBe(1);
+    expect(html).not.toContain("148+");
+    expect(source).not.toContain("rotateY");
   });
 
   it("exposes accessible manual controls and a live slide indicator", () => {
@@ -35,11 +39,9 @@ describe("Cycle 4 home hero", () => {
     expect(html).toContain('aria-label="Previous slide"');
     expect(html).toContain('aria-label="Next slide"');
     expect(html).toContain('aria-current="true"');
-    expect(html).toContain('aria-pressed="true"');
     expect(html).toContain('aria-live="polite"');
     expect(html).toContain("1/3");
     expect(html.match(/aria-current="true"/g)).toHaveLength(1);
-    expect(html.match(/aria-pressed="true"/g)).toHaveLength(1);
   });
 
   it("has manual navigation only", () => {

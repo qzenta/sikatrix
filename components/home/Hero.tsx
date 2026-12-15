@@ -28,10 +28,10 @@ type HeroSlide = {
 };
 
 const STAT_BACKS = [
-  "Sole traders to growing SMEs across Gauteng",
+  "Founder Daniel Amoah, SARS-registered tax practitioner",
   "Since 2017, serving clients across Gauteng",
-  "Tax · Payroll · Cloud Accounting · Compliance",
-  "QuickBooks · Xero · Sage, anytime, anywhere",
+  "Tax, Payroll, Cloud Accounting, Compliance",
+  "QuickBooks, Xero, Sage, anytime, anywhere",
 ];
 
 const SLIDES: HeroSlide[] = [
@@ -77,7 +77,7 @@ const SLIDES: HeroSlide[] = [
 ];
 
 const STATS = [
-  { value: "148+", label: "Happy Clients" },
+  { value: "SAIPA", label: "Professional Accountant (SA)" },
   { value: "2017", label: "Serving Clients Since" },
   { value: "8+", label: "Core Services" },
   { value: "100%", label: "Cloud-Based" },
@@ -85,25 +85,10 @@ const STATS = [
 
 function StatCard({ value, label, back }: { value: string; label: string; back: string }) {
   return (
-    <div className="group" style={{ perspective: "800px" }}>
-      <div
-        className="relative w-full transition-transform duration-500 group-hover:[transform:rotateY(180deg)]"
-        style={{ transformStyle: "preserve-3d", minHeight: "80px" }}
-      >
-        <div
-          className="absolute inset-0 flex flex-col items-center justify-center rounded-lg border border-white/10 bg-white/5 px-3 py-4 text-center"
-          style={{ backfaceVisibility: "hidden" }}
-        >
-          <div className="text-2xl font-bold text-accent-light">{value}</div>
-          <div className="text-xs text-brand-100 mt-1">{label}</div>
-        </div>
-        <div
-          className="absolute inset-0 flex items-center justify-center rounded-lg bg-accent px-3 py-4 text-center"
-          style={{ backfaceVisibility: "hidden", transform: "rotateY(180deg)" }}
-        >
-          <p className="text-xs font-semibold text-white leading-snug">{back}</p>
-        </div>
-      </div>
+    <div className="flex min-h-[80px] w-full flex-col items-center justify-center rounded-lg border border-white/10 bg-white/5 px-3 py-4 text-center">
+      <div className="text-2xl font-bold text-accent-light">{value}</div>
+      <div className="mt-1 text-xs text-brand-100">{label}</div>
+      <p className="mt-2 text-[11px] leading-snug text-brand-100/90">{back}</p>
     </div>
   );
 }
@@ -141,6 +126,9 @@ export default function Hero() {
                 exit={{ opacity: 0, y: -8 }}
                 transition={{ duration: 0.35, ease: "easeOut" }}
                 className="min-w-0"
+                role="group"
+                aria-roledescription="slide"
+                aria-label={`Slide ${current + 1} of ${SLIDES.length}: ${slide.pillar}`}
               >
                 <span className="inline-flex items-center gap-2 rounded-full border border-accent-light/40 bg-accent-light/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-accent-light">
                   <CheckCircle size={14} aria-hidden="true" />
@@ -190,19 +178,23 @@ export default function Hero() {
             </AnimatePresence>
 
             <div className="mt-5 flex flex-wrap items-center gap-4" role="group" aria-label="Hero slide controls" data-testid="hero-slide-controls">
-              <div className="flex items-center gap-2">
+              <div className="flex items-center gap-1">
                 {SLIDES.map((item, index) => (
                   <button
                     key={item.image}
                     type="button"
                     onClick={() => goTo(index)}
-                    className={`h-2 rounded-full transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-light focus-visible:ring-offset-2 focus-visible:ring-offset-brand-dark ${
-                      index === current ? "w-7 bg-accent-light" : "w-2 bg-white/30 hover:bg-white/50"
-                    }`}
+                    className="p-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-light focus-visible:ring-offset-2 focus-visible:ring-offset-brand-dark"
                     aria-label={`Go to slide ${index + 1}: ${item.pillar}`}
                     aria-current={index === current ? "true" : undefined}
-                    aria-pressed={index === current}
-                  />
+                  >
+                    <span
+                      aria-hidden="true"
+                      className={`block h-2 rounded-full transition-all duration-300 ${
+                        index === current ? "w-7 bg-accent-light" : "w-2 bg-white/30 hover:bg-white/50"
+                      }`}
+                    />
+                  </button>
                 ))}
               </div>
               <div className="flex items-center gap-2">
@@ -223,11 +215,10 @@ export default function Hero() {
                   <ChevronRight size={16} aria-hidden="true" />
                 </button>
               </div>
-              <span
-                className="ml-auto text-sm font-semibold tabular-nums text-brand-100"
-                aria-live="polite"
-                aria-atomic="true"
-              >
+              <span className="sr-only" aria-live="polite" aria-atomic="true">
+                {`Slide ${current + 1} of ${SLIDES.length}: ${slide.pillar}`}
+              </span>
+              <span className="ml-auto text-sm font-semibold tabular-nums text-brand-100" aria-hidden="true">
                 {current + 1}/{SLIDES.length}
               </span>
             </div>
