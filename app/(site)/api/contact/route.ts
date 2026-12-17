@@ -85,6 +85,7 @@ function notificationHtml(data: {
   phone: string;
   company: string;
   service: string;
+  source: string;
   message: string;
   timestamp: string;
 }) {
@@ -130,6 +131,7 @@ function notificationHtml(data: {
               ${row("Phone", esc(data.phone))}
               ${row("Company", esc(data.company))}
               ${row("Service", esc(data.service))}
+              ${row("Heard via", esc(data.source))}
               ${row("Received", data.timestamp)}
             </table>
           </td>
@@ -188,7 +190,7 @@ function autoReplyHtml(name: string, timestamp: string) {
             </p>
             <p style="margin:0;font-size:13px;color:#475569;line-height:1.65;">
               If your matter is urgent, you're welcome to reach us directly during office hours
-              (Monday – Friday, 08:00–17:00).
+              (Monday to Friday 08:00 to 17:00, Saturday 08:00 to 13:00).
             </p>
           </td>
         </tr>
@@ -260,7 +262,7 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: "Invalid request." }, { status: 400 });
   }
 
-  const { name, email, phone = "", company = "", service = "", message, _trap } = body;
+  const { name, email, phone = "", company = "", service = "", source = "", message, _trap } = body;
 
   // Honeypot — silent accept for bots so they don't retry
   if (_trap) {
@@ -276,6 +278,7 @@ export async function POST(req: NextRequest) {
   const nameClean = name?.trim() ?? "";
   const emailClean = email?.trim() ?? "";
   const messageClean = message?.trim() ?? "";
+  const sourceClean = (typeof source === "string" ? source : "").trim().slice(0, 60);
 
   if (!nameClean || !emailClean || !messageClean) {
     return NextResponse.json({ error: "Please fill in all required fields." }, { status: 400 });
@@ -306,6 +309,7 @@ export async function POST(req: NextRequest) {
           phone: phone.trim(),
           company: company.trim(),
           service: service.trim(),
+          source: sourceClean,
           message: messageClean,
           timestamp,
         }),
