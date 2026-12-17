@@ -28,6 +28,7 @@ relatedTools:
     label: "SARS Compliance Calendar"
 platformLinks:
   spotify: "https://open.spotify.com/show/0gFgHQ3Dzhg2cOS5Qj1luv"
+  youtube: "https://www.youtube.com/watch?v=uNPlRl_Zpgo"
 social:
   twitterCard: "summary_large_image"
 ---

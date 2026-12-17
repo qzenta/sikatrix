@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Phone, Mail, MapPin, Clock, Facebook, Linkedin, Twitter } from "lucide-react";
+import { Phone, Mail, MapPin, Clock, Facebook, Linkedin, Twitter, Youtube } from "lucide-react";
 import { SITE, SERVICES, LOCATIONS } from "@/lib/site";
 
 export default function Footer() {
@@ -62,6 +62,15 @@ export default function Footer() {
               aria-label="X / Twitter"
             >
               <Twitter size={14} />
+            </a>
+            <a
+              href={SITE.social.youtube}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-8 h-8 rounded-md bg-neutral-700 flex items-center justify-center text-neutral-400 hover:bg-brand hover:text-white transition-colors"
+              aria-label="YouTube"
+            >
+              <Youtube size={14} />
             </a>
           </div>
           <div className="mt-4">
