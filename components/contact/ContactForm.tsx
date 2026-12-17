@@ -18,6 +18,20 @@ const SERVICES_LIST = [
   "Other / Not sure",
 ];
 
+const SOURCE_OPTIONS = [
+  "Google search",
+  "Google Maps",
+  "LinkedIn",
+  "Facebook",
+  "X",
+  "YouTube",
+  "TikTok",
+  "WhatsApp",
+  "ChatGPT or another AI assistant",
+  "Referral from a client or friend",
+  "Other",
+];
+
 const KEY_SERVICES = [
   { label: "Tax Services", href: "/services/tax-services" },
   { label: "Bookkeeping", href: "/services/bookkeeping" },
@@ -31,6 +45,7 @@ type FormData = {
   phone: string;
   company: string;
   service: string;
+  source: string;
   message: string;
   _trap: string;
 };
@@ -44,6 +59,7 @@ export default function ContactForm() {
     phone: "",
     company: "",
     service: "",
+    source: "",
     message: "",
     _trap: "",
   });
@@ -78,7 +94,14 @@ export default function ContactForm() {
         return;
       }
 
-      sendGAEvent("event", "generate_lead", { event_category: "contact_form" });
+      try {
+        sendGAEvent("event", "generate_lead", {
+          form: "contact",
+          lead_source: form.source || "not given",
+        });
+      } catch {
+        // Analytics must never break the form.
+      }
       setStatus("success");
     } catch {
       setErrorMsg("Network error. Please check your connection and try again.");
@@ -225,6 +248,26 @@ export default function ContactForm() {
                 </div>
 
                 <div>
+                  <label htmlFor="cf-source" className="block text-xs font-medium text-neutral-700 mb-1.5">
+                    How did you hear about us?
+                  </label>
+                  <select
+                    id="cf-source"
+                    name="source"
+                    value={form.source}
+                    onChange={handleChange}
+                    className="w-full px-3.5 py-2.5 text-sm border border-neutral-200 rounded-md focus:outline-none focus:ring-2 focus:ring-brand/30 focus:border-brand transition-colors bg-white"
+                  >
+                    <option value="">Select an option…</option>
+                    {SOURCE_OPTIONS.map((s) => (
+                      <option key={s} value={s}>
+                        {s}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+
+                <div>
                   <label htmlFor="cf-message" className="block text-xs font-medium text-neutral-700 mb-1.5">
                     Tell us about your business <span className="text-red-500">*</span>
                   </label>
@@ -360,6 +403,13 @@ export default function ContactForm() {
               href={`https://wa.me/${SITE.whatsapp}?text=Hi%2C%20I'd%20like%20to%20book%20a%20consultation`}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => {
+                try {
+                  sendGAEvent("event", "whatsapp_click", { location: "ContactForm" });
+                } catch {
+                  // Analytics must never break the link.
+                }
+              }}
               className="flex items-center gap-3 p-4 rounded-xl bg-green-50 border border-green-100 hover:bg-green-100 transition-colors"
             >
               <div className="w-9 h-9 rounded-lg bg-green-500 flex items-center justify-center flex-shrink-0">
