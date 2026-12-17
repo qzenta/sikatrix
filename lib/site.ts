@@ -26,7 +26,8 @@ export const SITE = {
   social: {
     facebook: "https://www.facebook.com/sikatrixSA",
     linkedin: "https://linkedin.com/company/sikatrix",
-    twitter: "https://x.com/sikatrix",
+    twitter: "https://x.com/sikatrixSA",
+    youtube: "https://www.youtube.com/@sikatrixSA",
   },
   certifications: ["SAIPA", "SARS Tax Practitioner"],
   partners: ["QuickBooks", "Xero", "Sage", "Draftworx", "SimplePay", "Syft"],

@@ -37,6 +37,7 @@ export function buildOrganizationSchema() {
       SITE.social.facebook,
       SITE.social.linkedin,
       SITE.social.twitter,
+      SITE.social.youtube,
     ],
     foundingDate: "2017",
   };
@@ -160,6 +161,7 @@ export function buildLocalBusinessSchema(locationName?: string) {
       SITE.social.facebook,
       SITE.social.linkedin,
       SITE.social.twitter,
+      SITE.social.youtube,
     ],
   };
 }

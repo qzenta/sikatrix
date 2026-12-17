@@ -70,7 +70,7 @@ export function getShareUrls(post: PostMeta) {
   return {
     articleUrl,
     linkedin: `https://www.linkedin.com/sharing/share-offsite/?url=${encoded}`,
-    x: `https://twitter.com/intent/tweet?text=${encodedTitle}&url=${encoded}&via=sikatrix`,
+    x: `https://twitter.com/intent/tweet?text=${encodedTitle}&url=${encoded}&via=sikatrixSA`,
     facebook: `https://www.facebook.com/sharer/sharer.php?u=${encoded}`,
     whatsapp: `https://wa.me/?text=${encodedTitle}%20${encoded}`,
     email: `mailto:?subject=${encodedTitle}&body=${encodedDesc}%0A%0A${encoded}`,

@@ -214,7 +214,7 @@ console.log(`\nCharacter count: ${tweetText.length}/280`);
 const result = await postTweet(tweetText);
 const tweetId = result?.data?.id;
 const tweetUrl = tweetId
-  ? `https://x.com/sikatrix/status/${tweetId}`
+  ? `https://x.com/sikatrixSA/status/${tweetId}`
   : null;
 
 console.log(`\n✅  Posted successfully!`);
