@@ -52,6 +52,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${base}/tools/vat201-checker`,
+      changeFrequency: "yearly",
+      priority: 0.8,
+    },
+    {
       url: `${base}/tools/provisional-tax-estimator`,
       changeFrequency: "yearly",
       priority: 0.8,
