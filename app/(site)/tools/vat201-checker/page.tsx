@@ -77,7 +77,7 @@ export default function Vat201CheckerPage() {
           </h1>
           <p className="text-sm text-brand-100 max-w-2xl">
             Enter the amounts from your VAT201 return. The checker confirms the totals add up, tests your output tax against
-            15/115, and points out items SARS often asks about. Field numbers follow the SARS VAT201 completion guide.
+            15/115, and points out items SARS often asks about. It checks arithmetic only: it does not review your supporting documents or the VAT treatment of your transactions, and it is not a tax review. Field numbers follow the SARS VAT201 completion guide.
           </p>
         </div>
       </section>

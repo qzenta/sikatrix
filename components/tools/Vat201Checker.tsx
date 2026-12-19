@@ -84,7 +84,7 @@ export default function Vat201Checker() {
 
             {result.errors.length === 0 && result.reviewPoints.length === 0 && (
               <div className="flex gap-2 rounded-lg bg-green-50 border border-green-200 p-3 text-sm text-green-800">
-                <CheckCircle2 size={18} className="flex-shrink-0" /> No problems found in these figures.
+                <CheckCircle2 size={18} className="flex-shrink-0" /> The arithmetic adds up. This checks the figures only, not your supporting documents or how each transaction was treated for VAT.
               </div>
             )}
             {result.errors.map((e) => (
