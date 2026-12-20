@@ -44,7 +44,7 @@ const FAQS = [
   {
     question: "Does the checker submit my return to SARS?",
     answer:
-      "No. It runs in your browser only and nothing is sent or stored. You still submit the return yourself on SARS eFiling.",
+      "No. Your figures stay in your browser and are never sent or stored. You still submit the return yourself on SARS eFiling.",
   },
   {
     question: "Which fields does the checker leave out?",
