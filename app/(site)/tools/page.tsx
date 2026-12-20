@@ -33,6 +33,15 @@ const LIVE_TOOLS = [
     accent: "bg-accent",
   },
   {
+    href: "/tools/vat201-checker",
+    icon: FileCheck,
+    title: "VAT201 Return Checker",
+    description: "Check your VAT201 figures before you submit on eFiling: totals for fields 13, 19 and 20, output tax at 15/115, and common review points.",
+    stat: "VAT201",
+    statLabel: "Return",
+    accent: "bg-brand",
+  },
+  {
     href: "/tools/provisional-tax-estimator",
     icon: ClipboardList,
     title: "Provisional Tax Estimator",
