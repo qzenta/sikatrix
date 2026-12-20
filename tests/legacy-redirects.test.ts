@@ -61,6 +61,7 @@ function buildValidRoutes(): Set<string> {
     "/tools/tax-calculator",
     "/tools/vat-calculator",
     "/tools/vat201-checker",
+    "/ai-visibility-audit",
     "/tools/provisional-tax-estimator",
     "/tools/sars-compliance-calendar",
   ]);
