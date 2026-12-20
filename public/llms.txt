@@ -22,6 +22,7 @@ Led by Daniel Amoah, Professional Accountant (SA), SAIPA membership no. 45969, a
 - [VAT201 Return Checker](https://www.sikatrix.com/tools/vat201-checker): checks VAT201 totals and output tax before you submit
 - [Provisional Tax Estimator](https://www.sikatrix.com/tools/provisional-tax-estimator): IRP6 first and second period estimates
 - [SARS Compliance Calendar](https://www.sikatrix.com/tools/sars-compliance-calendar): recurring SARS deadlines, March 2026 to February 2028
+- [Client Deadline Calendar](https://www.sikatrix.com/tools/client-deadline-calendar): one client's SARS and CIPC deadlines from its year-end, VAT category and payroll, as a calendar file
 
 ## Resources
 

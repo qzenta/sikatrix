@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Calculator, Percent, CalendarClock, FileCheck, ClipboardList, ArrowRight } from "lucide-react";
+import { Calculator, Percent, CalendarClock, CalendarPlus, FileCheck, ClipboardList, ArrowRight } from "lucide-react";
 import PageHero from "@/components/shared/PageHero";
 import CTABlock from "@/components/shared/CTABlock";
 import { SITE } from "@/lib/site";
@@ -58,6 +58,15 @@ const LIVE_TOOLS = [
     stat: "2026-28",
     statLabel: "Tax Years",
     accent: "bg-accent",
+  },
+  {
+    href: "/tools/client-deadline-calendar",
+    icon: CalendarPlus,
+    title: "Client Deadline Calendar",
+    description: "Every SARS and CIPC deadline for one company, close corporation, trust or individual, from its year-end, VAT category and payroll. Download it for Google, Outlook or Apple Calendar.",
+    stat: ".ics",
+    statLabel: "Calendar file",
+    accent: "bg-brand",
   },
 ];
 
