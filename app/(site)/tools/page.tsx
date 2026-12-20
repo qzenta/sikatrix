@@ -149,7 +149,7 @@ export default function ToolsPage() {
             <h2 className="text-2xl font-bold text-neutral-900 mt-2 mb-3">Tools built for firms, not just their clients</h2>
             <p className="text-sm text-neutral-600 leading-relaxed mb-6">
               Check a client&apos;s VAT201 before it goes to SARS, put a client&apos;s deadlines straight into your calendar,
-              and find out whether AI assistants recommend your firm when prospects ask.
+              and see what AI assistants say about your firm when prospects ask.
             </p>
           </div>
           <div className="grid sm:grid-cols-3 gap-5">

@@ -33,6 +33,15 @@ describe("paths to the AI visibility audit", () => {
     expect(html).toContain("first report free");
   });
 
+  it("names only assistants the audit checks and promises no recommendation", () => {
+    const card = renderToStaticMarkup(createElement(ForPracticesCard));
+    expect(card).toContain("Find out what ChatGPT, Copilot and Google&#x27;s AI say about your firm.");
+    for (const s of [card, read("app/(site)/tools/page.tsx")]) {
+      expect(s).not.toMatch(/Gemini/);
+      expect(s).not.toMatch(/recommend your firm/);
+    }
+  });
+
   it("is linked from the footer, tools index, pricing page, both firm tools and llms.txt", () => {
     expect(read("components/layout/Footer.tsx")).toContain('{ label: "For accountants", href: "/ai-visibility-audit" }');
     expect(read("app/(site)/tools/page.tsx")).toContain('href="/ai-visibility-audit"');
