@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Calculator, Percent, CalendarClock, CalendarPlus, FileCheck, ClipboardList, ArrowRight } from "lucide-react";
+import { Calculator, Percent, CalendarClock, CalendarPlus, FileCheck, ClipboardList, ArrowRight, Layers } from "lucide-react";
 import PageHero from "@/components/shared/PageHero";
 import CTABlock from "@/components/shared/CTABlock";
 import { SITE } from "@/lib/site";
@@ -67,6 +67,15 @@ const LIVE_TOOLS = [
     stat: ".ics",
     statLabel: "Calendar file",
     accent: "bg-brand",
+  },
+  {
+    href: "/tools/vat201-bulk-checker",
+    icon: Layers,
+    title: "Bulk VAT201 Checker",
+    description: "For bookkeepers and firms: check a whole batch of client VAT201 returns from one CSV and download the findings. First 3 returns per batch free.",
+    stat: "500",
+    statLabel: "Returns per batch",
+    accent: "bg-accent",
   },
 ];
 
@@ -152,14 +161,18 @@ export default function ToolsPage() {
               and see what AI assistants say about your firm when prospects ask.
             </p>
           </div>
-          <div className="grid sm:grid-cols-3 gap-5">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
             <Link href="/tools/vat201-checker" className="card p-6 hover:border-brand transition-colors">
               <h3 className="text-sm font-semibold text-neutral-900 mb-1.5">VAT201 Return Checker</h3>
               <p className="text-xs text-neutral-600 leading-relaxed">Free. Catches arithmetic and output tax errors before submission.</p>
             </Link>
             <Link href="/tools/client-deadline-calendar" className="card p-6 hover:border-brand transition-colors">
               <h3 className="text-sm font-semibold text-neutral-900 mb-1.5">Client Deadline Calendar</h3>
-              <p className="text-xs text-neutral-600 leading-relaxed">Free. One client&apos;s SARS and CIPC dates as a calendar file.</p>
+              <p className="text-xs text-neutral-600 leading-relaxed">Free for one client. Practice feeds for your whole client list from R299 per month.</p>
+            </Link>
+            <Link href="/tools/vat201-bulk-checker" className="card p-6 hover:border-brand transition-colors">
+              <h3 className="text-sm font-semibold text-neutral-900 mb-1.5">Bulk VAT201 Checker</h3>
+              <p className="text-xs text-neutral-600 leading-relaxed">Check a batch of client returns at once. R249 per month per firm, first 3 returns per batch free.</p>
             </Link>
             <Link href="/ai-visibility-audit" className="card p-6 border-2 border-brand/30 hover:border-brand transition-colors">
               <h3 className="text-sm font-semibold text-neutral-900 mb-1.5">AI Visibility Audit</h3>

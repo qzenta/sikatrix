@@ -5,7 +5,7 @@ import Link from "next/link";
 import { MapPin, Phone, Mail, Clock, CheckCircle, Loader2, MessageSquare, AlertCircle, Navigation } from "lucide-react";
 import { sendGAEvent } from "@next/third-parties/google";
 import { SITE } from "@/lib/site";
-import { AI_AUDIT_SERVICE, serviceFromQuery } from "@/lib/contact-prefill";
+import { AI_AUDIT_SERVICE, BULK_VAT201_SERVICE, PRACTICE_FEEDS_SERVICE, serviceFromQuery } from "@/lib/contact-prefill";
 
 const SERVICES_LIST = [
   "Annual Financial Statements",
@@ -17,6 +17,8 @@ const SERVICES_LIST = [
   "Business Permit Support",
   "Import/Export License",
   AI_AUDIT_SERVICE,
+  PRACTICE_FEEDS_SERVICE,
+  BULK_VAT201_SERVICE,
   "Other / Not sure",
 ];
 

@@ -111,6 +111,24 @@ export default function ClientDeadlineCalendarPage() {
         </div>
       </section>
 
+      <section id="practice-feeds" className="py-14 bg-white border-t border-neutral-200">
+        <div className="container-page max-w-3xl">
+          <span className="text-xs font-semibold uppercase tracking-widest text-accent border-b-2 border-accent pb-0.5 inline-block mb-2">For accounting practices</span>
+          <h2 className="text-xl font-semibold text-neutral-900 mt-2 mb-3">Practice Deadline Feeds: every client in one live calendar</h2>
+          <p className="text-sm text-neutral-600 leading-relaxed mb-4">
+            Instead of one file per client, subscribe once in Google, Outlook or Apple Calendar and see every client&apos;s SARS and CIPC
+            deadlines, each marked with your own client code. Because it is a subscription, dates we add or correct reach your calendar without a new download.
+          </p>
+          <ul className="text-sm text-neutral-700 space-y-1.5 mb-5">
+            <li><strong>Up to 25 clients:</strong> R299 per month.</li>
+            <li><strong>Up to 100 clients:</strong> R599 per month.</li>
+            <li><strong>First month:</strong> free.</li>
+            <li><strong>Your data:</strong> client codes and entity details only. No client names, tax numbers or contact details, and nothing is stored on our side.</li>
+          </ul>
+          <Link href="/contact?service=practice-deadline-feeds" className="btn-primary text-sm">Ask for practice feeds</Link>
+        </div>
+      </section>
+
       <section className="py-14 bg-neutral-100 border-t border-neutral-200">
         <div className="container-page max-w-3xl">
           <h2 className="text-xl font-semibold text-neutral-900 mb-8">Frequently asked questions</h2>
