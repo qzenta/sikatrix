@@ -265,6 +265,21 @@ export default function PricingPage() {
             ))}
           </Reveal>
 
+          {/* For accounting firms */}
+          <div className="mt-12 card p-7 border-2 border-brand/20 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+            <div className="max-w-xl">
+              <p className="text-2xs font-semibold uppercase tracking-widest text-accent mb-2">For accounting firms</p>
+              <h2 className="text-base font-semibold text-neutral-900 mb-1">AI Visibility Audit</h2>
+              <p className="text-xs text-neutral-600 leading-relaxed">
+                A monthly check of what AI assistants say about your practice and of the SARS figures on your website.
+                First baseline report free, then R499 per website per month, by invoice and EFT.
+              </p>
+            </div>
+            <Link href="/ai-visibility-audit" className="btn-primary text-sm whitespace-nowrap self-start md:self-auto">
+              See the audit
+            </Link>
+          </div>
+
           {/* Quote CTA */}
           <div className="mt-12 rounded-xl bg-brand/5 border border-brand/10 p-8 text-center">
             <h3 className="text-base font-semibold text-neutral-900 mb-2">

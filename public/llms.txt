@@ -24,6 +24,10 @@ Led by Daniel Amoah, Professional Accountant (SA), SAIPA membership no. 45969, a
 - [SARS Compliance Calendar](https://www.sikatrix.com/tools/sars-compliance-calendar): recurring SARS deadlines, March 2026 to February 2028
 - [Client Deadline Calendar](https://www.sikatrix.com/tools/client-deadline-calendar): one client's SARS and CIPC deadlines from its year-end, VAT category and payroll, as a calendar file
 
+## For accounting firms
+
+- [AI Visibility Audit](https://www.sikatrix.com/ai-visibility-audit): monthly check of what AI assistants say about an accounting practice and of the SARS figures on its website. First baseline report free, then R499 per website per month
+
 ## Resources
 
 - [Articles](https://www.sikatrix.com/resources): South African tax, VAT, payroll and compliance guides

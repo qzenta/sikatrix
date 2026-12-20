@@ -141,6 +141,34 @@ export default function ToolsPage() {
         </div>
       </section>
 
+      {/* For accounting practices */}
+      <section className="py-14 bg-white border-t border-neutral-200">
+        <div className="container-page">
+          <div className="max-w-3xl">
+            <span className="text-xs font-semibold uppercase tracking-widest text-accent border-b-2 border-accent pb-0.5 inline-block mb-2">For accounting practices</span>
+            <h2 className="text-2xl font-bold text-neutral-900 mt-2 mb-3">Tools built for firms, not just their clients</h2>
+            <p className="text-sm text-neutral-600 leading-relaxed mb-6">
+              Check a client&apos;s VAT201 before it goes to SARS, put a client&apos;s deadlines straight into your calendar,
+              and find out whether AI assistants recommend your firm when prospects ask.
+            </p>
+          </div>
+          <div className="grid sm:grid-cols-3 gap-5">
+            <Link href="/tools/vat201-checker" className="card p-6 hover:border-brand transition-colors">
+              <h3 className="text-sm font-semibold text-neutral-900 mb-1.5">VAT201 Return Checker</h3>
+              <p className="text-xs text-neutral-600 leading-relaxed">Free. Catches arithmetic and output tax errors before submission.</p>
+            </Link>
+            <Link href="/tools/client-deadline-calendar" className="card p-6 hover:border-brand transition-colors">
+              <h3 className="text-sm font-semibold text-neutral-900 mb-1.5">Client Deadline Calendar</h3>
+              <p className="text-xs text-neutral-600 leading-relaxed">Free. One client&apos;s SARS and CIPC dates as a calendar file.</p>
+            </Link>
+            <Link href="/ai-visibility-audit" className="card p-6 border-2 border-brand/30 hover:border-brand transition-colors">
+              <h3 className="text-sm font-semibold text-neutral-900 mb-1.5">AI Visibility Audit</h3>
+              <p className="text-xs text-neutral-600 leading-relaxed">First report free, then R499 per website per month.</p>
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* Coming soon */}
       <section className="py-14 md:py-20 bg-brand-dark border-t border-white/10">
         <div className="container-page">

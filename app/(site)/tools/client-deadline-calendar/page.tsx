@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ForPracticesCard from "@/components/marketing/ForPracticesCard";
 import ClientDeadlineCalendar from "@/components/tools/ClientDeadlineCalendar";
 import CTABlock from "@/components/shared/CTABlock";
 import { buildFAQSchema } from "@/lib/metadata";
@@ -104,6 +105,7 @@ export default function ClientDeadlineCalendarPage() {
                   Book free consultation →
                 </Link>
               </div>
+              <ForPracticesCard />
             </div>
           </div>
         </div>

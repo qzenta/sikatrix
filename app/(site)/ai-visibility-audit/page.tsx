@@ -161,6 +161,7 @@ export default function AiVisibilityAuditPage() {
             title="Ask for your free baseline report"
             subtitle="Tell us your practice name and website address. We send the first report by email, with no obligation."
             primaryLabel="Ask for a free report"
+            primaryHref="/contact?service=ai-visibility-audit"
           />
         </div>
       </section>

@@ -1,10 +1,11 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { MapPin, Phone, Mail, Clock, CheckCircle, Loader2, MessageSquare, AlertCircle, Navigation } from "lucide-react";
 import { sendGAEvent } from "@next/third-parties/google";
 import { SITE } from "@/lib/site";
+import { AI_AUDIT_SERVICE, serviceFromQuery } from "@/lib/contact-prefill";
 
 const SERVICES_LIST = [
   "Annual Financial Statements",
@@ -15,6 +16,7 @@ const SERVICES_LIST = [
   "Company Secretarial",
   "Business Permit Support",
   "Import/Export License",
+  AI_AUDIT_SERVICE,
   "Other / Not sure",
 ];
 
@@ -64,6 +66,12 @@ export default function ContactForm() {
     _trap: "",
   });
 
+  // Pre-select a service when a page links here with ?service=…
+  useEffect(() => {
+    const prefill = serviceFromQuery(window.location.search);
+    if (prefill) setForm((prev) => (prev.service ? prev : { ...prev, service: prefill }));
+  }, []);
+
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
   ) => {
@@ -98,6 +106,7 @@ export default function ContactForm() {
         sendGAEvent("event", "generate_lead", {
           form: "contact",
           lead_source: form.source || "not given",
+          service: form.service || "not given",
         });
       } catch {
         // Analytics must never break the form.
