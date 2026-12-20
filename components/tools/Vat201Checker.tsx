@@ -1,7 +1,8 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import Link from "next/link";
+import { sendGAEvent } from "@next/third-parties/google";
 import { FileCheck, AlertTriangle, CheckCircle2, Info } from "lucide-react";
 import { VAT201_FIELDS, checkVat201, type Vat201FieldKey, type Vat201Input } from "@/lib/rules/vat201-check";
 
@@ -17,6 +18,16 @@ const GROUPS: { key: "output" | "input" | "total"; title: string; hint: string }
 
 export default function Vat201Checker() {
   const [values, setValues] = useState<Partial<Record<Vat201FieldKey, string>>>({});
+  const usedSent = useRef(false);
+
+  // Analytics: records only that the checker was used or the contact link clicked. No figures are sent.
+  function track(name: string) {
+    try {
+      sendGAEvent("event", name, { tool: "vat201_checker" });
+    } catch {
+      // Analytics must never break the tool.
+    }
+  }
 
   const input: Vat201Input = useMemo(() => {
     const out: Vat201Input = {};
@@ -31,7 +42,7 @@ export default function Vat201Checker() {
   const result = useMemo(() => checkVat201(input), [input]);
 
   return (
-    <div className="bg-white rounded-2xl border border-neutral-200 overflow-hidden">
+    <div data-clarity-mask="True" className="bg-white rounded-2xl border border-neutral-200 overflow-hidden">
       <div className="bg-brand px-6 py-5 flex items-center gap-3">
         <div className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center">
           <FileCheck size={20} className="text-white" />
@@ -58,7 +69,13 @@ export default function Vat201Checker() {
                     className="mt-1 w-full rounded-lg border border-neutral-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-brand"
                     placeholder="0.00"
                     value={values[f.key] ?? ""}
-                    onChange={(e) => setValues((prev) => ({ ...prev, [f.key]: e.target.value }))}
+                    onChange={(e) => {
+                      if (!usedSent.current) {
+                        usedSent.current = true;
+                        track("tool_used");
+                      }
+                      setValues((prev) => ({ ...prev, [f.key]: e.target.value }));
+                    }}
                     aria-label={`Field ${f.number}`}
                   />
                 </label>
@@ -103,7 +120,7 @@ export default function Vat201Checker() {
         <p className="text-xs text-neutral-400 leading-relaxed">
           Your figures stay in your browser: nothing is sent or stored. This checks arithmetic and common errors only; it is
           not a review of your return. For a full review before you submit,{" "}
-          <Link href="/contact" className="text-brand hover:underline">speak to a registered tax practitioner</Link>.
+          <Link href="/contact" onClick={() => track("consultation_click")} className="text-brand hover:underline">speak to a registered tax practitioner</Link>.
         </p>
       </div>
     </div>
