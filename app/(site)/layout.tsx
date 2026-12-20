@@ -1,7 +1,7 @@
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import CookieBanner from "@/components/ui/CookieBanner";
-import { GoogleAnalytics } from "@next/third-parties/google";
+import ConsentAnalytics from "@/components/ui/ConsentAnalytics";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { SITE } from "@/lib/site";
@@ -20,17 +20,6 @@ export default function SiteLayout({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
-      {/* Microsoft Clarity */}
-      <script
-        id="clarity-script"
-        dangerouslySetInnerHTML={{
-          __html: `(function(c,l,a,r,i,t,y){
-      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window,document,"clarity","script","x5u2bwm452");`,
-        }}
-      />
       <a
         href="#main-content"
         className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:rounded-md focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-brand focus:shadow-lg"
@@ -41,9 +30,8 @@ export default function SiteLayout({
       <main id="main-content" className="flex-1">{children}</main>
       <Footer />
       <CookieBanner />
-      {process.env.NEXT_PUBLIC_GA_ID && (
-        <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID} />
-      )}
+      {/* Google Analytics and Microsoft Clarity load only after cookie consent */}
+      <ConsentAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID} />
       <Analytics />
       <SpeedInsights />
 

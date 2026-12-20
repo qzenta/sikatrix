@@ -94,20 +94,34 @@ describe("/workspace loads no public chrome, analytics or third-party scripts", 
   });
 });
 
-describe("public pages still load Clarity and Google Analytics", () => {
-  it("renders Clarity and GA on a public page", () => {
+describe("public pages load Clarity and Google Analytics only after cookie consent", () => {
+  it("server-renders a public page with no tracker before the visitor accepts", () => {
     const html = renderPublicPage();
-    expect(html).toContain("clarity.ms");
-    expect(html).toContain("googletagmanager");
-    expect(html).toContain("gtag");
-    expect(html).toContain("G-TEST123456");
+    expect(html).not.toContain("clarity.ms");
+    expect(html).not.toContain("googletagmanager");
+    expect(html).not.toContain("G-TEST123456");
   });
 
-  it("wires Clarity and GA from the site layout only", () => {
+  it("wires Clarity and GA from the site layout through the consent gate only", () => {
     const site = fs.readFileSync("app/(site)/layout.tsx", "utf8");
-    expect(site).toContain("clarity.ms");
-    expect(site).toContain('from "@next/third-parties/google"');
-    expect(site).toContain("NEXT_PUBLIC_GA_ID");
+    expect(site).toContain("<ConsentAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID} />");
+    expect(site).not.toContain("clarity.ms");
+    expect(site).not.toContain("<GoogleAnalytics");
     expect(site).toContain("wa.me");
+  });
+
+  it("loads the trackers only when the saved choice is accepted", () => {
+    const gate = fs.readFileSync("components/ui/ConsentAnalytics.tsx", "utf8");
+    expect(gate).toContain("clarity.ms");
+    expect(gate).toContain('from "@next/third-parties/google"');
+    expect(gate).toContain('=== "accepted"');
+    expect(gate).toContain("if (!accepted) return null;");
+  });
+
+  it("tells the gate when the visitor accepts or declines", () => {
+    const banner = fs.readFileSync("components/ui/CookieBanner.tsx", "utf8");
+    expect(banner).toContain('localStorage.setItem(CONSENT_KEY, "accepted")');
+    expect(banner).toContain('localStorage.setItem(CONSENT_KEY, "declined")');
+    expect(banner.match(/dispatchEvent\(new Event\(CONSENT_EVENT\)\)/g)?.length).toBe(2);
   });
 });
