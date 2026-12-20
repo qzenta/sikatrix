@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ForPracticesCard from "@/components/marketing/ForPracticesCard";
 import Vat201Checker from "@/components/tools/Vat201Checker";
 import CTABlock from "@/components/shared/CTABlock";
 import { buildFAQSchema } from "@/lib/metadata";
@@ -105,6 +106,7 @@ export default function Vat201CheckerPage() {
                   Book free consultation →
                 </Link>
               </div>
+              <ForPracticesCard />
             </div>
           </div>
         </div>

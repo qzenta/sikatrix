@@ -64,6 +64,7 @@ function buildValidRoutes(): Set<string> {
     "/ai-visibility-audit",
     "/tools/provisional-tax-estimator",
     "/tools/sars-compliance-calendar",
+    "/tools/client-deadline-calendar",
   ]);
   for (const s of SERVICES) routes.add(`/services/${s.slug}`);
   for (const l of LOCATIONS) routes.add(`/locations/${l.slug}`);

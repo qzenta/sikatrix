@@ -72,6 +72,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${base}/tools/client-deadline-calendar`,
+      changeFrequency: "yearly",
+      priority: 0.8,
+    },
+    {
       url: `${base}/tools`,
       changeFrequency: "monthly",
       priority: 0.6,

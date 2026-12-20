@@ -131,6 +131,7 @@ export default function Footer() {
               { label: "Industries", href: "/industries" },
               { label: "Resources", href: "/resources" },
               { label: "FAQ", href: "/faq" },
+              { label: "For accountants", href: "/ai-visibility-audit" },
               { label: "Contact", href: "/contact" },
             ].map((l) => (
               <li key={l.href}>
