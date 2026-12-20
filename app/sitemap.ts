@@ -57,6 +57,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${base}/ai-visibility-audit`,
+      changeFrequency: "yearly",
+      priority: 0.8,
+    },
+    {
       url: `${base}/tools/provisional-tax-estimator`,
       changeFrequency: "yearly",
       priority: 0.8,
