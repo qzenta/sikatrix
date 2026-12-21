@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { VAT_CATEGORIES, type VatCategory, type VatMethod, CALENDAR_WINDOW } from "@/lib/rules/compliance-calendar";
 import { CLIENT_ENTITIES, generateClientDeadlines, isCompany, type ClientEntity, type ClientProfile } from "@/lib/rules/client-calendar";
 import { buildIcs } from "@/lib/ics";
@@ -138,14 +139,24 @@ export function feedWindow(today: string): { from: string; to: string } {
   return { from: today, to: rolling < RULES_COVERED_UNTIL ? rolling : RULES_COVERED_UNTIL };
 }
 
-/** Build the firm's calendar for the rolling window. UIDs depend only on client code, rule and period, so refreshes update events instead of duplicating them. */
+/**
+ * Short, stable, non-reversible tag for a firm: the first 10 hex characters of SHA-256 of the
+ * trimmed, uppercased firm name. It keeps two firms that use the same client code from sharing
+ * event UIDs. Do not change it once feeds are live: it would duplicate every subscriber's events.
+ */
+export function firmTag(firm: string): string {
+  return createHash("sha256").update(firm.trim().toUpperCase()).digest("hex").slice(0, 10);
+}
+
+/** Build the firm's calendar for the rolling window. UIDs depend only on the firm, client code, rule and period, so refreshes update events instead of duplicating them. */
 export function buildPracticeFeed(firm: string, clients: FeedClient[], today: string, stamp: Date = new Date()): string {
   const window = feedWindow(today);
+  const tag = firmTag(firm);
   const events = clients.flatMap(({ label, profile }) =>
     generateClientDeadlines(profile, window)
       .filter((d) => d.date >= today)
       .map((d) => ({
-        uid: `${label.toUpperCase()}-${d.ruleId}-${d.nominal}@practice-feeds.sikatrix.com`,
+        uid: `${tag}-${label.toUpperCase()}-${d.ruleId}-${d.nominal}@practice-feeds.sikatrix.com`,
         date: d.date,
         summary: `[${label}] ${d.title}`,
         description: `${d.description} Rule: ${d.rule}.${d.adjusted ? ` Moved from ${d.nominal} because it falls on ${d.adjustmentReason}.` : ""} Source: ${d.source.title} ${d.source.url}. Check every date against SARS or CIPC before you rely on it.`,

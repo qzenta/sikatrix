@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
 import { openAccessKey, sealAccessKey, todaySA, type AccessClaims } from "../lib/paid/access-key";
-import { buildPracticeFeed, decodeClients, encodeClients, feedWindow, parseClientCsv, RULES_COVERED_UNTIL } from "../lib/paid/practice-feeds";
+import { buildPracticeFeed, decodeClients, encodeClients, feedWindow, firmTag, parseClientCsv, RULES_COVERED_UNTIL } from "../lib/paid/practice-feeds";
 import { BULK_TEMPLATE_HEADER, checkBulk, parseBulkCsv, resultsToCsv, splitCsvLine } from "../lib/paid/vat201-bulk";
 import { issueFromForm, issueResultHtml } from "../lib/paid/issue";
 import { serviceFromQuery, PRACTICE_FEEDS_SERVICE, BULK_VAT201_SERVICE } from "../lib/contact-prefill";
@@ -16,6 +16,11 @@ const CSV = "code,entity,fye_month,vat_category,vat_method,employer,provisional,
 function feedClaims(over: Partial<AccessClaims> = {}): AccessClaims {
   const { clients } = parseClientCsv(CSV, "25");
   return { v: 2, p: "feeds", f: "Test Practice", t: "25", iat: "2026-12-20", exp: "2099-12-31", n: clients.length, c: encodeClients(clients), ...over };
+}
+
+/** UIDs in a feed, after undoing RFC 5545 line folding. */
+function uidsOf(ics: string): string[] {
+  return [...ics.replace(/\r\n[ \t]/g, "").matchAll(/^UID:(.+?)\r?$/gm)].map((m) => m[1]);
 }
 
 afterEach(() => {
@@ -126,14 +131,28 @@ describe("practice feeds", () => {
   it("keeps event UIDs stable across refreshes and unique within a feed", () => {
     const { clients } = parseClientCsv(CSV, "25");
     const uids = (today: string) =>
-      [...buildPracticeFeed("P", clients, today, new Date(`${today}T00:00:00Z`)).matchAll(/^UID:(.+)$/gm)].map((m) => m[1]);
+      uidsOf(buildPracticeFeed("P", clients, today, new Date(`${today}T00:00:00Z`)));
     const a = uids("2026-12-20");
     const b = uids("2027-01-10");
     expect(new Set(a).size).toBe(a.length);
     expect(b.filter((u) => a.includes(u)).length).toBeGreaterThan(10);
     // An event that is in both refreshes has the same UID in both.
     const common = a.filter((u) => b.includes(u));
-    expect(common.every((u) => /^(C001|C002|CC-7)-[\w-]+-\d{4}-\d{2}-\d{2}@practice-feeds\.sikatrix\.com$/.test(u))).toBe(true);
+    expect(common.every((u) => /^[0-9a-f]{10}-(C001|C002|CC-7)-[\w-]+-\d{4}-\d{2}-\d{2}@practice-feeds\.sikatrix\.com$/.test(u))).toBe(true);
+    expect(common.every((u) => u.startsWith(`${firmTag("P")}-`))).toBe(true);
+    // The tag ignores case and surrounding spaces, so a retyped firm name keeps the same UIDs.
+    expect(firmTag("  test practice ")).toBe(firmTag("TEST PRACTICE"));
+  });
+
+  it("gives two firms with the same client codes different UIDs", () => {
+    const { clients } = parseClientCsv(CSV, "25");
+    const uids = (firm: string) => uidsOf(buildPracticeFeed(firm, clients, "2026-12-20"));
+    const a = uids("Firm One");
+    const b = uids("Firm Two");
+    expect(a.length).toBe(b.length);
+    expect(a.filter((u) => b.includes(u))).toEqual([]);
+    expect(firmTag("Firm One")).toMatch(/^[0-9a-f]{10}$/);
+    expect(firmTag("Firm One")).not.toBe(firmTag("Firm Two"));
   });
 
   it("changing one client changes only that client's events, and a removed client's events leave the feed", () => {
@@ -141,7 +160,7 @@ describe("practice feeds", () => {
     const base = buildPracticeFeed("P", clients, "2026-12-20");
     const edited = clients.map((c) => (c.label === "C002" ? { ...c, profile: { ...c.profile, fyeMonth: 6 } } : c));
     const ics2 = buildPracticeFeed("P", edited, "2026-12-20");
-    const ids = (s: string, code: string) => [...s.matchAll(/^UID:(.+)$/gm)].map((m) => m[1]).filter((u) => u.startsWith(`${code}-`));
+    const ids = (s: string, code: string) => uidsOf(s).filter((u) => u.startsWith(`${firmTag("P")}-${code}-`));
     expect(ids(ics2, "C001")).toEqual(ids(base, "C001"));
     const removed = buildPracticeFeed("P", clients.filter((c) => c.label !== "C002"), "2026-12-20");
     expect(ids(removed, "C002")).toEqual([]);
