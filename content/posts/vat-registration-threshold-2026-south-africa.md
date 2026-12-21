@@ -2,7 +2,7 @@
 title: "VAT Registration Threshold 2026: What the R2.3 Million Change Means for Your Business"
 description: "South Africa raised the compulsory VAT threshold to R2.3 million from 1 April 2026. Find out if your business is affected and what to do next."
 slug: "vat-registration-threshold-2026-south-africa"
-category: "VAT"
+category: "SARS Compliance"
 tags:
   - VAT
   - registration

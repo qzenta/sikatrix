@@ -2,7 +2,7 @@
 title: "SARS Can Now Register Your Business for VAT Automatically — Here's What Changed in 2026"
 description: "SARS Can Now Register Your Business for VAT Automatically — Here's What Changed in 2026"
 slug: "sars-automatic-vat-registration-2026"
-category: "Tax Compliance"
+category: "SARS Compliance"
 tags:
   - sars
   - vat
