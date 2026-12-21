@@ -114,14 +114,38 @@ export function parseClientCsv(text: string, tier: string): { clients: FeedClien
   return { clients, errors };
 }
 
-/** Build the firm's calendar from today to the end of the rules window. */
+/** How far ahead a feed looks, in months from the day it is fetched. */
+export const FEED_HORIZON_MONTHS = 18;
+/**
+ * Last date the underlying rules and public-holiday data have been reviewed to. The feed never
+ * extends past it: beyond it, weekend and holiday adjustments and published SARS dates would be guesses.
+ */
+export const RULES_COVERED_UNTIL = CALENDAR_WINDOW.to;
+
+function addMonthsIso(iso: string, months: number): string {
+  const d = new Date(`${iso}T00:00:00Z`);
+  const day = d.getUTCDate();
+  d.setUTCDate(1);
+  d.setUTCMonth(d.getUTCMonth() + months);
+  const last = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 0)).getUTCDate();
+  d.setUTCDate(Math.min(day, last));
+  return d.toISOString().slice(0, 10);
+}
+
+/** Rolling window: from today to the horizon, capped at the reviewed rule data. */
+export function feedWindow(today: string): { from: string; to: string } {
+  const rolling = addMonthsIso(today, FEED_HORIZON_MONTHS);
+  return { from: today, to: rolling < RULES_COVERED_UNTIL ? rolling : RULES_COVERED_UNTIL };
+}
+
+/** Build the firm's calendar for the rolling window. UIDs depend only on client code, rule and period, so refreshes update events instead of duplicating them. */
 export function buildPracticeFeed(firm: string, clients: FeedClient[], today: string, stamp: Date = new Date()): string {
-  const window = { from: today, to: CALENDAR_WINDOW.to };
+  const window = feedWindow(today);
   const events = clients.flatMap(({ label, profile }) =>
     generateClientDeadlines(profile, window)
       .filter((d) => d.date >= today)
       .map((d) => ({
-        uid: `${label}-${d.id}@practice-feeds.sikatrix.com`,
+        uid: `${label.toUpperCase()}-${d.ruleId}-${d.nominal}@practice-feeds.sikatrix.com`,
         date: d.date,
         summary: `[${label}] ${d.title}`,
         description: `${d.description} Rule: ${d.rule}.${d.adjusted ? ` Moved from ${d.nominal} because it falls on ${d.adjustmentReason}.` : ""} Source: ${d.source.title} ${d.source.url}. Check every date against SARS or CIPC before you rely on it.`,

@@ -33,7 +33,7 @@ const FAQS = [
   {
     question: "Are my clients' figures uploaded?",
     answer:
-      "No. The CSV is read and checked in your browser. Only your firm's access key, if you enter one, is checked with Sikatrix. The key carries your firm name and end date, nothing about your clients.",
+      "No. The CSV is read and checked in your browser. Only your firm's access key, if you enter one, is checked with Sikatrix. The key is encrypted and carries only your firm name and end date, nothing about your clients. The check that unlocks the larger batch runs in your browser, so it is a convenience for paying firms, not a security control.",
   },
   {
     question: "What does firm access cost?",

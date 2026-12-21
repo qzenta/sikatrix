@@ -123,7 +123,9 @@ export default function ClientDeadlineCalendarPage() {
             <li><strong>Up to 25 clients:</strong> R299 per month.</li>
             <li><strong>Up to 100 clients:</strong> R599 per month.</li>
             <li><strong>First month:</strong> free.</li>
-            <li><strong>Your data:</strong> client codes and entity details only. No client names, tax numbers or contact details, and nothing is stored on our side.</li>
+            <li><strong>Your data:</strong> client codes and entity details only. No client names, tax numbers or contact details, and nothing is stored on our side. Treat client codes as potentially identifying.</li>
+            <li><strong>Your calendar link:</strong> the subscription link works like a password. Anyone who has it can read the feed, and your calendar provider receives it when you subscribe. Share it only with your own team.</li>
+            <li><strong>Please note:</strong> the feed looks up to 18 months ahead, and never past the dates our rules have been reviewed to. It is a planning and organising aid. You remain responsible for confirming every date with SARS and CIPC.</li>
           </ul>
           <Link href="/contact?service=practice-deadline-feeds" className="btn-primary text-sm">Ask for practice feeds</Link>
         </div>
