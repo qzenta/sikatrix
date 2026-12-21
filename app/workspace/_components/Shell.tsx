@@ -9,6 +9,7 @@ export const TABS = [
   { key: "engagements", label: "Engagements", href: "/workspace/engagements" },
   { key: "deadlines", label: "Deadlines", href: "/workspace/deadlines" },
   { key: "missing-info", label: "Missing info", href: "/workspace/missing-info" },
+  { key: "access-keys", label: "Access keys", href: "/workspace/access-keys" },
 ] as const;
 
 export type TabKey = (typeof TABS)[number]["key"] | "client";

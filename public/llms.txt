@@ -27,6 +27,8 @@ Led by Daniel Amoah, Professional Accountant (SA), SAIPA membership no. 45969, a
 ## For accounting firms
 
 - [AI Visibility Audit](https://www.sikatrix.com/ai-visibility-audit): monthly check of what AI assistants say about an accounting practice and of the SARS figures on its website. First baseline report free, then R499 per website per month
+- [Practice Deadline Feeds](https://www.sikatrix.com/tools/client-deadline-calendar#practice-feeds): one subscribed calendar with every client's SARS and CIPC deadlines, from client codes only. R299 per month up to 25 clients, R599 per month up to 100, first month free
+- [Bulk VAT201 Checker](https://www.sikatrix.com/tools/vat201-bulk-checker): checks a batch of client VAT201 returns from one CSV in the browser. First 3 returns per batch free, firm access R249 per month
 
 ## Resources
 

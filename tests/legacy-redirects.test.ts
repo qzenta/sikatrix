@@ -65,6 +65,7 @@ function buildValidRoutes(): Set<string> {
     "/tools/provisional-tax-estimator",
     "/tools/sars-compliance-calendar",
     "/tools/client-deadline-calendar",
+    "/tools/vat201-bulk-checker",
   ]);
   for (const s of SERVICES) routes.add(`/services/${s.slug}`);
   for (const l of LOCATIONS) routes.add(`/locations/${l.slug}`);

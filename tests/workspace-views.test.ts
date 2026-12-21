@@ -103,10 +103,10 @@ const wsFiles = walk("app/workspace");
 const pages = wsFiles.filter((f) => /page\.tsx$/.test(f));
 
 describe("workspace page structure", () => {
-  it("has all seven pages", () => {
+  it("has all eight pages", () => {
     const rel = pages.map((p) => path.relative("app/workspace", p).replace(/\\/g, "/")).sort();
     expect(rel).toEqual([
-      "clients/[id]/page.tsx", "clients/page.tsx", "deadlines/page.tsx", "engagements/page.tsx",
+      "access-keys/page.tsx", "clients/[id]/page.tsx", "clients/page.tsx", "deadlines/page.tsx", "engagements/page.tsx",
       "missing-info/page.tsx", "onboarding/page.tsx", "page.tsx",
     ]);
   });
