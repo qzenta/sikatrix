@@ -17,7 +17,7 @@ author:
 publishDate: "2025-06-02"
 readTime: "6 min read"
 featured: false
-topicCluster: "personal-tax"
+topicCluster: "tax"
 relatedServices:
   - "tax-services"
 relatedPosts:

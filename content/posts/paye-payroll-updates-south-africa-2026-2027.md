@@ -2,7 +2,7 @@
 title: "PAYE and Payroll Updates for 2026/27: What Every South African Employer Must Action Now"
 description: "Budget 2026 updated PAYE brackets and medical credits for 2026/27. Here is what employers must update on payroll and what to do if you missed the EMP501 deadline."
 slug: "paye-payroll-updates-south-africa-2026-2027"
-category: "Payroll"
+category: "SARS Compliance"
 tags:
   - PAYE
   - payroll
