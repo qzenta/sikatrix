@@ -3,7 +3,7 @@ import Link from "next/link";
 import ForPracticesCard from "@/components/marketing/ForPracticesCard";
 import ClientDeadlineCalendar from "@/components/tools/ClientDeadlineCalendar";
 import CTABlock from "@/components/shared/CTABlock";
-import { buildFAQSchema } from "@/lib/metadata";
+import { DEFAULT_OG_IMAGE, buildFAQSchema } from "@/lib/metadata";
 
 export const metadata: Metadata = {
   title: { absolute: "Free Client Deadline Calendar for SARS and CIPC | Sikatrix" },
@@ -15,6 +15,7 @@ export const metadata: Metadata = {
     description: "One client's SARS and CIPC deadlines as a calendar file. Free tool from Sikatrix Business Accountants.",
     type: "website",
     url: "https://www.sikatrix.com/tools/client-deadline-calendar",
+    images: [DEFAULT_OG_IMAGE],
   },
 };
 

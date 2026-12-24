@@ -60,7 +60,7 @@ The most common requirements:
 
 ## How to Apply on SARS eFiling
 
-1. Log in to [SARS eFiling](https://www.sars.gov.za/efilehome/)
+1. Log in to [SARS eFiling](https://www.sarsefiling.co.za)
 2. Click **Tax Status** in the top navigation
 3. Select **My Compliance Profile**
 4. Review your profile — all line items must show green before a PIN will be issued
@@ -92,7 +92,7 @@ This is routinely used by businesses that are operationally healthy but cash-flo
 ## References & Further Reading
 
 - [SARS: Tax Compliance Status](https://www.sars.gov.za/businesses-and-employers/tax-compliance-status/) — Official SARS guide to TCS PINs and the compliance profile
-- [SARS: eFiling Portal](https://www.sars.gov.za/efilehome/) — Where to apply for and manage your TCS PIN
-- [SARS: Tax Administration Act — Section 167](https://www.sars.gov.za/legal-counsel/legislation/acts/tax-administration-act/) — Payment deferral arrangements
+- [SARS: eFiling Portal](https://www.sarsefiling.co.za): Where to apply for and manage your TCS PIN
+- [SARS: Tax Administration Act, Section 167](https://www.sars.gov.za/legal-counsel/tax-administration/): Payment deferral arrangements
 
 *This article is for general information only. Tax compliance requirements vary depending on your registration status and history. Contact a [registered tax practitioner](/contact) for guidance specific to your situation.*

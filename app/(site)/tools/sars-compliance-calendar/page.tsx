@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ComplianceCalendar from "@/components/tools/ComplianceCalendar";
 import CTABlock from "@/components/shared/CTABlock";
-import { buildFAQSchema } from "@/lib/metadata";
+import { DEFAULT_OG_IMAGE, buildFAQSchema } from "@/lib/metadata";
 import { DEPENDS_ON_YOU, REVIEWED_ON, VAT_CATEGORIES, VAT_METHODS } from "@/lib/rules/compliance-calendar";
 import { HOLIDAYS_SOURCE, PUBLIC_HOLIDAYS } from "@/lib/rules/public-holidays";
 
@@ -16,6 +16,7 @@ export const metadata: Metadata = {
     description: "An interactive timeline of recurring SARS deadlines for South African SMEs, covering March 2026 to February 2028. Filter by PAYE, VAT, provisional tax, income tax, CIPC, and COIDA.",
     type: "website",
     url: "https://www.sikatrix.com/tools/sars-compliance-calendar",
+    images: [DEFAULT_OG_IMAGE],
   },
 };
 

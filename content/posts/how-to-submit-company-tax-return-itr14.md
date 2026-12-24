@@ -123,8 +123,8 @@ Sikatrix Business Accountants prepares and submits ITR14 returns for all our cor
 
 - [SARS: Corporate Income Tax (CIT)](https://www.sars.gov.za/types-of-tax/corporate-income-tax/) — SARS guide to company tax, ITR14 returns, and payment deadlines
 - [SARS: Corporate Income Tax filing season enhancements](https://www.sars.gov.za/latest-news/corporate-income-tax-filing-season-enhancements/): SARS notice of the ITR14 changes effective 7 December 2026
-- [SARS: eFiling Portal](https://www.sars.gov.za/efilehome/) — Submit your ITR14 company tax return online
-- [SARS: Tax Rates for Companies](https://www.sars.gov.za/tax-rates/income-tax/corporate/) — Current corporate income tax rate (27%) and applicable rules
-- [CIPC: Annual Returns](https://www.cipc.co.za/index.php/manage-your-business/annual-returns/) — Companies must also file annual returns with CIPC separately from SARS
+- [SARS: eFiling Portal](https://www.sarsefiling.co.za): Submit your ITR14 company tax return online
+- [SARS: Tax Rates for Companies](https://www.sars.gov.za/tax-rates/income-tax/companies-trusts-and-small-business-corporations-sbc/): Current corporate income tax rate (27%) and applicable rules
+- [CIPC: Annual Returns FAQ](https://annualreturns.cipc.co.za/docs/FAQ_Annual_Returns.pdf): Companies must also file annual returns with CIPC separately from SARS
 
 *This article is for general information only. Submitting an ITR14 incorrectly can result in SARS penalties. [Contact us](/contact) to have your company tax return prepared by a registered tax practitioner.*

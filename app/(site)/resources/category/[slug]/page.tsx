@@ -7,7 +7,7 @@ import PageHero from "@/components/shared/PageHero";
 import CTABlock from "@/components/shared/CTABlock";
 import { getAllPosts, getPostsByTopicCluster, TOPIC_CLUSTERS } from "@/lib/blog";
 import { SITE } from "@/lib/site";
-import { buildBreadcrumbSchema } from "@/lib/metadata";
+import { DEFAULT_OG_IMAGE, buildBreadcrumbSchema } from "@/lib/metadata";
 
 export async function generateStaticParams() {
   return Object.keys(TOPIC_CLUSTERS).map((slug) => ({ slug }));
@@ -35,6 +35,7 @@ export async function generateMetadata({
       description,
       type: "website",
       url: canonicalUrl,
+      images: [DEFAULT_OG_IMAGE],
     },
   };
 }

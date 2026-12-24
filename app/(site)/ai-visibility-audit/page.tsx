@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CheckCircle } from "lucide-react";
 import CTABlock from "@/components/shared/CTABlock";
-import { buildFAQSchema } from "@/lib/metadata";
+import { DEFAULT_OG_IMAGE, buildFAQSchema } from "@/lib/metadata";
 
 export const metadata: Metadata = {
   title: { absolute: "AI Visibility and Tax Figure Audit for Accounting Firms | Sikatrix" },
@@ -14,6 +14,7 @@ export const metadata: Metadata = {
     description: "What AI assistants say about your practice, and whether your website still shows old SARS figures.",
     type: "website",
     url: "https://www.sikatrix.com/ai-visibility-audit",
+    images: [DEFAULT_OG_IMAGE],
   },
 };
 

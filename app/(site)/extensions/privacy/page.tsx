@@ -15,7 +15,7 @@ export default function ExtensionPrivacyPolicyPage() {
         label="Legal"
         title="SARS Deadline Countdown — Privacy Policy"
         subtitle="Chrome Extension"
-        crumbs={[{ label: "Extensions", href: "/extensions" }, { label: "Privacy Policy" }]}
+        crumbs={[{ label: "Extensions" }, { label: "Privacy Policy" }]}
         size="sm"
       />
 

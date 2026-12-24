@@ -59,10 +59,10 @@ export default function HowItWorks() {
             <AnimateIn key={step.number} delay={i * 100}>
               <div className="relative">
                 {i < STEPS.length - 1 && (
-                  <div className="hidden lg:block absolute top-8 left-[calc(50%+2rem)] w-[calc(100%-2rem)] h-px bg-neutral-200" />
+                  <div className="step-line hidden lg:block absolute top-7 left-[4.25rem] w-[calc(100%-3.5rem)] h-px bg-neutral-200" aria-hidden="true" />
                 )}
                 <div className="relative z-10">
-                  <div className="w-14 h-14 rounded-full border-2 border-brand bg-white text-accent font-bold flex items-center justify-center text-lg mb-4 mx-auto lg:mx-0">
+                  <div className="step-ring w-14 h-14 rounded-full border-2 border-brand bg-white text-accent font-bold flex items-center justify-center text-lg mb-4 mx-auto lg:mx-0">
                     {step.number}
                   </div>
                   <h3 className="text-base font-semibold text-neutral-900 mb-2">{step.title}</h3>

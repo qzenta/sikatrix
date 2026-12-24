@@ -83,7 +83,7 @@ If you're incorporating a company and want to get the compliance foundation righ
 
 - [CIPC — Companies and Intellectual Property Commission](https://www.cipc.co.za/) — Official registration authority for South African companies
 - [CIPC: BizPortal](https://bizportal.gov.za/) — Online company registration portal (CIPC, SARS, UIF, COIDA in one step)
-- [Companies Act 71 of 2008](https://www.gov.za/documents/companies-act-71-2008) — The primary legislation governing companies in South Africa
-- [SARS: Register as a Taxpayer](https://www.sars.gov.za/businesses-and-employers/starting-a-business/register-as-taxpayer/) — Tax registration for newly incorporated companies
+- [Companies Act 71 of 2008](https://www.justice.gov.za/legislation/acts/2008-071.pdf): The primary legislation governing companies in South Africa
+- [SARS: Register as a Taxpayer](https://www.sars.gov.za/businesses-and-employers/small-businesses-taxpayers/starting-a-business-and-tax/registering/): Tax registration for newly incorporated companies
 
 *This article is for general information only. Company registration requirements may change. Consult a [company secretarial professional](/services/company-secretarial) for guidance.*

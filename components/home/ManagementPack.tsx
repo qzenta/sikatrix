@@ -1,10 +1,20 @@
+import Reveal from "@/components/Reveal";
+
 const KEY_FIGURES = [
   { value: "35.0%", label: "Gross margin", note: "Up from 34.1% in October" },
   { value: "18 days", label: "Debtor days", note: "Time customers take to pay" },
   { value: "1.9 months", label: "Cash cover", note: "Overheads covered by the bank balance" },
 ];
 
-const PROFIT_AND_LOSS: { label: string; value: string; bold?: boolean }[] = [
+type Row = { label: string; value: string; bold?: boolean };
+
+// Bar length: each figure as a share of sales, drawn as the pack scrolls into view.
+function shareOf(value: string, base: string) {
+  const n = (v: string) => Number(v.replace(/[^0-9]/g, ""));
+  return `${((n(value) / n(base)) * 100).toFixed(1)}%`;
+}
+
+const PROFIT_AND_LOSS: Row[] = [
   { label: "Sales", value: "R1 240 000" },
   { label: "Cost of sales", value: "R806 000" },
   { label: "Gross profit", value: "R434 000" },
@@ -12,14 +22,14 @@ const PROFIT_AND_LOSS: { label: string; value: string; bold?: boolean }[] = [
   { label: "Net profit before tax", value: "R153 000", bold: true },
 ];
 
-const CASH: { label: string; value: string; bold?: boolean }[] = [
+const CASH: Row[] = [
   { label: "Bank, 1 November", value: "R412 000" },
   { label: "Money in", value: "R1 185 000" },
   { label: "Money out", value: "R1 062 000" },
   { label: "Bank, 30 November", value: "R535 000", bold: true },
 ];
 
-const OWED: { label: string; value: string }[] = [
+const OWED: Row[] = [
   { label: "Customers owe you", value: "R744 000" },
   { label: "You owe suppliers", value: "R298 000" },
 ];
@@ -30,18 +40,27 @@ const SAYS = [
   "Your bank balance of R535 000 covers 1.9 months of overheads, enough to pay December wages without an overdraft.",
 ];
 
-function Rows({ rows }: { rows: { label: string; value: string; bold?: boolean }[] }) {
+function Rows({ rows, barBase }: { rows: Row[]; barBase?: string }) {
   return (
     <dl className="text-sm">
       {rows.map((r) => (
         <div
           key={r.label}
-          className={`flex justify-between gap-4 py-1 border-b border-neutral-100 last:border-0 ${
+          className={`relative flex justify-between gap-4 py-1 border-b border-neutral-100 last:border-0 ${
             r.bold ? "font-bold text-neutral-900" : "text-neutral-600"
           }`}
         >
           <dt>{r.label}</dt>
-          <dd className="whitespace-nowrap">{r.value}</dd>
+          <dd className="whitespace-nowrap">
+            {r.value}
+            {barBase && (
+              <span
+                className={`pack-bar absolute bottom-0 left-0 h-0.5 ${r.bold ? "bg-accent" : "bg-brand/30"}`}
+                style={{ width: shareOf(r.value, barBase) }}
+                aria-hidden="true"
+              />
+            )}
+          </dd>
         </div>
       ))}
     </dl>
@@ -80,7 +99,9 @@ export default function ManagementPack() {
             <div className="grid md:grid-cols-2 gap-6 mb-4">
               <div>
                 <h4 className="text-xs font-semibold uppercase tracking-widest text-neutral-500 mb-2">Profit and loss</h4>
-                <Rows rows={PROFIT_AND_LOSS} />
+                <Reveal>
+                  <Rows rows={PROFIT_AND_LOSS} barBase={PROFIT_AND_LOSS[0].value} />
+                </Reveal>
               </div>
               <div>
                 <h4 className="text-xs font-semibold uppercase tracking-widest text-neutral-500 mb-2">Cash position</h4>

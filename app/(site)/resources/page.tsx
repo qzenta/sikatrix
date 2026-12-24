@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import Link from "next/link";
-import { Calculator, ArrowRight, Download, FileText, BookOpen, ExternalLink } from "lucide-react";
+import { Calculator, ArrowRight, BookOpen, CalendarClock, CalendarPlus, ClipboardList, FileCheck, Headphones } from "lucide-react";
 import PageHero from "@/components/shared/PageHero";
 import CTABlock from "@/components/shared/CTABlock";
 import NewsletterForm from "@/components/shared/NewsletterForm";
@@ -14,12 +14,12 @@ import { buildBreadcrumbSchema } from "@/lib/metadata";
 export const metadata: Metadata = {
   title: { absolute: "Tax & Accounting Resources | Sikatrix Business Accountants" },
   description:
-    "Free guides, articles, and practical advice on SARS compliance, bookkeeping, tax, and business finance — written for South African business owners.",
+    "Free guides, articles, and practical advice on SARS compliance, bookkeeping, tax, and business finance, written for South African business owners.",
   alternates: { canonical: "https://www.sikatrix.com/resources" },
   openGraph: {
     title: "Tax & Accounting Resources | Sikatrix Business Accountants",
     description:
-      "Free guides on SARS compliance, VAT, bookkeeping, and business finance — written by qualified accountants for South African SMEs.",
+      "Free guides on SARS compliance, VAT, bookkeeping, and business finance, written by qualified accountants for South African SMEs.",
     type: "website",
     url: "https://www.sikatrix.com/resources",
     images: [
@@ -86,60 +86,28 @@ export default function ResourcesPage() {
               </div>
             </div>
 
-            {/* Right — Resource links */}
+            {/* Right: our own tools and podcast. Outside sites are listed once, in AuthorityLinks below. */}
             <div className="rounded-2xl border border-neutral-200 bg-white overflow-hidden">
               <div className="px-5 py-3.5 border-b border-neutral-100 bg-neutral-50">
                 <div className="flex items-center gap-2">
                   <BookOpen size={13} className="text-brand" />
-                  <span className="text-xs font-bold uppercase tracking-widest text-brand">Resource Links</span>
+                  <span className="text-xs font-bold uppercase tracking-widest text-brand">More free help</span>
                 </div>
               </div>
               <ul className="divide-y divide-neutral-100">
                 {[
-                  {
-                    icon: <FileText size={13} className="text-accent flex-shrink-0" />,
-                    label: "SARS 2026/27 Tax Tables",
-                    desc: "Official individual tax rate tables",
-                    href: "https://www.sars.gov.za/tax-rates/income-tax/rates-of-tax-for-individuals/",
-                    external: true,
-                  },
-                  {
-                    icon: <Download size={13} className="text-accent flex-shrink-0" />,
-                    label: "SARS eFiling Portal",
-                    desc: "Submit returns & manage tax profile",
-                    href: "https://www.sarsefiling.co.za",
-                    external: true,
-                  },
-                  {
-                    icon: <FileText size={13} className="text-accent flex-shrink-0" />,
-                    label: "CIPC Company Registration",
-                    desc: "Register or update your company",
-                    href: "https://www.cipc.co.za",
-                    external: true,
-                  },
-                  {
-                    icon: <Download size={13} className="text-accent flex-shrink-0" />,
-                    label: "SARS Compliance Calendar",
-                    desc: "Key SARS deadlines for 2026/27 and 2027/28",
-                    href: "/tools/sars-compliance-calendar",
-                    external: false,
-                  },
-                  {
-                    icon: <ExternalLink size={13} className="text-accent flex-shrink-0" />,
-                    label: "BizPortal — Business Registration",
-                    desc: "One-stop government business portal",
-                    href: "https://bizportal.gov.za",
-                    external: true,
-                  },
+                  { Icon: FileCheck, label: "VAT201 Return Checker", desc: "Check your figures before you submit", href: "/tools/vat201-checker" },
+                  { Icon: CalendarClock, label: "SARS Compliance Calendar", desc: "Key SARS deadlines for 2026/27 and 2027/28", href: "/tools/sars-compliance-calendar" },
+                  { Icon: CalendarPlus, label: "Client Deadline Calendar", desc: "Your own deadlines in your calendar app", href: "/tools/client-deadline-calendar" },
+                  { Icon: ClipboardList, label: "Provisional Tax Estimator", desc: "Estimate your next IRP6 payment", href: "/tools/provisional-tax-estimator" },
+                  { Icon: Headphones, label: "Sikatrix Resources Podcast", desc: "Short audio briefings", href: "/resources/podcast" },
                 ].map((item) => (
                   <li key={item.href}>
-                    <a
+                    <Link
                       href={item.href}
-                      target={item.external ? "_blank" : undefined}
-                      rel={item.external ? "noopener noreferrer" : undefined}
                       className="flex items-center gap-3 px-5 py-3 hover:bg-neutral-50 transition-colors group"
                     >
-                      {item.icon}
+                      <item.Icon size={13} className="text-accent flex-shrink-0" aria-hidden="true" />
                       <div className="min-w-0">
                         <p className="text-xs font-semibold text-neutral-800 group-hover:text-brand transition-colors leading-snug">
                           {item.label}
@@ -147,7 +115,7 @@ export default function ResourcesPage() {
                         <p className="text-[10px] text-neutral-400 mt-0.5 leading-snug">{item.desc}</p>
                       </div>
                       <ArrowRight size={11} className="ml-auto text-neutral-300 group-hover:text-brand flex-shrink-0 transition-colors" />
-                    </a>
+                    </Link>
                   </li>
                 ))}
               </ul>
@@ -174,7 +142,7 @@ export default function ResourcesPage() {
         <div className="container-page max-w-2xl text-center">
           <span className="section-label text-accent-light">Newsletter</span>
           <h2 className="text-xl font-semibold text-white mt-2 mb-3">
-            Monthly tax tips — straight to your inbox
+            Monthly tax tips, straight to your inbox
           </h2>
           <p className="text-sm text-brand-100 mb-6">
             Practical compliance reminders, SARS deadline alerts, and business

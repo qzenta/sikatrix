@@ -5,6 +5,14 @@ export const ORG_ID = `${SITE.url}/#organization`;
 export const WEBSITE_ID = `${SITE.url}/#website`;
 export const PERSON_ID = `${SITE.url}/#daniel-amoah`;
 
+/** Share image for pages whose own openGraph block would otherwise drop the site default. */
+export const DEFAULT_OG_IMAGE = {
+  url: `${SITE.url}/og-default.png`,
+  width: 1200,
+  height: 630,
+  alt: SITE.name,
+};
+
 export function buildWebSiteSchema() {
   return {
     "@context": "https://schema.org",

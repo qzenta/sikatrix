@@ -21,7 +21,7 @@ export const LOCATION_DETAILS: LocationDetail[] = [
     name: "Alberton",
     province: "Gauteng",
     isHQ: true,
-    metaTitle: "Accountants in Alberton | Sikatrix Business Accountants",
+    metaTitle: "Accounting Office in Brackenhurst, Alberton | Sikatrix",
     metaDescription:
       "Sikatrix Business Accountants is based in Alberton, Gauteng. Led by Daniel Amoah, SAIPA-registered Professional Accountant (SA) and SARS Tax Practitioner, serving Alberton SMEs, sole proprietors, NGOs and professionals. Call (011) 867-2550.",
     headline: "Your Trusted Accountants in Alberton — Based Right Here",

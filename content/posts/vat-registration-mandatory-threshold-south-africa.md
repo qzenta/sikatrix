@@ -160,7 +160,7 @@ If your business is growing toward the VAT threshold — or you suspect you may 
 
 ## References
 
-- [SARS: Value-Added Tax — Registration](https://www.sars.gov.za/types-of-tax/value-added-tax/vat-registration/) — Official SARS guide to VAT registration thresholds and the VAT101 process
+- [SARS: Value-Added Tax, Registration](https://www.sars.gov.za/types-of-tax/value-added-tax/register-for-vat/): Official SARS guide to VAT registration thresholds and the VAT101 process
 - [SARS: VAT 404 Guide for Vendors](https://www.sars.gov.za/wp-content/uploads/Ops/Guides/VAT-Gd-VAT-404-Guide-for-Vendors.pdf) — Comprehensive SARS guide covering invoice basis, payments basis, VAT categories, and return obligations (PDF)
 - [SARS: Voluntary Disclosure Programme](https://www.sars.gov.za/voluntary-disclosure-programme/) — How to come forward proactively before SARS initiates an audit
 

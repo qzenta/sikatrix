@@ -1,4 +1,5 @@
 import { Star, ExternalLink } from "lucide-react";
+import MotionToggle from "@/components/ui/MotionToggle";
 import { GOOGLE_REVIEWS, GOOGLE_REVIEWS_URL } from "@/lib/google-reviews";
 
 function ReviewList({ duplicate = false }: { duplicate?: boolean }) {
@@ -32,12 +33,14 @@ export default function GoogleReviews() {
         </div>
       </div>
 
-      <div className="reviews-marquee overflow-hidden">
-        <div className="reviews-track flex w-max">
-          <ReviewList />
-          <ReviewList duplicate />
+      <MotionToggle name="reviews">
+        <div className="reviews-marquee overflow-hidden">
+          <div className="reviews-track flex w-max">
+            <ReviewList />
+            <ReviewList duplicate />
+          </div>
         </div>
-      </div>
+      </MotionToggle>
 
       <div className="container-page">
         <div className="text-center mt-5">
