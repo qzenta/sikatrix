@@ -17,10 +17,10 @@ import { buildServiceSchema, buildBreadcrumbSchema } from "@/lib/metadata";
 const SERVICE_ARTICLE_MAP: Record<string, string[]> = {
   "annual-financial-statements": ["registering-a-company-cipc-guide", "small-business-bookkeeping-mistakes", "sme-tax-compliance-calendar-2025-2026"],
   "tax-services":                ["sars-provisional-tax-guide-2025", "vat-registration-when-and-how", "sars-penalties-objections-appeals", "vat-registration-threshold-voluntary-growing-sme"],
-  "bookkeeping":                 ["small-business-bookkeeping-mistakes", "cloud-accounting-vs-desktop", "bookkeeping-vs-accounting-sme-south-africa", "monthly-bookkeeping-checklist-south-african-small-businesses"],
+  "bookkeeping":                 ["small-business-bookkeeping-mistakes", "cloud-accounting-vs-desktop", "bookkeeping-vs-accounting-sme-south-africa", "monthly-bookkeeping-checklist-south-african-small-businesses", "collect-overdue-invoices-south-africa-small-business"],
   "payroll":                     ["paye-uif-sdl-explained", "coida-return-of-earnings-guide-south-africa", "workmens-compensation-south-africa"],
   "cloud-accounting":            ["cloud-accounting-vs-desktop", "small-business-bookkeeping-mistakes"],
-  "company-secretarial":         ["registering-a-company-cipc-guide", "tax-clearance-certificate-south-africa"],
+  "company-secretarial":         ["cipc-annual-returns-beneficial-ownership-guide", "registering-a-company-cipc-guide", "tax-clearance-certificate-south-africa"],
   "business-permit-support":     ["registering-a-company-cipc-guide", "dtic-business-visa-waiver-factual-findings-report"],
   "import-export-license":       [],
   "trust-services":              ["sars-tax-season-2026-filing-guide", "sars-penalties-objections-appeals"],

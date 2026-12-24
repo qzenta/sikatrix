@@ -116,7 +116,47 @@ function renderBlock(block: string, i: number): ReactNode {
     );
   }
 
+  // Full graphic, never cropped (diagrams with text): [graphic]url|alt|caption|WIDTHxHEIGHT
+  if (trimmed.startsWith("[graphic]")) {
+    const parts = trimmed.replace("[graphic]", "").split("|").map((p) => p.trim());
+    const [src = "", alt = "", caption = "", size = ""] = parts;
+    const [width, height] = size.split("x").map(Number);
+    return (
+      <figure key={i} className="my-8">
+        <Image
+          src={src}
+          alt={alt}
+          width={width || 1200}
+          height={height || 1200}
+          className="w-full h-auto rounded-xl border border-neutral-200"
+          sizes="(max-width: 768px) 100vw, 65vw"
+        />
+        {caption && (
+          <figcaption className="text-xs text-neutral-500 text-center mt-2 italic">
+            {caption}
+          </figcaption>
+        )}
+      </figure>
+    );
+  }
+
   const lines = trimmed.split("\n");
+
+  // Ordered list: blocks where every line starts with "1. ", "2. " and so on
+  if (lines.length >= 2 && lines.every((l) => /^\s*\d+\. /.test(l))) {
+    return (
+      <ol key={i} className="space-y-2 mb-4 pl-1">
+        {lines.map((l, j) => (
+          <li key={j} className="text-sm text-neutral-700 leading-relaxed flex gap-2.5">
+            <span className="text-brand font-semibold flex-shrink-0 min-w-[1.25rem]">
+              {l.trim().match(/^\d+/)?.[0]}.
+            </span>
+            <span>{parseInline(l.trim().replace(/^\d+\. /, ""))}</span>
+          </li>
+        ))}
+      </ol>
+    );
+  }
 
   // GFM pipe table: header row, separator row (|---|---|), then body rows
   if (

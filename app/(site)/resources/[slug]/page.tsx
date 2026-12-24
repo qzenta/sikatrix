@@ -48,6 +48,8 @@ const ARTICLE_SERVICE_MAP: Record<string, string[]> = {
   "business-permits-work-visas-south-africa":           ["company-secretarial", "tax-services"],
   "dtic-business-visa-waiver-factual-findings-report":  ["business-permit-support", "annual-financial-statements", "tax-services"],
   "vat-registration-threshold-2026-south-africa":       ["tax-services", "bookkeeping", "annual-financial-statements"],
+  "cipc-annual-returns-beneficial-ownership-guide":     ["company-secretarial", "annual-financial-statements", "tax-services"],
+  "collect-overdue-invoices-south-africa-small-business": ["bookkeeping", "cloud-accounting", "annual-financial-statements"],
 };
 
 export async function generateStaticParams() {
