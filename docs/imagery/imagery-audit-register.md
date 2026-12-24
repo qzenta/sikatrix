@@ -327,5 +327,16 @@ Section F rows left open (not resolvable with an existing object photo in `publi
 | vat-registration-when-and-how | inline image | `/photos/blog/tax-invoice-handover.jpg` | `/photos/blog/tax-computation-documents.jpg` | Warehouse aisles with shelving racks holding boxes and yellow storage bins | A hand writing in a squared notebook with a tick-box checklist |
 | pricing page hero | template (decorative background, no alt) | `/photos/blog/financial-documents-calculator.jpg` | `/photos/blog/hr-payroll-laptop-review.jpg` | (none) | (none) |
 
+### J) New blog posts: original Sikatrix graphics (owner-requested posts, 24 Dec 2026)
+
+Original artwork drawn for Sikatrix from code (no stock, no AI image model, no people). No third-party licence applies. The owner approves each image by merging the PR.
+
+| Post | Slot | Image | What it shows | Source | Licence | Owner approval |
+|---|---|---|---|---|---|---|
+| cipc-annual-returns-beneficial-ownership-guide | featuredImage | `/photos/blog/cipc-annual-return-hero.jpg` (1200x630) | Company certificate with a gold seal, a filing folder and a calendar | Original, made for Sikatrix 24 Dec 2026 | Sikatrix-owned | Pending, on merge |
+| cipc-annual-returns-beneficial-ownership-guide | inline graphic | `/photos/blog/cipc-annual-return-steps.png` (1200x1534) | Five-step CIPC checklist with the Sikatrix logo | Original, made for Sikatrix 24 Dec 2026 | Sikatrix-owned | Pending, on merge |
+| collect-overdue-invoices-south-africa-small-business | featuredImage | `/photos/blog/overdue-invoices-hero.jpg` (1200x630) | Three invoices, a gold clock and coin stacks | Original, made for Sikatrix 24 Dec 2026 | Sikatrix-owned | Pending, on merge |
+| collect-overdue-invoices-south-africa-small-business | inline graphic | `/photos/blog/overdue-invoice-timeline.png` (1200x1824) | Collection timeline from 3 days before to day 45, with the Sikatrix logo | Original, made for Sikatrix 24 Dec 2026 | Sikatrix-owned | Pending, on merge |
+
 ### Guardrails / next decision points
 Remaining Review rows are proposed one page group at a time, with owner approval per image before any change.
