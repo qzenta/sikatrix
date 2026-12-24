@@ -134,8 +134,8 @@ Keep this documentation for the full period you make the claim and for five year
 
 ## References & Further Reading
 
-- [SARS: Home Office Expenses](https://www.sars.gov.za/individuals/tax-during-assessments/home-office-expenses/) — Official SARS guidance on who qualifies and how to calculate the deduction
-- [SARS: Income Tax Act — Section 23](https://www.sars.gov.za/legal-counsel/legislation/acts/income-tax-act/) — The legislative basis for allowable and non-allowable deductions
+- [SARS: Home Office Expenses](https://www.sars.gov.za/types-of-tax/personal-income-tax/filing-season/home-office-expenses/): Official SARS guidance on who qualifies and how to calculate the deduction
+- [Income Tax Act 58 of 1962: Section 23](https://www.gov.za/documents/income-tax-act-29-may-1962-0000): The legislative basis for allowable and non-allowable deductions
 - [SARS: Capital Gains Tax Guide](https://www.sars.gov.za/types-of-tax/capital-gains-tax/) — How the primary residence exclusion interacts with home office claims
 
 *This article is for general information only. The interaction between home office deductions and CGT on your primary residence depends on your specific circumstances. Consult a [registered tax practitioner](/contact) before making or amending a claim.*

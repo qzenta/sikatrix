@@ -89,8 +89,8 @@ If you believe you've crossed the R2.3 million threshold and haven't yet registe
 ## References & Further Reading
 
 - [SARS: Value-Added Tax (VAT)](https://www.sars.gov.za/types-of-tax/value-added-tax/) — Official SARS VAT guide including registration thresholds, returns, and rates
-- [SARS: VAT Vendor Registration](https://www.sars.gov.za/types-of-tax/value-added-tax/vat-registration/) — Step-by-step guide to registering for VAT via eFiling
+- [SARS: VAT Vendor Registration](https://www.sars.gov.za/types-of-tax/value-added-tax/register-for-vat/): Step-by-step guide to registering for VAT via eFiling
 - [SARS: VAT 404 Guide](https://www.sars.gov.za/wp-content/uploads/Ops/Guides/VAT-Gd-VAT-404-Guide-for-Vendors.pdf) — Comprehensive SARS guide for VAT vendors (PDF)
-- [SARS: eFiling](https://www.sars.gov.za/efilehome/) — Submit VAT201 returns and make VAT payments online
+- [SARS: eFiling](https://www.sarsefiling.co.za): Submit VAT201 returns and make VAT payments online
 
 *This article is for general information only. VAT regulations are complex. Consult a [registered tax practitioner](/contact) before registering or making changes to your VAT status.*

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ProvisionalTaxCalculator from "@/components/tools/ProvisionalTaxCalculator";
 import CTABlock from "@/components/shared/CTABlock";
-import { buildFAQSchema } from "@/lib/metadata";
+import { DEFAULT_OG_IMAGE, buildFAQSchema } from "@/lib/metadata";
 
 export const metadata: Metadata = {
   title: { absolute: "Provisional Tax Estimator South Africa 2026/27 | Sikatrix" },
@@ -14,6 +14,7 @@ export const metadata: Metadata = {
     description: "Calculate your IRP6 provisional tax payment instantly — 2026/27 SARS brackets, rebates, and penalty thresholds.",
     type: "website",
     url: "https://www.sikatrix.com/tools/provisional-tax-estimator",
+    images: [DEFAULT_OG_IMAGE],
   },
 };
 

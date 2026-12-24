@@ -21,8 +21,8 @@ export const metadata: Metadata = {
   other: {
     "geo.region": "ZA-GP",
     "geo.placename": "Alberton, Gauteng, South Africa",
-    "geo.position": "-26.2844;28.1218",
-    ICBM: "-26.2844, 28.1218",
+    "geo.position": "-26.3138525;28.0959574",
+    ICBM: "-26.3138525, 28.0959574",
   },
   openGraph: {
     siteName: SITE.name,

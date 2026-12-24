@@ -148,8 +148,8 @@ At Sikatrix Business Accountants, we handle SARS administrative penalty disputes
 
 ## References
 
-- [SARS: Tax Administration Act — Section 210](https://www.sars.gov.za/legal-counsel/legislation/acts/tax-administration-act/) — Administrative penalties for non-compliance
-- [SARS: Administrative Penalties](https://www.sars.gov.za/businesses-and-employers/outstanding-penalties/) — How penalties are calculated and when remission applies
+- [SARS: Tax Administration Act, Section 210](https://www.sars.gov.za/legal-counsel/tax-administration/): Administrative penalties for non-compliance
+- [SARS: Administrative Penalties](https://www.sars.gov.za/individuals/what-if-i-do-not-agree/admin-penalty/): How penalties are calculated and when remission applies
 - [SARS: Dispute Resolution Guide](https://www.sars.gov.za/disputes/) — Objection and appeal process
 
 *This article is for general information only and does not constitute legal or tax advice. Penalty deadlines are strict — if you have received an assessment, contact a [registered tax practitioner](/contact) before taking action.*

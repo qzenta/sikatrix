@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import VatCalculator from "@/components/tools/VatCalculator";
 import CTABlock from "@/components/shared/CTABlock";
-import { buildFAQSchema } from "@/lib/metadata";
+import { DEFAULT_OG_IMAGE, buildFAQSchema } from "@/lib/metadata";
 
 export const metadata: Metadata = {
   title: { absolute: "Free VAT Calculator South Africa 2026 | Sikatrix" },
@@ -14,6 +14,7 @@ export const metadata: Metadata = {
     description: "Add, remove, or split VAT at 15% instantly. Free tool from Sikatrix Business Accountants.",
     type: "website",
     url: "https://www.sikatrix.com/tools/vat-calculator",
+    images: [DEFAULT_OG_IMAGE],
   },
 };
 

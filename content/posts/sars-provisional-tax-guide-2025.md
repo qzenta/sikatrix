@@ -74,6 +74,6 @@ If you're not sure whether you're correctly registered for provisional tax, or y
 
 - [SARS: Provisional Tax](https://www.sars.gov.za/types-of-tax/provisional-tax/) — Official SARS guide to provisional tax registration, payments, and penalties
 - [SARS: Tax Rates for Individuals](https://www.sars.gov.za/tax-rates/income-tax/rates-of-tax-for-individuals/) — Current year income tax brackets, rebates, and thresholds
-- [SARS: eFiling Portal](https://www.sars.gov.za/efilehome/) — Submit provisional tax returns online via SARS eFiling
+- [SARS: eFiling Portal](https://www.sarsefiling.co.za): Submit provisional tax returns online via SARS eFiling
 
 *This article is for general information only and does not constitute tax advice. Tax legislation changes frequently. Consult a [SARS-registered tax practitioner](/contact) before acting on any information.*

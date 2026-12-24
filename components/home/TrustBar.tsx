@@ -1,5 +1,7 @@
 "use client";
 
+import MotionToggle from "@/components/ui/MotionToggle";
+
 const PARTNERS = [
   { name: "QuickBooks", logo: "/partners/quickbooks.png", w: 444, h: 113 },
   { name: "Xero",       logo: "/partners/xero.png",       w: 318, h: 159 },
@@ -23,6 +25,7 @@ export default function TrustBar() {
         </span>
       </div>
 
+      <MotionToggle name="partner logos">
       <div className="marquee relative overflow-hidden">
         {/* Fade edges */}
         <div className="pointer-events-none absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-neutral-50 to-transparent z-10" />
@@ -78,6 +81,7 @@ export default function TrustBar() {
           ))}
         </div>
       </div>
+      </MotionToggle>
     </section>
   );
 }

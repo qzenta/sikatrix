@@ -35,10 +35,10 @@ export default function SiteLayout({
       <Analytics />
       <SpeedInsights />
 
-      {/* Contact float */}
+      {/* Contact float: hidden on phones, where it covered page text and the menu already has Contact */}
       <a
         href="/contact"
-        className="fixed bottom-6 right-20 z-40 w-12 h-12 rounded-full bg-[#172846] flex items-center justify-center shadow-lg hover:bg-[#1e3461] transition-colors"
+        className="fixed bottom-6 right-20 z-40 w-12 h-12 rounded-full bg-[#172846] hidden sm:flex items-center justify-center shadow-lg hover:bg-[#1e3461] transition-colors"
         aria-label="Contact us"
         title="Contact us"
       >
@@ -52,7 +52,7 @@ export default function SiteLayout({
         href={`https://wa.me/${SITE.whatsapp}?text=Hi%2C%20I'd%20like%20to%20book%20a%20consultation`}
         target="_blank"
         rel="noopener noreferrer"
-        className="fixed bottom-6 right-6 z-40 w-12 h-12 rounded-full bg-green-500 flex items-center justify-center shadow-lg hover:bg-green-600 transition-colors"
+        className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40 w-12 h-12 rounded-full bg-green-500 flex items-center justify-center shadow-lg hover:bg-green-600 transition-colors"
         aria-label="Chat on WhatsApp"
       >
         <svg viewBox="0 0 32 32" className="w-6 h-6 fill-white">

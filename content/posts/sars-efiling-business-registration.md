@@ -88,8 +88,8 @@ Sikatrix Business Accountants manages eFiling registration and setup for all our
 
 ## References & Further Reading
 
-- [SARS eFiling Portal](https://www.sars.gov.za/efilehome/) — Official SARS eFiling platform for tax registrations, returns, and payments
-- [SARS: Register as a Taxpayer](https://www.sars.gov.za/businesses-and-employers/starting-a-business/register-as-taxpayer/) — How to register your business for income tax, VAT, and PAYE
+- [SARS eFiling Portal](https://www.sarsefiling.co.za): Official SARS eFiling platform for tax registrations, returns, and payments
+- [SARS: Register as a Taxpayer](https://www.sars.gov.za/businesses-and-employers/small-businesses-taxpayers/starting-a-business-and-tax/registering/): How to register your business for income tax, VAT, and PAYE
 - [CIPC: BizPortal](https://bizportal.gov.za/) — One-stop portal for company registration with automatic SARS registration
 - [SARS: Tax Compliance Status](https://www.sars.gov.za/businesses-and-employers/tax-compliance-status/) — How to verify and maintain your good standing with SARS
 

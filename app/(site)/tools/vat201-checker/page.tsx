@@ -3,7 +3,7 @@ import Link from "next/link";
 import ForPracticesCard from "@/components/marketing/ForPracticesCard";
 import Vat201Checker from "@/components/tools/Vat201Checker";
 import CTABlock from "@/components/shared/CTABlock";
-import { buildFAQSchema } from "@/lib/metadata";
+import { DEFAULT_OG_IMAGE, buildFAQSchema } from "@/lib/metadata";
 import { VAT201_SOURCE } from "@/lib/rules/vat201-check";
 
 export const metadata: Metadata = {
@@ -16,6 +16,7 @@ export const metadata: Metadata = {
     description: "Check your VAT201 figures before you submit on eFiling. Free tool from Sikatrix Business Accountants.",
     type: "website",
     url: "https://www.sikatrix.com/tools/vat201-checker",
+    images: [DEFAULT_OG_IMAGE],
   },
 };
 
@@ -93,6 +94,7 @@ export default function Vat201CheckerPage() {
               <div className="card p-5">
                 <p className="text-2xs font-semibold uppercase tracking-widest text-accent mb-3">Related Tools</p>
                 <ul className="space-y-2">
+                  <li><Link href="/tools/vat201-bulk-checker" className="text-sm text-brand hover:underline">Bulk VAT201 Checker →</Link></li>
                   <li><Link href="/tools/vat-calculator" className="text-sm text-brand hover:underline">VAT Calculator →</Link></li>
                   <li><Link href="/tools/sars-compliance-calendar" className="text-sm text-brand hover:underline">SARS Compliance Calendar →</Link></li>
                 </ul>

@@ -81,6 +81,6 @@ If you're still on desktop software, migration to cloud is simpler than you thin
 - [QuickBooks South Africa](https://quickbooks.intuit.com/za/) — Cloud accounting platform for South African SMEs
 - [Xero South Africa](https://www.xero.com/za/) — Online accounting software with SARS eFiling integration
 - [Sage South Africa](https://www.sage.com/en-za/) — Accounting and payroll software for South African businesses
-- [SARS: eFiling](https://www.sars.gov.za/efilehome/) — SARS online portal for submitting VAT, PAYE, and income tax returns
+- [SARS: eFiling](https://www.sarsefiling.co.za): SARS online portal for submitting VAT, PAYE, and income tax returns
 
 *This article is for general information only. [Contact us](/contact) for advice on choosing the right accounting platform for your business.*

@@ -219,6 +219,40 @@
   animation: result-rise 250ms var(--ease-out) both;
 }
 
+/* Pause button on the moving strips (components/ui/MotionToggle.tsx) */
+[data-motion-paused="true"] .marquee-track,
+[data-motion-paused="true"] .reviews-track {
+  animation-play-state: paused;
+}
+
+/* How It Works: number rings settle and a gold line draws from step to step.
+   Management pack: bars grow from the left. Both start from Reveal's data-reveal
+   attribute, so without JS, or if already in view, they are simply shown. */
+.step-line::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #D4920A;
+  transform-origin: left;
+}
+.pack-bar {
+  transform-origin: left;
+}
+[data-reveal="pending"] .step-line::after,
+[data-reveal="pending"] .pack-bar {
+  transform: scaleX(0);
+}
+[data-reveal="pending"] .step-ring {
+  transform: scale(0.85);
+}
+[data-reveal="shown"] .step-line::after,
+[data-reveal="shown"] .pack-bar,
+[data-reveal="shown"] .step-ring {
+  transform: none;
+  transition: transform var(--dur-hero) var(--ease-out);
+  transition-delay: calc(var(--reveal-delay, 0ms) + 150ms);
+}
+
 /* Reduced motion: no transitions, animations or motion transforms, marquee static */
 @media (prefers-reduced-motion: reduce) {
   html {
@@ -242,7 +276,8 @@
   .reviews-marquee {
     overflow-x: auto;
   }
-  .reviews-dup {
+  .reviews-dup,
+  .motion-toggle {
     display: none;
   }
   .hero-enter,
@@ -252,6 +287,9 @@
     opacity: 1 !important;
     transform: none !important;
   }
+  .step-line::after,
+  .step-ring,
+  .pack-bar,
   .card:hover,
   .btn-primary:hover,
   .btn-primary:active,

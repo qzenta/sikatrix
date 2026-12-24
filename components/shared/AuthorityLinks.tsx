@@ -1,8 +1,14 @@
-import { ExternalLink } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, ExternalLink } from "lucide-react";
 
+// "own" is the Sikatrix page for readers who would rather have the job done for them.
+// "partner" links leave out noreferrer, so bodies and vendors we belong to can see in
+// their own analytics that the visit came from sikatrix.com.
 const AUTHORITY_LINKS = [
   {
     category: "Tax & Revenue",
+    partner: false,
+    own: { label: "Let us handle your tax", href: "/services/tax-services" },
     links: [
       { label: "SARS eFiling", href: "https://www.sarsefiling.co.za", desc: "Submit your tax returns online via SARS." },
       { label: "SARS Tax Practitioner Register", href: "https://www.sars.gov.za/businesses-and-employers/tax-practitioners/", desc: "Verify your accountant is SARS-registered." },
@@ -11,6 +17,8 @@ const AUTHORITY_LINKS = [
   },
   {
     category: "Business Registration",
+    partner: false,
+    own: { label: "Let us handle your CIPC filings", href: "/services/company-secretarial" },
     links: [
       { label: "CIPC Company Registration", href: "https://www.cipc.co.za", desc: "Register a new company or CC with CIPC." },
       { label: "BizPortal", href: "https://bizportal.gov.za", desc: "One-stop government portal for business registration." },
@@ -18,6 +26,8 @@ const AUTHORITY_LINKS = [
   },
   {
     category: "Professional Bodies",
+    partner: true,
+    own: { label: "Meet your accountant", href: "/about" },
     links: [
       { label: "SAIPA", href: "https://www.saipa.co.za", desc: "South African Institute of Professional Accountants." },
       { label: "IBASA", href: "https://www.ibasa.org.za", desc: "Institute of Business Advisors South Africa." },
@@ -25,6 +35,8 @@ const AUTHORITY_LINKS = [
   },
   {
     category: "Cloud Accounting",
+    partner: true,
+    own: { label: "Get set up on the right one", href: "/services/cloud-accounting" },
     links: [
       { label: "QuickBooks Online", href: "https://quickbooks.intuit.com/za/", desc: "Cloud accounting for South African SMEs." },
       { label: "Xero South Africa", href: "https://www.xero.com/za/", desc: "Online accounting software for small businesses." },
@@ -62,7 +74,7 @@ export default function AuthorityLinks() {
                     <a
                       href={link.href}
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel={cat.partner ? "noopener" : "noopener noreferrer"}
                       className="group flex items-start gap-2.5"
                     >
                       <ExternalLink
@@ -81,6 +93,13 @@ export default function AuthorityLinks() {
                   </li>
                 ))}
               </ul>
+              <Link
+                href={cat.own.href}
+                className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent-light hover:text-white"
+              >
+                {cat.own.label}
+                <ArrowRight size={13} aria-hidden="true" />
+              </Link>
             </div>
           ))}
         </div>

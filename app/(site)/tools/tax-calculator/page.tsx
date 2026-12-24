@@ -4,6 +4,7 @@ import { ExternalLink } from "lucide-react";
 import TaxCalculator from "@/components/tools/TaxCalculator";
 import CTABlock from "@/components/shared/CTABlock";
 import SarsDeadlinesCard from "@/components/tools/SarsDeadlinesCard";
+import { DEFAULT_OG_IMAGE } from "@/lib/metadata";
 
 // Static page: evaluated at build time and used for the no-JS deadline list.
 const BUILD_DATE = new Date().toISOString().slice(0, 10);
@@ -19,6 +20,7 @@ export const metadata: Metadata = {
       "Calculate your South African income tax instantly — 2026/27 SARS brackets, rebates, medical credits, and take-home pay.",
     type: "website",
     url: "https://www.sikatrix.com/tools/tax-calculator",
+    images: [DEFAULT_OG_IMAGE],
   },
 };
 

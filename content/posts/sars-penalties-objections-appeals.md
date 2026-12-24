@@ -117,8 +117,8 @@ Sikatrix Business Accountants handles SARS disputes from initial assessment revi
 
 ## References & Further Reading
 
-- [SARS: Tax Administration Act](https://www.sars.gov.za/legal-counsel/legislation/acts/tax-administration-act/) — Sections 104–133 cover the objection, appeal, and ADR process in full
-- [SARS: Administrative Penalties](https://www.sars.gov.za/businesses-and-employers/outstanding-penalties/) — How administrative penalties are calculated and when remission is available
+- [SARS: Tax Administration Act](https://www.sars.gov.za/legal-counsel/tax-administration/): Sections 104–133 cover the objection, appeal, and ADR process in full
+- [SARS: Administrative Penalties](https://www.sars.gov.za/individuals/what-if-i-do-not-agree/admin-penalty/): How administrative penalties are calculated and when remission is available
 - [SARS: Dispute Resolution](https://www.sars.gov.za/disputes/) — Official SARS dispute resolution guide
 
 *This article is for general information only and does not constitute legal or tax advice. Dispute deadlines are strict and unforgiving — contact a [registered tax practitioner](/contact) as soon as you receive an assessment you intend to dispute.*

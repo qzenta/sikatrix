@@ -76,7 +76,7 @@ If you are unsure about a specific situation, [contact us](/contact) for a strai
 ## References & Further Reading
 
 - [SARS: Donations Tax](https://www.sars.gov.za/types-of-tax/donations-tax/) — SARS guide to donations tax, exemptions, and how to declare and pay
-- [Income Tax Act 58 of 1962: Sections 54 to 64](https://www.gov.za/documents/income-tax-act) — Donations tax provisions in South African law
-- [SARS: Fringe Benefits](https://www.sars.gov.za/businesses-and-employers/fringe-benefits/) — How employer-provided gifts and benefits are taxed under PAYE
+- [Income Tax Act 58 of 1962: Sections 54 to 64](https://www.gov.za/documents/income-tax-act-29-may-1962-0000): Donations tax provisions in South African law
+- [SARS: Fringe Benefits](https://www.sars.gov.za/guide-for-employers-in-respect-of-fringe-benefits/): How employer-provided gifts and benefits are taxed under PAYE
 
 *This article is for general information only and does not constitute tax advice. Every situation is different. [Contact us](/contact) if you need guidance on a specific donation or transfer.*
