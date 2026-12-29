@@ -270,7 +270,8 @@ export default function ComplianceCalendar() {
           <p className="text-xs text-amber-800 leading-relaxed">
             This calendar covers the standard recurring deadlines that apply to most SME taxpayers.
             It does not include <strong>CIPC Annual Returns</strong>, which fall due 30 business days
-            after your specific company&apos;s registration anniversary, or <strong>Annual Financial
+            after your specific company&apos;s registration anniversary (close corporations have until the end
+            of the month after their anniversary month), or <strong>Annual Financial
             Statement</strong> deadlines, which depend on your entity&apos;s financial year-end.{" "}
             <Link href="/services/company-secretarial" className="underline font-medium">
               Talk to us

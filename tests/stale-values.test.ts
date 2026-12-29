@@ -54,6 +54,11 @@ const rules: { name: string; test: (l: string) => boolean; ignoreHistorical?: bo
     ignoreHistorical: true,
   },
   {
+    name: "close corporations given the companies' 30 business days for the CIPC return",
+    test: (l) => /company and close corporation must file an annual return[^.]*30 business days/i.test(l),
+    ignoreHistorical: true,
+  },
+  {
     name: "EMP501 year starting 1 April",
     test: (l) => /EMP501/.test(l) && /(from|covers) 1 April 20\d{2} to 28 February/.test(l),
     ignoreHistorical: true,

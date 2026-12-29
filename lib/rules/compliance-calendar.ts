@@ -520,7 +520,7 @@ export const DEPENDS_ON_YOU: DependsOnYou[] = [
     id: "cipc-annual-return",
     title: "CIPC annual return",
     category: "CIPC",
-    text: "Due within 30 business days after your company's registration anniversary, so the date is different for every company. Check your own anniversary.",
+    text: "Due within 30 business days after your company's registration anniversary, so the date is different for every company. Close corporations have until the end of the month after their anniversary month. Check your own anniversary.",
   },
   {
     id: "afs",
