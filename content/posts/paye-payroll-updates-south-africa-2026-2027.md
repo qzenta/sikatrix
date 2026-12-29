@@ -17,6 +17,7 @@ author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
 publishDate: "2026-06-10"
+updatedDate: "2026-12-29"
 readTime: "7 min read"
 featured: false
 topicCluster: "payroll"
@@ -68,7 +69,7 @@ Late or incorrect EMP201 submissions attract penalties and interest. SARS calcul
 
 ## The EMP501: If You Missed the May Deadline
 
-The EMP501 annual reconciliation covers the period from 1 April 2025 to 28 February 2026. The filing window opened on 1 April 2026 and closed on 31 May 2026.
+The EMP501 annual reconciliation covers the period from 1 March 2025 to 28 February 2026. The filing window opened on 1 April 2026 and closed on 31 May 2026.
 
 If you missed it, you have a few options:
 

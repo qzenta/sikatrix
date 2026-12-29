@@ -53,7 +53,7 @@ const FAQS = [
   },
   {
     question: "How often must I submit VAT returns (VAT201)?",
-    answer: "VAT vendors with taxable turnover below R30 million may submit bi-monthly (every 2 months). Vendors above R30 million submit monthly. SARS assigns your tax period when you register. Returns are submitted via eFiling and payment is due on the 25th of the month following the tax period.",
+    answer: "VAT vendors with taxable turnover below R30 million may submit bi-monthly (every 2 months). Vendors above R30 million submit monthly. SARS assigns your tax period when you register. If you file and pay on eFiling, the return and payment are due by the last business day of the month after the tax period ends. Manual returns are due by the 25th.",
   },
 ];
 
@@ -108,7 +108,7 @@ export default function VatCalculatorPage() {
                     { label: "Mandatory threshold", value: "R2.3M", sub: "12-month taxable supplies" },
                     { label: "Voluntary threshold", value: "R120k", sub: "minimum for voluntary reg." },
                     { label: "Return frequency", value: "Monthly / Bi-monthly", sub: "assigned by SARS on registration" },
-                    { label: "VAT201 due date", value: "25th of month", sub: "following the tax period" },
+                    { label: "VAT201 due date", value: "Last business day", sub: "eFiling, month after the period (manual: 25th)" },
                   ].map((item) => (
                     <li key={item.label} className="flex justify-between items-start gap-3 pb-3 border-b border-white/10 last:border-0 last:pb-0">
                       <div>

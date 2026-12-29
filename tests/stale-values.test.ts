@@ -48,6 +48,20 @@ const rules: { name: string; test: (l: string) => boolean; ignoreHistorical?: bo
   { name: "R100,000 donations tax exemption as current value", test: (l) => /R100,000/.test(l) && /donat|exemption/i.test(l) },
   { name: "donations tax due within three months", test: (l) => /donations tax/i.test(l) && /three months/i.test(l) },
   { name: "wrong 2025/26 ROE earnings ceiling", test: (l) => /R596,524/.test(l) },
+  {
+    name: "CIPC annual return fee capped at R450",
+    test: (l) => /R100 (to|and|-|–) R450/.test(l),
+    ignoreHistorical: true,
+  },
+  {
+    name: "EMP501 year starting 1 April",
+    test: (l) => /EMP501/.test(l) && /(from|covers) 1 April 20\d{2} to 28 February/.test(l),
+    ignoreHistorical: true,
+  },
+  {
+    name: "VAT eFiling due on the 25th",
+    test: (l) => /25th[^.]*for eFiling|via eFiling and payment is due on the 25th/i.test(l),
+  },
   { name: "COIDA ROE 31 March as the due date", test: (l) => /(Return of Earnings|ROE)/.test(l) && /31 March/.test(l) && !/Act/.test(l) },
 ];
 
