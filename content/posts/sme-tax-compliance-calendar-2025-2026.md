@@ -186,7 +186,7 @@ For companies with an **August year-end**, this is your financial year-end date.
 
 ### CIPC Annual Returns
 
-Every registered company and close corporation must file an annual return with the Companies and Intellectual Property Commission (CIPC) within **30 business days of its anniversary of incorporation**. For companies, the fee depends on turnover: from R100 to R3,000 if you file on time, and from R150 to R4,000 if you file late. Close corporations have their own fee scale. See the full table in our [CIPC annual returns guide](/resources/cipc-annual-returns-beneficial-ownership-guide).
+Every registered company and close corporation must file an annual return with the Companies and Intellectual Property Commission (CIPC). Companies have **30 business days after the anniversary of incorporation**. Close corporations have from the first day of their anniversary month until the **end of the following month**. For companies, the fee depends on turnover: from R100 to R3,000 if you file on time, and from R150 to R4,000 if you file late. Close corporations have their own fee scale. See the full table in our [CIPC annual returns guide](/resources/cipc-annual-returns-beneficial-ownership-guide).
 
 Failure to file results in deregistration — which has serious consequences for contracts, banking, and SARS submissions. Check your incorporation date and set a reminder 6 weeks in advance.
 
