@@ -41,7 +41,7 @@ describe("motion clips", () => {
   it("shows the clip in place of the photo in How It Works, and keeps the 30 days line", () => {
     const html = renderToStaticMarkup(createElement(HowItWorks));
     expect(html).not.toContain("how-it-works.jpg");
-    expect(html.replace(/<[^>]+>/g, "")).toContain("Up and running within 30 days of your first call.");
+    expect(html).toMatch(/Up and running within <span[^>]*>30 days<\/span> of your first call\./);
     expect(html).toContain("papers-to-one-page.webp");
     expect(html).toContain("Example figures, not a real client.");
   });

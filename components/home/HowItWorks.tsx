@@ -39,7 +39,7 @@ export default function HowItWorks() {
         {/* The promise, with the motion clip beside it (below it on phones) */}
         <AnimateIn className="mb-12 md:mb-16">
           <div className="grid items-center gap-5 md:grid-cols-[2fr_3fr] md:gap-10">
-            <p className="text-center md:text-left text-xl sm:text-2xl lg:text-3xl font-semibold leading-snug text-brand-dark">
+            <p className="text-center md:text-left text-xl sm:text-2xl lg:text-3xl font-semibold leading-snug text-balance text-brand-dark">
               Up and running within <span className="whitespace-nowrap text-accent-dark">30 days</span> of your first call.
             </p>
             <div>
