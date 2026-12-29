@@ -184,7 +184,7 @@ export default function ContactForm() {
                 </div>
 
                 {/* Error banner */}
-                <div role="alert" aria-live="polite">
+                <div role="alert" aria-live="polite" className={status === "error" && errorMsg ? "!mt-0" : "!-mb-5 !mt-0"}>
                   {status === "error" && errorMsg && (
                     <div className="flex items-start gap-3 p-4 rounded-lg bg-red-50 border border-red-200">
                       <AlertCircle size={16} className="text-red-500 flex-shrink-0 mt-0.5" />

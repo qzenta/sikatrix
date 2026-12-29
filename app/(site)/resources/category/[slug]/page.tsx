@@ -98,7 +98,7 @@ export default async function CategoryPage({
                   href={`/resources/${post.slug}`}
                   className="card overflow-hidden group"
                 >
-                  <div className="relative h-44 bg-brand-50 overflow-hidden">
+                  <div className="relative h-44 bg-brand-100 overflow-hidden">
                     {post.featuredImage ? (
                       <Image
                         src={post.featuredImage}
