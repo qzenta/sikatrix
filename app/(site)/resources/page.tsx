@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import Link from "next/link";
-import { Calculator, ArrowRight, BookOpen, CalendarClock, CalendarPlus, ClipboardList, FileCheck, Headphones } from "lucide-react";
+import { Calculator, ArrowRight, BookOpen, CalendarClock, CalendarPlus, ClipboardList, FileCheck, Headphones, ListChecks } from "lucide-react";
 import PageHero from "@/components/shared/PageHero";
 import CTABlock from "@/components/shared/CTABlock";
 import NewsletterForm from "@/components/shared/NewsletterForm";
@@ -96,6 +96,7 @@ export default function ResourcesPage() {
               </div>
               <ul className="divide-y divide-neutral-100">
                 {[
+                  { Icon: ListChecks, label: "Business Startup Checklist", desc: "Every step for a new business, in order", href: "/tools/business-startup-checklist" },
                   { Icon: FileCheck, label: "VAT201 Return Checker", desc: "Check your figures before you submit", href: "/tools/vat201-checker" },
                   { Icon: CalendarClock, label: "SARS Compliance Calendar", desc: "Key SARS deadlines for 2026/27 and 2027/28", href: "/tools/sars-compliance-calendar" },
                   { Icon: CalendarPlus, label: "Client Deadline Calendar", desc: "Your own deadlines in your calendar app", href: "/tools/client-deadline-calendar" },
