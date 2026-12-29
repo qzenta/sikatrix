@@ -159,10 +159,10 @@ export default function Header() {
             <Image
               src="/logo.png"
               alt="Sikatrix Business Accountants"
-              width={180}
-              height={36}
+              width={129}
+              height={44}
               priority
-              className="h-9 w-auto object-contain"
+              className="h-11 w-auto object-contain"
             />
           </Link>
 
