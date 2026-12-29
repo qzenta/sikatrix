@@ -159,9 +159,9 @@ export default function ProvisionalTaxCalculator() {
         )}
 
         {!result && (
-          <div className="rounded-xl bg-neutral-50 border border-neutral-200 p-5 text-center">
-            <ClipboardList size={28} className="text-neutral-300 mx-auto mb-2" />
-            <p className="text-sm text-neutral-600">Enter your estimated taxable income above to see your IRP6 payment.</p>
+          <div className="rounded-xl bg-brand-50 border border-brand-100 p-5 text-center">
+            <ClipboardList size={28} className="text-brand mx-auto mb-2" />
+            <p className="text-sm text-neutral-700">Enter your estimated taxable income above to see your IRP6 payment.</p>
           </div>
         )}
 

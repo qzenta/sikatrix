@@ -55,7 +55,7 @@ export default function HomePage() {
             {latestPosts.map((post) => (
               <Link key={post.slug} href={`/resources/${post.slug}`} className="card overflow-hidden group">
                 {post.featuredImage && (
-                  <div className="relative h-36 bg-brand-50 overflow-hidden">
+                  <div className="relative h-36 bg-brand-100 overflow-hidden">
                     <Image
                       src={post.featuredImage}
                       alt={post.featuredImageAlt || post.title}

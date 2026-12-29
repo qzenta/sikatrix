@@ -7,6 +7,7 @@ import GridFiller from "../components/shared/GridFiller";
 import LegalLayout from "../components/shared/LegalLayout";
 import TaxShareChart from "../components/tools/TaxShareChart";
 import GoogleReviews from "../components/home/GoogleReviews";
+import NotFoundContent from "@/components/shared/NotFoundContent";
 import HowItWorks from "../components/home/HowItWorks";
 import ServicesGrid from "../components/home/ServicesGrid";
 import { GOOGLE_REVIEWS } from "../lib/google-reviews";
@@ -90,5 +91,11 @@ describe("phone layout", () => {
     for (const page of ["page", "services/[slug]/page", "industries/[slug]/page", "locations/[slug]/page", "tools/page", "faq/page"]) {
       expect(read(`app/(site)/${page}.tsx`)).not.toMatch(/<section[^>]*bg-(white|neutral-50|neutral-100)/);
     }
+  });
+
+  it("gives the not-found page links to go on with, not a blank screen", () => {
+    const html = renderToStaticMarkup(createElement(NotFoundContent));
+    for (const href of ["/services", "/pricing", "/contact"]) expect(html).toContain(`href="${href}"`);
+    expect(html).toContain("bg-brand-tint");
   });
 });

@@ -79,9 +79,9 @@ export default function PodcastIndexPage() {
                 <Link
                   key={ep.slug}
                   href={`/resources/podcast/${ep.slug}`}
-                  className="card p-5 sm:p-7 flex gap-4 sm:gap-7 items-start hover:border-brand/30 transition-colors group"
+                  className="card p-5 sm:p-7 grid grid-cols-[5rem_minmax(0,1fr)] sm:grid-cols-[10rem_minmax(0,1fr)_auto] sm:grid-rows-[auto_1fr] gap-x-4 gap-y-3 sm:gap-x-7 sm:gap-y-2 items-start hover:border-brand/30 transition-colors group"
                 >
-                  <div className="w-20 h-20 sm:w-40 sm:h-40 rounded-lg overflow-hidden flex-shrink-0 bg-neutral-100 relative">
+                  <div className="w-20 h-20 sm:w-40 sm:h-40 rounded-lg overflow-hidden bg-brand-50 relative sm:row-span-2">
                     {ep.featuredImage && (
                       <Image
                         src={ep.featuredImage}
@@ -96,20 +96,19 @@ export default function PodcastIndexPage() {
                     <span className="inline-flex items-center gap-1 text-2xs font-semibold uppercase tracking-widest text-accent-ink mb-1.5">
                       <Headphones size={12} /> Episode {ep.episodeNumber}
                     </span>
-                    <h3 className="text-base sm:text-xl font-semibold text-neutral-900 group-hover:text-brand transition-colors leading-snug mb-2">
+                    <h3 className="text-base sm:text-xl font-semibold text-neutral-900 group-hover:text-brand transition-colors leading-snug">
                       {ep.title}
                     </h3>
-                    <p className="text-sm sm:text-base text-neutral-600 leading-relaxed line-clamp-3 sm:line-clamp-none mb-3">
+                  </div>
+                  <ArrowRight size={15} className="hidden sm:block sm:row-span-2 text-brand mt-1" />
+                  <div className="col-span-2 sm:col-span-1 sm:col-start-2">
+                    <p className="text-sm sm:text-base text-neutral-600 leading-relaxed mb-3">
                       {ep.description}
                     </p>
                     <span className="inline-flex items-center gap-1 text-2xs text-neutral-600">
                       <Clock size={12} /> {ep.duration}
                     </span>
                   </div>
-                  <ArrowRight
-                    size={15}
-                    className="text-brand mt-1 flex-shrink-0 ml-auto"
-                  />
                 </Link>
               ))}
             </div>

@@ -5,7 +5,7 @@ import { GOOGLE_REVIEWS, GOOGLE_REVIEWS_URL, type GoogleReview } from "@/lib/goo
 /** Below this many characters a review can't fill a card, so two share a column. */
 const SHORT = 110;
 /** Above this many characters the text is set smaller, so the tallest card stays in step. */
-const LONG = 170;
+const LONG = 200;
 
 /** One review to a column, except short ones, which are stacked in pairs. */
 function toColumns(reviews: GoogleReview[]): GoogleReview[][] {

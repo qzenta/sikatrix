@@ -10,7 +10,7 @@ export default function GuideCards({ posts }: { posts: PostMeta[] }) {
       {posts.map((post, i) => (
         <Link key={i} href={`/resources/${encodeURIComponent(post.slug)}`} className="card group flex flex-col overflow-hidden">
           {post.featuredImage && (
-            <div className="relative h-40 bg-brand-50">
+            <div className="relative h-40 bg-brand-100">
               <Image
                 src={post.featuredImage}
                 alt={post.featuredImageAlt || ""}

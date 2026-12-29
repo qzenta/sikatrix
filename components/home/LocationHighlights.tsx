@@ -48,7 +48,7 @@ export default function LocationHighlights() {
               className={`card overflow-hidden group ${loc.isHQ ? "ring-2 ring-brand" : ""}`}
             >
               {LOCATION_IMAGES[loc.slug] && (
-                <div className="relative h-32 overflow-hidden bg-brand-50">
+                <div className="relative h-32 overflow-hidden bg-brand-100">
                   <Image
                     src={LOCATION_IMAGES[loc.slug]}
                     alt={LOCATION_IMAGE_ALTS[loc.slug] ?? ""}
