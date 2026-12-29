@@ -53,7 +53,7 @@ export default function ResourcesPage() {
       />
 
       {/* Tools pinned section — 2-column */}
-      <section className="py-8 bg-neutral-100 border-t-[3px] border-accent border-b border-neutral-300">
+      <section className="py-8 bg-brand-tint border-t-[3px] border-accent border-b border-neutral-300">
         <div className="container-page">
           <div className="max-w-5xl mx-auto grid lg:grid-cols-[1fr_260px] gap-5 items-stretch">
 
@@ -122,7 +122,7 @@ export default function ResourcesPage() {
         </div>
       </section>
 
-      <section className="py-16 md:py-20 bg-neutral-200">
+      <section className="py-10 md:py-20 bg-brand-tint">
         <div className="container-page">
           <div className="max-w-5xl mx-auto">
             <Suspense fallback={<BlogListingView posts={posts} />}>
@@ -135,7 +135,7 @@ export default function ResourcesPage() {
       <AuthorityLinks />
 
       {/* Newsletter */}
-      <section className="py-14 bg-brand-dark">
+      <section className="py-10 md:py-14 bg-brand-dark">
         <div className="container-page max-w-2xl text-center">
           <span className="section-label text-accent-light">Newsletter</span>
           <h2 className="text-xl font-semibold text-white mt-2 mb-3">
@@ -149,7 +149,7 @@ export default function ResourcesPage() {
         </div>
       </section>
 
-      <section className="py-16 bg-neutral-50">
+      <section className="py-10 md:py-16 bg-brand-tint">
         <div className="container-page">
           <CTABlock />
         </div>

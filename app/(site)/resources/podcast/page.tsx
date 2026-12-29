@@ -57,7 +57,7 @@ export default function PodcastIndexPage() {
         crumbs={[{ label: "Resources", href: "/resources" }, { label: "Podcast" }]}
       />
 
-      <section className="border-t border-neutral-200 bg-neutral-100 py-10 md:py-14">
+      <section className="border-t border-neutral-200 bg-brand-tint py-10 md:py-14">
         <div className="container-page">
           <div className="mb-5 flex items-end justify-between gap-4">
             <h2 className="section-title">Episodes</h2>
@@ -118,7 +118,7 @@ export default function PodcastIndexPage() {
       </section>
 
       {articles.length > 0 && (
-        <section className="border-t border-neutral-200 bg-white py-10 md:py-14">
+        <section className="border-t border-neutral-200 bg-brand-tint py-10 md:py-14">
           <div className="container-page">
             <span className="section-label">Related Reading</span>
             <h2 className="section-title mt-2 mb-7">Read the articles behind the episodes</h2>
@@ -127,7 +127,7 @@ export default function PodcastIndexPage() {
         </section>
       )}
 
-      <section className="border-t border-neutral-200 bg-neutral-50 py-14">
+      <section className="border-t border-neutral-200 bg-brand-tint py-10 md:py-14">
         <div className="container-page">
           <CTABlock />
         </div>

@@ -34,7 +34,7 @@ export default function LegalLayout({ current, children }: { current: string; ch
   });
 
   return (
-    <section className="border-t border-neutral-200 bg-neutral-100 py-10 md:py-14">
+    <section className="border-t border-neutral-200 bg-brand-tint py-10 md:py-14">
       <div className="container-page grid items-start gap-8 lg:grid-cols-[280px_1fr]">
         <aside className="space-y-5 lg:sticky lg:top-24">
           <nav aria-label="On this page" className="rounded-xl border border-neutral-200 bg-white p-5">

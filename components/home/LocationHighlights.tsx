@@ -27,7 +27,7 @@ const LOCATION_IMAGE_ALTS: Record<string, string> = {
 
 export default function LocationHighlights() {
   return (
-    <section className="py-16 md:py-24 bg-neutral-100">
+    <section className="py-10 md:py-24 bg-brand-tint">
       <div className="container-page">
         <div className="mb-12 md:mb-16">
           <span className="section-label">Our Locations</span>

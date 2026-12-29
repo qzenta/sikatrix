@@ -39,7 +39,7 @@ export default function HomePage() {
       <LeadMagnet />
 
       {/* Resources & Tools */}
-      <section className="py-12 md:py-18 bg-neutral-100">
+      <section className="py-10 md:py-16 bg-brand-tint">
         <div className="container-page">
           <div className="flex items-end justify-between mb-8">
             <div>
@@ -118,12 +118,14 @@ export default function HomePage() {
         </div>
       </section>
 
-      <div className="container-page py-12 md:py-16">
-        <CTABlock
-          primaryLabel="Book a free consultation"
-          subtitle="A free consultation, with no obligation. Straight answers about your compliance and tax position."
-        />
-      </div>
+      <section className="bg-brand-tint pb-10 md:pb-16">
+        <div className="container-page">
+          <CTABlock
+            primaryLabel="Book a free consultation"
+            subtitle="A free consultation, with no obligation. Straight answers about your compliance and tax position."
+          />
+        </div>
+      </section>
     </>
   );
 }

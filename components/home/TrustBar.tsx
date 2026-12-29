@@ -18,18 +18,16 @@ export default function TrustBar() {
   const items = [...PARTNERS, ...PARTNERS];
 
   return (
-    <section className="border-b border-neutral-100 bg-neutral-50 py-4 overflow-hidden">
-      <div className="container-page mb-3">
-        <span className="text-xs font-medium text-neutral-600 uppercase tracking-wider">
-          Software partners
-        </span>
-      </div>
-
-      <MotionToggle name="partner logos">
+    <section className="border-b border-neutral-100 bg-white py-3 overflow-hidden">
+      <MotionToggle
+        name="partner logos"
+        rowAbove
+        beside={<span className="text-xs font-medium text-neutral-600 uppercase tracking-wider">Software partners</span>}
+      >
       <div className="marquee relative overflow-hidden">
         {/* Fade edges */}
-        <div className="pointer-events-none absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-neutral-50 to-transparent z-10" />
-        <div className="pointer-events-none absolute inset-y-0 right-0 w-16 bg-gradient-to-l from-neutral-50 to-transparent z-10" />
+        <div className="pointer-events-none absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-white to-transparent z-10" />
+        <div className="pointer-events-none absolute inset-y-0 right-0 w-16 bg-gradient-to-l from-white to-transparent z-10" />
 
         {/* Animation lives in .marquee-track (globals.css): pauses on hover/focus, static under reduced motion */}
         <div

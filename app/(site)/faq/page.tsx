@@ -197,7 +197,7 @@ export default function FAQPage() {
         bgImage="/photos/blog/sars-penalty-review.jpg"
       />
 
-      <section className="py-10 md:py-14 bg-neutral-100 border-t-[3px] border-white/40">
+      <section className="py-10 md:py-14 bg-brand-tint border-t-[3px] border-white/40">
         <div className="container-page grid items-start gap-8 lg:grid-cols-[280px_1fr]">
           {/* Topics: a row of buttons on phones, a list that stays in view on computers */}
           <aside className="space-y-5 lg:sticky lg:top-24">
@@ -251,7 +251,7 @@ export default function FAQPage() {
         </div>
       </section>
 
-      <section className="py-14 bg-neutral-50 border-t border-neutral-200">
+      <section className="py-10 md:py-14 bg-brand-tint border-t border-neutral-200">
         <div className="container-page">
           <CTABlock />
         </div>

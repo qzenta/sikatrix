@@ -6,6 +6,10 @@ import { renderToStaticMarkup } from "react-dom/server";
 import GridFiller from "../components/shared/GridFiller";
 import LegalLayout from "../components/shared/LegalLayout";
 import TaxShareChart from "../components/tools/TaxShareChart";
+import GoogleReviews from "../components/home/GoogleReviews";
+import HowItWorks from "../components/home/HowItWorks";
+import ServicesGrid from "../components/home/ServicesGrid";
+import { GOOGLE_REVIEWS } from "../lib/google-reviews";
 
 const root = path.resolve(__dirname, "..");
 const read = (p: string) => fs.readFileSync(path.join(root, p), "utf8");
@@ -54,5 +58,37 @@ describe("income tax share chart", () => {
     expect(html).toContain("13.5%");
     // R90,000 a month: 259,783 + 41% of (1,080,000 - 887,001) less the rebate, over 1,080,000
     expect(html).toContain("29.7%");
+  });
+});
+
+describe("phone layout", () => {
+  const services = renderToStaticMarkup(createElement(ServicesGrid, { limit: 4 }));
+  const steps = renderToStaticMarkup(createElement(HowItWorks));
+  const reviews = renderToStaticMarkup(createElement(GoogleReviews));
+
+  it("puts a drawing beside every service, and always shows its link", () => {
+    expect(services.match(/viewBox="0 0 88 112"/g)).toHaveLength(4);
+    expect(services.match(/Learn more/g)).toHaveLength(4);
+    expect(services).not.toContain("opacity-0");
+  });
+
+  it("puts each step number beside its text, joined by a line", () => {
+    expect(steps).not.toContain("mx-auto lg:mx-0");
+    expect(steps.match(/step-ring/g)).toHaveLength(4);
+    expect(steps.match(/sm:hidden/g)).toHaveLength(3);
+  });
+
+  it("stacks short reviews in pairs, so no card is half empty", () => {
+    const short = GOOGLE_REVIEWS.filter((r) => r.text.length < 110).length;
+    const columns = GOOGLE_REVIEWS.length - short + Math.ceil(short / 2);
+    // The strip is drawn twice so that it can loop
+    expect(reviews.match(/w-72 flex-shrink-0 flex-col/g)).toHaveLength(columns * 2);
+    expect(reviews.match(/<figure/g)).toHaveLength(GOOGLE_REVIEWS.length * 2);
+  });
+
+  it("leaves no plain white or near-white section around the cards", () => {
+    for (const page of ["page", "services/[slug]/page", "industries/[slug]/page", "locations/[slug]/page", "tools/page", "faq/page"]) {
+      expect(read(`app/(site)/${page}.tsx`)).not.toMatch(/<section[^>]*bg-(white|neutral-50|neutral-100)/);
+    }
   });
 });

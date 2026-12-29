@@ -15,6 +15,8 @@ const config: Config = {
           dark: "#0F2347",
           50: "#EEF3FB",
           100: "#D5E2F4",
+          // Page background: blue enough that white cards stand out and space never reads as blank
+          tint: "#E3EBF6",
         },
         accent: {
           DEFAULT: "#D4920A",

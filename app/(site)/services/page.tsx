@@ -39,9 +39,9 @@ export default function ServicesPage() {
       />
 
       {/* Services grid */}
-      <section className="py-16 md:py-20 bg-brand-dark border-t-[3px] border-white/20">
+      <section className="py-10 md:py-20 bg-brand-dark border-t-[3px] border-white/20">
         <div className="container-page">
-          <div className="text-center mb-12">
+          <div className="text-center mb-7 md:mb-12">
             <span className="text-xs font-semibold uppercase tracking-widest text-accent-light block mb-2">What We Offer</span>
             <h2 className="text-2xl sm:text-3xl font-bold text-white leading-snug">Fixed-fee services, no surprises</h2>
             <p className="text-sm text-brand-100 mt-3 max-w-xl mx-auto">Every engagement starts with a written quote. You know the cost before we touch a single transaction.</p>
@@ -80,7 +80,7 @@ export default function ServicesPage() {
       </section>
 
       {/* Industries teaser */}
-      <section className="py-12 bg-neutral-900">
+      <section className="py-10 md:py-12 bg-neutral-900">
         <div className="container-page text-center">
           <p className="text-sm text-white/70 mb-3">
             We serve clients across multiple industries — from medical practices to property investors.
@@ -92,7 +92,7 @@ export default function ServicesPage() {
       </section>
 
       {/* CTA */}
-      <section className="py-16 bg-neutral-50">
+      <section className="py-10 md:py-16 bg-brand-tint">
         <div className="container-page">
           <CTABlock />
         </div>

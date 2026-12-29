@@ -11,7 +11,7 @@ const TEASERS = [
 
 export default function PricingTeaser() {
   return (
-    <section className="py-12 md:py-18 bg-neutral-900">
+    <section className="py-10 md:py-16 bg-neutral-900">
       <div className="container-page">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 md:mb-10">
           <div>

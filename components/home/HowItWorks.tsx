@@ -26,9 +26,9 @@ const STEPS = [
 
 export default function HowItWorks() {
   return (
-    <section className="py-16 md:py-24 bg-neutral-50">
+    <section className="py-10 md:py-20 bg-brand-50">
       <div className="container-page">
-        <AnimateIn className="text-center mb-12 md:mb-16">
+        <AnimateIn className="text-center mb-7 md:mb-14">
           <span className="section-label">How It Works</span>
           <h2 className="section-title mt-2">Simple, structured, and transparent</h2>
           <p className="section-subtitle mt-3 mx-auto">
@@ -37,7 +37,7 @@ export default function HowItWorks() {
         </AnimateIn>
 
         {/* The promise, with the motion clip beside it (below it on phones) */}
-        <AnimateIn className="mb-12 md:mb-16">
+        <AnimateIn className="mb-6 md:mb-14">
           <div className="grid items-center gap-5 md:grid-cols-[2fr_3fr] md:gap-10">
             <p className="text-center md:text-left text-xl sm:text-2xl lg:text-3xl font-semibold leading-snug text-balance text-brand-dark">
               Up and running within <span className="whitespace-nowrap text-accent-dark">30 days</span> of your first call.
@@ -54,24 +54,28 @@ export default function HowItWorks() {
           </div>
         </AnimateIn>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        {/* The number stands beside its step up to tablet, and above it on a desktop */}
+        <ol className="grid gap-x-8 gap-y-6 rounded-2xl bg-brand-dark p-5 sm:grid-cols-2 sm:p-8 lg:grid-cols-4 lg:gap-x-6">
           {STEPS.map((step, i) => (
-            <AnimateIn key={step.number} delay={i * 100}>
-              <div className="relative">
+            <li key={step.number}>
+              <AnimateIn delay={i * 100} className="relative flex h-full gap-4 lg:block">
                 {i < STEPS.length - 1 && (
-                  <div className="step-line hidden lg:block absolute top-7 left-[4.25rem] w-[calc(100%-3.5rem)] h-px bg-neutral-200" aria-hidden="true" />
+                  <>
+                    <div className="absolute -bottom-6 left-6 top-12 w-px bg-accent/60 sm:hidden" aria-hidden="true" />
+                    <div className="step-line hidden lg:block absolute top-6 left-16 w-[calc(100%-3.25rem)] h-px bg-white/20" aria-hidden="true" />
+                  </>
                 )}
-                <div className="relative z-10">
-                  <div className="step-ring w-14 h-14 rounded-full border-2 border-brand bg-white text-accent-ink font-bold flex items-center justify-center text-lg mb-4 mx-auto lg:mx-0">
-                    {step.number}
-                  </div>
-                  <h3 className="text-base font-semibold text-neutral-900 mb-2">{step.title}</h3>
-                  <p className="text-sm text-neutral-600 leading-relaxed">{step.desc}</p>
+                <div className="step-ring relative w-12 h-12 flex-shrink-0 rounded-full border-2 border-accent-light bg-brand-dark text-accent-light font-bold flex items-center justify-center text-base lg:mb-4">
+                  {step.number}
                 </div>
-              </div>
-            </AnimateIn>
+                <div className="min-w-0 pt-0.5">
+                  <h3 className="text-base font-semibold text-white mb-1">{step.title}</h3>
+                  <p className="text-sm text-brand-100 leading-relaxed">{step.desc}</p>
+                </div>
+              </AnimateIn>
+            </li>
           ))}
-        </div>
+        </ol>
       </div>
     </section>
   );

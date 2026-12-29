@@ -60,7 +60,7 @@ export default function AboutPage() {
       />
 
       {/* Story */}
-      <section className="py-12 md:py-16 bg-neutral-50 border-t-[3px] border-accent">
+      <section className="py-10 md:py-16 bg-brand-tint border-t-[3px] border-accent">
         <div className="container-page">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
@@ -112,7 +112,7 @@ export default function AboutPage() {
       </section>
 
       {/* Meet the Accountant */}
-      <section className="py-16 bg-brand-dark">
+      <section className="py-10 md:py-16 bg-brand-dark">
         <div className="container-page">
           <div className="grid lg:grid-cols-2 gap-14 items-center max-w-4xl mx-auto">
             {/* Headshot */}
@@ -164,9 +164,9 @@ export default function AboutPage() {
       </section>
 
       {/* Credentials */}
-      <section className="py-14 bg-neutral-800">
+      <section className="py-10 md:py-14 bg-neutral-800">
         <div className="container-page">
-          <div className="text-center mb-10">
+          <div className="text-center mb-7 md:mb-10">
             <span className="text-xs font-semibold uppercase tracking-widest text-accent-light block mb-2">Credentials &amp; Partners</span>
             <h2 className="text-3xl sm:text-4xl font-semibold text-white leading-snug mt-0">Qualified, registered, and recognised</h2>
           </div>
@@ -175,9 +175,9 @@ export default function AboutPage() {
       </section>
 
       {/* Values */}
-      <section className="py-12 md:py-16 bg-neutral-900">
+      <section className="py-10 md:py-16 bg-neutral-900">
         <div className="container-page">
-          <div className="text-center mb-12">
+          <div className="text-center mb-7 md:mb-12">
             <span className="text-xs font-semibold uppercase tracking-widest text-accent-light block mb-2">Our Values</span>
             <h2 className="text-2xl sm:text-3xl font-semibold text-white leading-snug mt-0">How we work with every client</h2>
           </div>
@@ -198,7 +198,7 @@ export default function AboutPage() {
       <TrustBar />
 
       {/* CTA */}
-      <section className="py-12">
+      <section className="py-10 md:py-12 bg-brand-tint">
         <div className="container-page">
           <CTABlock
             title="Want to know if we're the right fit?"

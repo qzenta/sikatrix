@@ -133,7 +133,7 @@ export default async function PodcastEpisodePage({
       )}
 
       {/* Hero */}
-      <section className="relative bg-brand-dark py-12 md:py-16 overflow-hidden">
+      <section className="relative bg-brand-dark py-10 md:py-16 overflow-hidden">
         <div className="container-page relative">
           <nav className="flex items-center gap-2 text-xs text-brand-100 mb-5">
             <Link href="/" className="hover:text-white">Home</Link>
@@ -172,7 +172,7 @@ export default async function PodcastEpisodePage({
       </section>
 
       {/* Content */}
-      <section className="py-14">
+      <section className="py-10 md:py-14">
         <div className="container-page">
           <div className="grid lg:grid-cols-3 gap-12">
             <div className="lg:col-span-2">
@@ -387,7 +387,7 @@ export default async function PodcastEpisodePage({
         </Link>
       </div>
 
-      <section className="py-14 bg-neutral-50 border-t border-neutral-200">
+      <section className="py-10 md:py-14 bg-brand-tint border-t border-neutral-200">
         <div className="container-page">
           <CTABlock />
         </div>

@@ -47,7 +47,7 @@ const AUTHORITY_LINKS = [
 
 export default function AuthorityLinks() {
   return (
-    <section className="py-14 bg-brand border-t border-white/10">
+    <section className="py-10 md:py-14 bg-brand border-t border-white/10">
       <div className="container-page">
         <div className="text-center mb-10">
           <span className="text-xs font-semibold uppercase tracking-widest text-accent-light block mb-2">
