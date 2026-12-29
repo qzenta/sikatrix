@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { SITE } from "@/lib/site";
 
-// Fetched once at build time and served from our own domain, so a visitor's
-// phone does not have to call Google's font servers before it can show text.
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
+// Inter 4.001, Latin characters, weights 300 to 700 in one file. The file lives
+// in the repo and is served from our own domain, so neither a build nor a
+// visitor's phone has to reach Google's font servers. Licence: app/fonts/OFL.txt.
+const inter = localFont({
+  src: "./fonts/inter-latin-variable.woff2",
+  weight: "300 700",
+  style: "normal",
   display: "swap",
   variable: "--font-inter",
 });
