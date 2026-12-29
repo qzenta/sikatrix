@@ -152,7 +152,8 @@ export type Plan = {
   on: ServiceId[];
   /** More than 100 transactions a month has no published price, so it is quoted. */
   highVolume: boolean;
-  employees: number;
+  /** How many employees the visitor chose. A number only, never who they are. */
+  headcount: number;
   sets: number;
   itr12: number;
   itr12Crypto: number;
@@ -165,7 +166,7 @@ export type Plan = {
 export const EMPTY_PLAN: Plan = {
   on: [],
   highVolume: false,
-  employees: 5,
+  headcount: 5,
   sets: 1,
   itr12: 1,
   itr12Crypto: 0,
@@ -209,7 +210,7 @@ export function planLines(plan: Plan): PlanLine[] {
       else add(id, "month", "Bookkeeping, up to 100 transactions", PRICES.bookkeeping);
     }
     if (id === "payroll") {
-      add(id, "month", `Payroll, ${times(plan.employees, "employee", "employees")}`, plan.employees * PRICES.payrollPerEmployee);
+      add(id, "month", `Payroll, ${times(plan.headcount, "employee", "employees")}`, plan.headcount * PRICES.payrollPerEmployee);
     }
     if (id === "statements") {
       add(id, "year", `Financial statements, ${times(plan.sets, "set", "sets")}`, plan.sets * PRICES.statements);
@@ -298,7 +299,7 @@ export function parsePlan(saved: string | null): Plan | null {
     return {
       on: SERVICE_IDS.filter((id) => chosen.includes(id)),
       highVolume: raw.highVolume === true,
-      employees: whole(raw.employees, 1, MAX_EMPLOYEES, EMPTY_PLAN.employees),
+      headcount: whole(raw.headcount, 1, MAX_EMPLOYEES, EMPTY_PLAN.headcount),
       sets: whole(raw.sets, 1, MAX_COUNT, 1),
       itr12: whole(raw.itr12, 0, MAX_COUNT, 0),
       itr12Crypto: whole(raw.itr12Crypto, 0, MAX_COUNT, 0),

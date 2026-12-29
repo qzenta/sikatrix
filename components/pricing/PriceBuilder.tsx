@@ -102,33 +102,33 @@ function Options({ id, plan, change }: { id: PricedService["id"]; plan: Plan; ch
   }
 
   if (id === "payroll") {
-    const set = (employees: number) => change({ employees });
+    const set = (headcount: number) => change({ headcount });
     return (
       <div>
         <div className="flex items-end justify-between gap-3">
           <label htmlFor="price-employees" className="text-sm font-medium text-neutral-800">
             How many employees?
           </label>
-          <p className="text-3xl font-bold leading-none tabular-nums text-brand">{plan.employees}</p>
+          <p className="text-3xl font-bold leading-none tabular-nums text-brand">{plan.headcount}</p>
         </div>
         <div className="mt-2 flex items-center gap-3">
-          <StepButton label="One employee fewer" icon={Minus} disabled={plan.employees <= 1} onClick={() => set(plan.employees - 1)} />
+          <StepButton label="One employee fewer" icon={Minus} disabled={plan.headcount <= 1} onClick={() => set(plan.headcount - 1)} />
           <input
             id="price-employees"
             type="range"
             min={1}
             max={MAX_EMPLOYEES}
-            value={plan.employees}
+            value={plan.headcount}
             onChange={(e) => set(Number(e.target.value))}
-            aria-valuetext={`${plan.employees} ${plan.employees === 1 ? "employee" : "employees"}, from ${rand(plan.employees * PRICES.payrollPerEmployee)} a month`}
+            aria-valuetext={`${plan.headcount} ${plan.headcount === 1 ? "employee" : "employees"}, from ${rand(plan.headcount * PRICES.payrollPerEmployee)} a month`}
             className="price-range min-w-0 flex-1"
-            style={{ "--fill": `${((plan.employees - 1) / (MAX_EMPLOYEES - 1)) * 100}%` } as CSSProperties}
+            style={{ "--fill": `${((plan.headcount - 1) / (MAX_EMPLOYEES - 1)) * 100}%` } as CSSProperties}
           />
-          <StepButton label="One employee more" icon={Plus} disabled={plan.employees >= MAX_EMPLOYEES} onClick={() => set(plan.employees + 1)} />
+          <StepButton label="One employee more" icon={Plus} disabled={plan.headcount >= MAX_EMPLOYEES} onClick={() => set(plan.headcount + 1)} />
         </div>
         <p className="mt-2 text-sm text-neutral-600">
-          {plan.employees} x {rand(PRICES.payrollPerEmployee)} a month. A minimum monthly fee applies, and your quote confirms it.
-          {plan.employees === MAX_EMPLOYEES && " More than 100 employees? Tell us when you ask for your quote."}
+          {plan.headcount} x {rand(PRICES.payrollPerEmployee)} a month. A minimum monthly fee applies, and your quote confirms it.
+          {plan.headcount === MAX_EMPLOYEES && " More than 100 employees? Tell us when you ask for your quote."}
         </p>
       </div>
     );
@@ -303,7 +303,7 @@ export default function PriceBuilder() {
         <div className="overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-card-hover lg:sticky lg:top-20">
           <div className="bg-gradient-to-br from-[#FFF6E1] via-[#FBFAF6] to-[#E6EFFB] px-6 pt-5 lg:pt-4">
             <div className="mx-auto max-w-md lg:max-w-xs">
-              <PackArt on={plan.on} employees={plan.employees} />
+              <PackArt on={plan.on} headcount={plan.headcount} />
             </div>
           </div>
 

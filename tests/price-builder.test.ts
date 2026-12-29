@@ -60,7 +60,7 @@ describe("published prices", () => {
 
 describe("the price a visitor builds", () => {
   it("multiplies payroll by the number of employees and adds it to bookkeeping", () => {
-    const [month, ...rest] = planTotals(plan({ on: ["bookkeeping", "payroll"], employees: 12 }));
+    const [month, ...rest] = planTotals(plan({ on: ["bookkeeping", "payroll"], headcount: 12 }));
     expect(month.amount).toBe(1800 + 12 * 85);
     expect(rest).toEqual([]);
   });
@@ -101,15 +101,15 @@ describe("the price a visitor builds", () => {
 
 describe("carrying the price to the contact form", () => {
   it("writes the choices out in words", () => {
-    expect(planMessage(plan({ on: ["payroll"], employees: 1 }))).toBe(
+    expect(planMessage(plan({ on: ["payroll"], headcount: 1 }))).toBe(
       "I built this starting price on your pricing page.\n\nEvery month: from R85\n- Payroll, 1 employee: from R85\n\nPlease send me a written quote."
     );
     expect(planMessage(EMPTY_PLAN)).toBe("");
   });
 
   it("accepts only known choices within their limits", () => {
-    const parsed = parsePlan(JSON.stringify({ on: ["payroll", "<b>x</b>"], employees: 99999, sets: 1.5, itr12: "7", note: "free text" }));
-    expect(parsed).toEqual({ ...EMPTY_PLAN, on: ["payroll"], employees: 5, sets: 1, itr12: 0 });
+    const parsed = parsePlan(JSON.stringify({ on: ["payroll", "<b>x</b>"], headcount: 99999, sets: 1.5, itr12: "7", note: "free text" }));
+    expect(parsed).toEqual({ ...EMPTY_PLAN, on: ["payroll"], headcount: 5, sets: 1, itr12: 0 });
     for (const bad of [null, "", "not json", "null", "[]", "{}"]) expect(parsePlan(bad)).toBeNull();
   });
 

@@ -117,7 +117,7 @@ const W = 400;
  * repeats what the list beside it says, so screen readers skip it. The movement is one
  * CSS transition per paper, which globals.css switches off under reduced motion.
  */
-export default function PackArt({ on, employees }: { on: ServiceId[]; employees: number }) {
+export default function PackArt({ on, headcount }: { on: ServiceId[]; headcount: number }) {
   const shown = SERVICE_IDS.filter((id) => on.includes(id));
   const gap = shown.length > 1 ? Math.min(78, 262 / (shown.length - 1)) : 0;
   const start = (W - 88 - gap * (shown.length - 1)) / 2;
@@ -139,7 +139,7 @@ export default function PackArt({ on, employees }: { on: ServiceId[]; employees:
           >
             {id === "payroll" &&
               [2, 1].map((n) =>
-                employees > n * 10 - 9 ? (
+                headcount > n * 10 - 9 ? (
                   <rect key={n} x={n * 4} y={-n * 4} width="88" height="112" rx="7" fill="#fff" stroke="#B9CAE4" strokeWidth="1.5" />
                 ) : null
               )}
