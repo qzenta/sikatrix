@@ -29,12 +29,10 @@ function longDate(iso: string): string {
 const field = "mt-1 w-full rounded-lg border border-neutral-200 px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand";
 const label = "block text-xs font-semibold text-neutral-600 uppercase tracking-wider";
 
-// Prints the checklist on its own, without the menu, the sidebar and the footer.
+// Prints the checklist on its own: this hides the menu, footer and floating buttons, and the page hides its other sections.
 const PRINT_CSS = `@media print {
-  body * { visibility: hidden; }
-  #startup-checklist, #startup-checklist * { visibility: visible; }
-  #startup-checklist { position: absolute; left: 0; top: 0; width: 100%; border: 0; overflow: visible; }
-  #startup-checklist .no-print { display: none; }
+  body > :not(main) { display: none !important; }
+  #startup-checklist { border: 0; overflow: visible; }
   #startup-checklist li { break-inside: avoid; }
 }`;
 
@@ -109,13 +107,13 @@ export default function StartupChecklist() {
   function yourDate(id: string): string | null {
     if (!dated) return null;
     if (id === "owners") return `Your last day: ${longDate(ownersDueDate(registered))}`;
-    if (id === "annual-return") return `Your first one runs from ${longDate(firstAnniversary(registered))}`;
+    if (id === "annual-return") return `Your first one: within 30 business days after ${longDate(firstAnniversary(registered))}`;
     return null;
   }
 
   return (
     <div id="startup-checklist" data-clarity-mask="True" className="bg-white rounded-2xl border border-neutral-200 overflow-hidden">
-      <style>{PRINT_CSS}</style>
+      <style dangerouslySetInnerHTML={{ __html: PRINT_CSS }} />
       <div className="bg-brand px-6 py-5 flex items-center gap-3">
         <div className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center flex-shrink-0">
           <ListChecks size={20} className="text-white" aria-hidden="true" />
@@ -127,7 +125,7 @@ export default function StartupChecklist() {
       </div>
 
       <div className="p-5 sm:p-6 space-y-8" onChange={touched}>
-        <div className="no-print space-y-4">
+        <div className="print:hidden space-y-4">
           <div className="grid sm:grid-cols-2 gap-4">
             <label className="block">
               <span className={label}>What are you starting?</span>
@@ -186,7 +184,7 @@ export default function StartupChecklist() {
             <p className="text-sm text-neutral-700" aria-live="polite">
               <strong>{ticked} of {steps.length}</strong> steps done
             </p>
-            <div className="no-print flex gap-2">
+            <div className="print:hidden flex gap-2">
               <button type="button" onClick={() => window.print()}
                 className="inline-flex items-center gap-2 border border-neutral-200 text-neutral-700 text-xs font-semibold px-3 py-2 rounded-lg hover:bg-neutral-50">
                 <Printer size={14} aria-hidden="true" /> Print
@@ -197,7 +195,7 @@ export default function StartupChecklist() {
               </button>
             </div>
           </div>
-          <div className="no-print mt-3 h-2 rounded-full bg-neutral-100 overflow-hidden" aria-hidden="true">
+          <div className="print:hidden mt-3 h-2 rounded-full bg-neutral-100 overflow-hidden" aria-hidden="true">
             <div className="h-full bg-accent transition-[width] duration-300 motion-reduce:transition-none" style={{ width: `${percent}%` }} />
           </div>
         </div>
@@ -238,7 +236,7 @@ export default function StartupChecklist() {
                             </ul>
                           </div>
                         )}
-                        <p className="no-print flex flex-wrap gap-x-4 gap-y-1 text-xs">
+                        <p className="print:hidden flex flex-wrap gap-x-4 gap-y-1 text-xs">
                           {step.help && <Link href={step.help.href} className="text-brand font-medium hover:underline">{step.help.label}</Link>}
                           {step.sources.map((src) => (
                             <a key={src.url} href={src.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-neutral-500 hover:text-brand hover:underline">

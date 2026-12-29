@@ -80,7 +80,7 @@ export default function StartupChecklistPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(appSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
-      <section className="bg-brand-dark py-12 md:py-16">
+      <section className="bg-brand-dark py-12 md:py-16 print:hidden">
         <div className="container-page">
           <nav className="flex items-center gap-2 text-xs text-brand-100 mb-5">
             <Link href="/" className="hover:text-white">Home</Link>
@@ -101,13 +101,13 @@ export default function StartupChecklistPage() {
         </div>
       </section>
 
-      <section className="py-12 md:py-16 bg-neutral-50">
+      <section className="py-12 md:py-16 print:py-0 bg-neutral-50">
         <div className="container-page">
-          <div className="grid lg:grid-cols-3 gap-8 items-start">
+          <div className="grid lg:grid-cols-3 gap-8 items-start print:block">
             <div className="lg:col-span-2">
               <StartupChecklist />
             </div>
-            <div className="space-y-5">
+            <div className="space-y-5 print:hidden">
               <div className="rounded-xl bg-brand-dark text-white p-5">
                 <p className="text-2xs font-semibold uppercase tracking-widest text-accent-light mb-4">The short time limits</p>
                 <ul className="space-y-3">
@@ -149,7 +149,7 @@ export default function StartupChecklistPage() {
       </section>
 
       {/* Server-rendered reference: every step for every business type, visible without JavaScript */}
-      <section className="py-14 bg-white border-t border-neutral-200">
+      <section className="py-14 bg-white border-t border-neutral-200 print:hidden">
         <div className="container-page max-w-5xl">
           <h2 className="text-xl font-semibold text-neutral-900 mb-3">Every step, its time limit and its source</h2>
           <p className="text-sm text-neutral-600 leading-relaxed mb-6 max-w-3xl">
@@ -190,7 +190,7 @@ export default function StartupChecklistPage() {
         </div>
       </section>
 
-      <section className="py-14 bg-neutral-100 border-t border-neutral-200">
+      <section className="py-14 bg-neutral-100 border-t border-neutral-200 print:hidden">
         <div className="container-page max-w-3xl">
           <h2 className="text-xl font-semibold text-neutral-900 mb-8">Questions about starting a business</h2>
           <div className="space-y-6">
@@ -204,7 +204,7 @@ export default function StartupChecklistPage() {
         </div>
       </section>
 
-      <section className="py-14 bg-neutral-50 border-t border-neutral-200">
+      <section className="py-14 bg-neutral-50 border-t border-neutral-200 print:hidden">
         <div className="container-page"><CTABlock /></div>
       </section>
     </>
