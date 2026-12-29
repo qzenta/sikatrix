@@ -14,6 +14,7 @@ author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
 publishDate: "2026-05-10"
+updatedDate: "2026-12-29"
 readTime: "4 min read"
 featured: false
 topicCluster: "tax"
@@ -41,7 +42,7 @@ The confusion usually comes from mixing up donations tax with income tax. They a
 
 Donations tax sits on the donor's side, not the recipient's. If you give away property (including cash) in South Africa, and the total value of your donations in a tax year crosses a threshold, donations tax applies to you as the giver.
 
-Here is the practical part every South African should know: each individual has an annual R100,000 exemption from donations tax. That exemption resets every 1 March. So unless you are giving your mother more than R100,000 in a single tax year, after accounting for any other donations you have already made that year, no donations tax is triggered at all.
+Here is the practical part every South African should know: each individual has an annual R150,000 exemption from donations tax. That exemption resets every 1 March. So unless you are giving your mother more than R150,000 in a single tax year, after accounting for any other donations you have already made that year, no donations tax is triggered at all.
 
 A bunch of flowers, a spa day, a dinner at her favourite restaurant, or even a piece of jewellery well within that threshold: none of these create any tax obligation for either of you. SARS is not watching these transactions.
 
@@ -63,7 +64,7 @@ This applies to workplace gifts only. What you choose to spend your own after-ta
 
 Most Mother's Day gifts require no documentation, no reporting, and no concern. If you are doing something more substantial, such as paying off a parent's vehicle, contributing toward a property purchase, or making a significant lump-sum transfer, keep a short paper trail. A clear transfer description, a message confirming the purpose, or a brief personal note is enough if questions ever arise.
 
-For amounts approaching or exceeding the R100,000 annual exemption, speak to a tax practitioner before the transfer rather than after. Donations above the exemption must be declared on a IT144 form and donations tax paid within three months of the donation.
+For amounts approaching or exceeding the R150,000 annual exemption, speak to a tax practitioner before the transfer rather than after. Donations above the exemption must be declared on an IT144 form, and the donations tax must be paid by the end of the month after the month in which the donation takes effect.
 
 ## The Bottom Line
 

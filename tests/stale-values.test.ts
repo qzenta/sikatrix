@@ -45,6 +45,9 @@ const rules: { name: string; test: (l: string) => boolean; ignoreHistorical?: bo
     test: (l) => /voluntar/i.test(l) && (/R50,000/.test(l) || /R50k/.test(l)) && !/R120/.test(l),
     ignoreHistorical: true,
   },
+  { name: "R100,000 donations tax exemption as current value", test: (l) => /R100,000/.test(l) && /donat|exemption/i.test(l) },
+  { name: "donations tax due within three months", test: (l) => /donations tax/i.test(l) && /three months/i.test(l) },
+  { name: "wrong 2025/26 ROE earnings ceiling", test: (l) => /R596,524/.test(l) },
   { name: "COIDA ROE 31 March as the due date", test: (l) => /(Return of Earnings|ROE)/.test(l) && /31 March/.test(l) && !/Act/.test(l) },
 ];
 

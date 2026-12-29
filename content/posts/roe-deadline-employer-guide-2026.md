@@ -16,6 +16,7 @@ author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
 publishDate: "2026-05-29"
+updatedDate: "2026-12-29"
 readTime: "7 min read"
 featured: false
 topicCluster: "payroll"
@@ -55,7 +56,7 @@ If you employ people and you are registered with the Fund, the obligation applie
 
 ## How to Calculate Your Earnings Figure
 
-Your declaration is the total gross earnings paid to employees during the assessment year, subject to an annual ceiling of R596,524 per employee for 2025/26. Earnings above that ceiling per employee are excluded from the calculation.
+Your declaration is the total gross earnings paid to employees during the assessment year, subject to an annual ceiling of R633,168 per employee for 2025/26. Earnings above that ceiling per employee are excluded from the calculation.
 
 Include in the figure:
 
