@@ -4,8 +4,11 @@ import { GOOGLE_REVIEWS, GOOGLE_REVIEWS_URL, type GoogleReview } from "@/lib/goo
 
 /** Below this many characters a review can't fill a card, so two share a column. */
 const SHORT = 110;
-/** Above this many characters the text is set smaller, so the tallest card stays in step. */
-const LONG = 200;
+/** Longer reviews are set smaller, so every card comes out about as full as the next. */
+function textSize(length: number): string {
+  if (length < 170) return "text-xl leading-snug";
+  return length > 200 ? "text-base leading-snug" : "text-lg leading-snug";
+}
 
 /** One review to a column, except short ones, which are stacked in pairs. */
 function toColumns(reviews: GoogleReview[]): GoogleReview[][] {
@@ -21,7 +24,7 @@ function toColumns(reviews: GoogleReview[]): GoogleReview[][] {
 const COLUMNS = toColumns(GOOGLE_REVIEWS);
 
 function ReviewCard({ review: r, paired }: { review: GoogleReview; paired: boolean }) {
-  const size = paired ? "text-sm leading-relaxed" : r.text.length > LONG ? "text-base leading-snug" : "text-lg leading-snug";
+  const size = paired ? "text-sm leading-relaxed" : textSize(r.text.length);
   return (
     <figure className="relative flex flex-1 flex-col overflow-hidden rounded-xl border border-brand/20 bg-white p-4 shadow-card">
       <figcaption className="mb-2.5 flex items-center gap-3 text-xs text-neutral-600">
