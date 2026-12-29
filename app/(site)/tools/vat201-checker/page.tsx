@@ -90,21 +90,21 @@ export default function Vat201CheckerPage() {
             <div className="lg:col-span-2">
               <Vat201Checker />
             </div>
-            <div className="space-y-5">
+            <div className="space-y-5 lg:sticky lg:top-24">
               <div className="card p-5">
-                <p className="text-2xs font-semibold uppercase tracking-widest text-accent mb-3">Related Tools</p>
+                <p className="text-2xs font-semibold uppercase tracking-widest text-accent-ink mb-3">Related Tools</p>
                 <ul className="space-y-2">
                   <li><Link href="/tools/vat201-bulk-checker" className="text-sm text-brand hover:underline">Bulk VAT201 Checker →</Link></li>
                   <li><Link href="/tools/vat-calculator" className="text-sm text-brand hover:underline">VAT Calculator →</Link></li>
                   <li><Link href="/tools/sars-compliance-calendar" className="text-sm text-brand hover:underline">SARS Compliance Calendar →</Link></li>
                 </ul>
               </div>
-              <div className="rounded-xl bg-accent p-5 text-white">
+              <div className="rounded-xl bg-accent p-5 text-brand-dark">
                 <p className="text-sm font-semibold mb-1">Want a second pair of eyes?</p>
-                <p className="text-xs text-white/80 mb-4 leading-relaxed">
+                <p className="text-sm mb-4 leading-relaxed">
                   We prepare and review VAT201 returns and handle SARS VAT verifications.
                 </p>
-                <Link href="/contact" className="inline-flex items-center gap-2 bg-white text-accent text-xs font-bold px-4 py-2 rounded-lg hover:bg-white/90 transition-colors">
+                <Link href="/contact" className="inline-flex items-center gap-2 bg-brand-dark text-white text-sm font-semibold px-4 py-2 rounded-lg hover:bg-brand transition-colors">
                   Book free consultation →
                 </Link>
               </div>
@@ -126,7 +126,7 @@ export default function Vat201CheckerPage() {
             ))}
           </div>
           <div className="mt-8 p-4 bg-white rounded-lg border border-neutral-200">
-            <p className="text-xs text-neutral-500 leading-relaxed">
+            <p className="text-sm text-neutral-600 leading-relaxed">
               <strong className="text-neutral-700">Source:</strong>{" "}
               <a href={VAT201_SOURCE.url} target="_blank" rel="noopener noreferrer" className="text-brand hover:underline">
                 {VAT201_SOURCE.title}

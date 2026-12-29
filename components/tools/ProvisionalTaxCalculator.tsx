@@ -70,7 +70,7 @@ export default function ProvisionalTaxCalculator() {
       <div className="p-6 space-y-5">
         {/* Period selector */}
         <div>
-          <p className="text-xs font-semibold text-neutral-500 uppercase tracking-wider mb-2">IRP6 Submission</p>
+          <p className="text-xs font-semibold text-neutral-600 uppercase tracking-wider mb-2">IRP6 Submission</p>
           <div className="flex rounded-lg border border-neutral-200 overflow-hidden">
             {[
               { key: "1st", label: "1st Period (Aug 2026)" },
@@ -96,7 +96,7 @@ export default function ProvisionalTaxCalculator() {
               Estimated annual taxable income (R)
             </label>
             <div className="relative">
-              <span className="absolute left-3 top-1/2 -translate-y-1/2 text-sm font-semibold text-neutral-400">R</span>
+              <span className="absolute left-3 top-1/2 -translate-y-1/2 text-sm font-semibold text-neutral-500">R</span>
               <input
                 type="number"
                 min="0"
@@ -112,7 +112,7 @@ export default function ProvisionalTaxCalculator() {
               PAYE already deducted this year (R)
             </label>
             <div className="relative">
-              <span className="absolute left-3 top-1/2 -translate-y-1/2 text-sm font-semibold text-neutral-400">R</span>
+              <span className="absolute left-3 top-1/2 -translate-y-1/2 text-sm font-semibold text-neutral-500">R</span>
               <input
                 type="number"
                 min="0"
@@ -161,7 +161,7 @@ export default function ProvisionalTaxCalculator() {
         {!result && (
           <div className="rounded-xl bg-neutral-50 border border-neutral-200 p-5 text-center">
             <ClipboardList size={28} className="text-neutral-300 mx-auto mb-2" />
-            <p className="text-sm text-neutral-400">Enter your estimated taxable income above to see your IRP6 payment.</p>
+            <p className="text-sm text-neutral-600">Enter your estimated taxable income above to see your IRP6 payment.</p>
           </div>
         )}
 

@@ -10,6 +10,7 @@ import AuthorityLinks from "@/components/shared/AuthorityLinks";
 import { getAllPosts } from "@/lib/blog";
 import { SITE } from "@/lib/site";
 import { buildBreadcrumbSchema } from "@/lib/metadata";
+import TaxShareChart from "@/components/tools/TaxShareChart";
 
 export const metadata: Metadata = {
   title: { absolute: "Tax & Accounting Resources | Sikatrix Business Accountants" },
@@ -58,31 +59,26 @@ export default function ResourcesPage() {
 
             {/* Left — Tax Calculator card */}
             <div className="rounded-2xl bg-gradient-to-r from-brand-dark via-brand to-brand-dark p-px">
-              <div className="rounded-2xl bg-gradient-to-r from-[#0a1e3d] to-[#0f2347] px-7 py-6 h-full flex flex-col sm:flex-row sm:items-center gap-5">
-                <div className="flex items-center gap-4 flex-shrink-0">
-                  <div className="w-11 h-11 rounded-xl bg-accent/20 border border-accent/30 flex items-center justify-center">
+              <div className="rounded-2xl bg-gradient-to-r from-[#0a1e3d] to-[#0f2347] p-6 h-full grid content-center gap-6 md:grid-cols-2 md:items-center">
+                <div>
+                  <div className="w-11 h-11 rounded-xl bg-accent/20 border border-accent/30 flex items-center justify-center mb-4">
                     <Calculator size={20} className="text-accent-light" />
                   </div>
-                  <div className="sm:hidden">
-                    <span className="text-[10px] font-bold uppercase tracking-widest text-accent block mb-0.5">Free Tool</span>
-                    <p className="text-sm font-semibold text-white leading-snug">SARS Tax Calculator 2026/27</p>
-                  </div>
-                </div>
-                <div className="flex-1">
-                  <span className="text-[10px] font-bold uppercase tracking-widest text-accent hidden sm:block mb-1">Free Tool</span>
-                  <h2 className="text-sm font-semibold text-white hidden sm:block mb-1">SARS Income Tax Calculator 2026/27</h2>
-                  <p className="text-sm text-white/60 leading-relaxed">
+                  <span className="text-2xs font-bold uppercase tracking-widest text-accent-light block mb-1">Free Tool</span>
+                  <h2 className="text-lg font-semibold text-white leading-snug mb-2">SARS Income Tax Calculator 2026/27</h2>
+                  <p className="text-sm text-brand-100 leading-relaxed">
                     Calculate your PAYE, effective tax rate, medical credits, and monthly take-home instantly. Based on official SARS tables.
                   </p>
                   <div className="mt-4">
                     <Link
                       href="/tools/tax-calculator"
-                      className="inline-flex items-center gap-2 bg-accent hover:bg-accent-light text-white text-sm font-semibold px-5 py-2.5 rounded-lg transition-colors whitespace-nowrap"
+                      className="inline-flex items-center gap-2 bg-accent hover:bg-accent-light text-brand-dark text-sm font-semibold px-5 py-2.5 rounded-lg transition-colors whitespace-nowrap"
                     >
                       Open Calculator <ArrowRight size={14} />
                     </Link>
                   </div>
                 </div>
+                <TaxShareChart />
               </div>
             </div>
 
@@ -107,12 +103,12 @@ export default function ResourcesPage() {
                       href={item.href}
                       className="flex items-center gap-3 px-5 py-3 hover:bg-neutral-50 transition-colors group"
                     >
-                      <item.Icon size={13} className="text-accent flex-shrink-0" aria-hidden="true" />
+                      <item.Icon size={13} className="text-accent-ink flex-shrink-0" aria-hidden="true" />
                       <div className="min-w-0">
                         <p className="text-xs font-semibold text-neutral-800 group-hover:text-brand transition-colors leading-snug">
                           {item.label}
                         </p>
-                        <p className="text-[10px] text-neutral-400 mt-0.5 leading-snug">{item.desc}</p>
+                        <p className="text-2xs text-neutral-600 mt-0.5 leading-snug">{item.desc}</p>
                       </div>
                       <ArrowRight size={11} className="ml-auto text-neutral-300 group-hover:text-brand flex-shrink-0 transition-colors" />
                     </Link>

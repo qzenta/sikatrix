@@ -103,7 +103,7 @@ export default function ComplianceCalendar() {
       <div className="p-6 space-y-6">
         {/* Filter chips */}
         <div>
-          <p className="text-xs font-semibold text-neutral-500 uppercase tracking-wider mb-2">Filter by category</p>
+          <p className="text-xs font-semibold text-neutral-600 uppercase tracking-wider mb-2">Filter by category</p>
           <div className="flex flex-wrap gap-2">
             <button
               onClick={() => setActiveFilter("All")}
@@ -136,7 +136,7 @@ export default function ComplianceCalendar() {
         {/* VAT selection */}
         <div className="grid sm:grid-cols-2 gap-3">
           <div>
-            <label htmlFor="vat-category" className="block text-xs font-semibold text-neutral-500 uppercase tracking-wider mb-1.5">
+            <label htmlFor="vat-category" className="block text-xs font-semibold text-neutral-600 uppercase tracking-wider mb-1.5">
               VAT category
             </label>
             <select
@@ -151,7 +151,7 @@ export default function ComplianceCalendar() {
             </select>
           </div>
           <div>
-            <label htmlFor="vat-method" className="block text-xs font-semibold text-neutral-500 uppercase tracking-wider mb-1.5">
+            <label htmlFor="vat-method" className="block text-xs font-semibold text-neutral-600 uppercase tracking-wider mb-1.5">
               VAT201 filing method
             </label>
             <select
@@ -165,7 +165,7 @@ export default function ComplianceCalendar() {
               ))}
             </select>
           </div>
-          <p className="sm:col-span-2 text-2xs text-neutral-500">
+          <p className="sm:col-span-2 text-2xs text-neutral-600">
             VAT dates shown for {VAT_CATEGORIES.find((c) => c.id === vatCategory)?.name},{" "}
             {VAT_METHODS.find((m) => m.id === vatMethod)?.name} filing:{" "}
             {VAT_METHODS.find((m) => m.id === vatMethod)?.dueRule.toLowerCase()}. Not VAT-registered? Ignore the VAT rows.
@@ -175,7 +175,7 @@ export default function ComplianceCalendar() {
         {/* Next 3 upcoming (needs the visitor's date, so only after hydration) */}
         {upcoming.length > 0 && today && (
           <div>
-            <p className="text-xs font-semibold text-neutral-500 uppercase tracking-wider mb-2">Coming up next</p>
+            <p className="text-xs font-semibold text-neutral-600 uppercase tracking-wider mb-2">Coming up next</p>
             <div className="grid sm:grid-cols-3 gap-3">
               {upcoming.map((d) => {
                 const days = daysUntil(d.date, today);
@@ -199,22 +199,22 @@ export default function ComplianceCalendar() {
 
         {/* Full timeline, grouped by month */}
         <div>
-          <p className="text-xs font-semibold text-neutral-500 uppercase tracking-wider mb-2">Full calendar</p>
+          <p className="text-xs font-semibold text-neutral-600 uppercase tracking-wider mb-2">Full calendar</p>
           {!today && (
-            <p className="text-2xs text-neutral-500 mb-2">
+            <p className="text-2xs text-neutral-600 mb-2">
               Showing the full calendar from March 2026 to February 2028. With JavaScript on, deadlines that have already passed are hidden.
             </p>
           )}
           {today && hiddenPassed > 0 && (
-            <p className="text-2xs text-neutral-500 mb-2">{hiddenPassed} earlier deadline{hiddenPassed === 1 ? "" : "s"} already passed and hidden.</p>
+            <p className="text-2xs text-neutral-600 mb-2">{hiddenPassed} earlier deadline{hiddenPassed === 1 ? "" : "s"} already passed and hidden.</p>
           )}
-          <p className="text-2xs text-neutral-500 mb-2">
+          <p className="text-2xs text-neutral-600 mb-2">
             Dates marked indicative are modelled on SARS&apos;s prior-year notices and are confirmed when SARS publishes its 2027 notice.
           </p>
           <div className="space-y-5 max-h-[520px] overflow-y-auto pr-1" data-testid="calendar-list">
             {[...grouped.entries()].map(([monthKey, items]) => (
               <div key={monthKey}>
-                <p className="text-2xs font-bold text-neutral-400 uppercase tracking-widest mb-2 sticky top-0 bg-white py-1">
+                <p className="text-2xs font-bold text-neutral-600 uppercase tracking-widest mb-2 sticky top-0 bg-white py-1">
                   {monthHeading(monthKey)}
                 </p>
                 <ul className="space-y-2">
@@ -234,19 +234,19 @@ export default function ComplianceCalendar() {
                             <span className="text-sm font-semibold text-neutral-900">{d.title}</span>
                             <span className={`text-2xs font-medium px-2 py-0.5 rounded-full border ${style.badge}`}>{d.category}</span>
                             {d.indicative && (
-                              <span className="text-2xs font-medium px-2 py-0.5 rounded-full border bg-neutral-50 text-neutral-500 border-neutral-200">indicative</span>
+                              <span className="text-2xs font-medium px-2 py-0.5 rounded-full border bg-neutral-50 text-neutral-600 border-neutral-200">indicative</span>
                             )}
                           </div>
                           <p className="text-xs text-neutral-700 font-medium mt-1">
                             <time dateTime={d.date}>{formatDate(d.date)}</time>
                           </p>
                           {d.adjusted && (
-                            <p className="text-2xs text-neutral-500 mt-0.5">
+                            <p className="text-2xs text-neutral-600 mt-0.5">
                               Moved from {formatDate(d.nominal)}, which is {d.adjustmentReason}. SARS applies the business day before.
                             </p>
                           )}
                           <p className="text-xs text-neutral-600 mt-1 leading-relaxed">{d.description}</p>
-                          <p className="text-2xs text-neutral-400 mt-1" data-source>
+                          <p className="text-2xs text-neutral-600 mt-1" data-source>
                             Source:{" "}
                             <a href={d.source.url} className="underline" rel="noopener noreferrer">{d.source.title}</a>
                             {d.source.gazette ? `, ${d.source.gazette}` : ""}
@@ -259,7 +259,7 @@ export default function ComplianceCalendar() {
               </div>
             ))}
             {grouped.size === 0 && (
-              <p className="text-sm text-neutral-500 py-6 text-center">No upcoming deadlines in this category for the current window.</p>
+              <p className="text-sm text-neutral-600 py-6 text-center">No upcoming deadlines in this category for the current window.</p>
             )}
           </div>
         </div>

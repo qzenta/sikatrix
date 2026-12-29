@@ -245,7 +245,7 @@ export default function Header() {
             {/* Phone / Contact icon */}
             <Link
               href="/contact"
-              className="group relative hidden lg:flex items-center justify-center w-9 h-9 rounded-lg bg-accent text-white hover:bg-accent/85 shadow-sm shadow-accent/30 transition-all duration-150"
+              className="group relative hidden lg:flex items-center justify-center w-9 h-9 rounded-lg bg-accent text-brand-dark hover:bg-accent/85 shadow-sm shadow-accent/30 transition-all duration-150"
               aria-label="Contact us"
               title="Contact us"
             >
@@ -258,7 +258,7 @@ export default function Header() {
             {/* Book Consultation button */}
             <Link
               href="/contact"
-              className="hidden md:inline-flex items-center gap-1.5 text-xs font-bold px-4 py-2.5 rounded-lg bg-accent text-white hover:bg-accent/85 shadow-md shadow-accent/25 transition-all duration-150 tracking-wide"
+              className="hidden md:inline-flex items-center gap-1.5 text-xs font-bold px-4 py-2.5 rounded-lg bg-accent text-brand-dark hover:bg-accent/85 shadow-md shadow-accent/25 transition-all duration-150 tracking-wide"
             >
               Book Consultation
             </Link>
@@ -294,7 +294,7 @@ export default function Header() {
                       {item.children && (
                         <button
                           onClick={() => toggleMobileSubmenu(item.label)}
-                          className="p-2.5 text-neutral-400 hover:text-brand hover:bg-neutral-50 rounded-md transition-colors"
+                          className="p-2.5 text-neutral-600 hover:text-brand hover:bg-neutral-50 rounded-md transition-colors"
                           aria-label={isExpanded ? `Collapse ${item.label}` : `Expand ${item.label}`}
                         >
                           <ChevronDown
@@ -311,7 +311,7 @@ export default function Header() {
                             key={child.href}
                             href={child.href}
                             onClick={() => setOpen(false)}
-                            className="block px-3 py-2 text-xs text-neutral-500 hover:text-brand hover:bg-neutral-50 rounded-md transition-colors"
+                            className="block px-3 py-2 text-xs text-neutral-600 hover:text-brand hover:bg-neutral-50 rounded-md transition-colors"
                           >
                             {child.label}
                           </Link>

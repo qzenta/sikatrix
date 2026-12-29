@@ -113,22 +113,22 @@ export default async function CategoryPage({
                   </div>
                   <div className="p-6">
                     <div className="flex items-center gap-2 mb-3">
-                      <span className="inline-flex items-center gap-1 text-2xs font-semibold uppercase tracking-widest text-accent">
+                      <span className="inline-flex items-center gap-1 text-2xs font-semibold uppercase tracking-widest text-accent-ink">
                         <Tag size={9} /> {post.category}
                       </span>
                       <span className="text-neutral-200">·</span>
-                      <span className="text-2xs text-neutral-400 flex items-center gap-1">
+                      <span className="text-2xs text-neutral-600 flex items-center gap-1">
                         <Clock size={9} /> {post.readTime}
                       </span>
                     </div>
                     <h2 className="text-sm font-semibold text-neutral-900 leading-snug mb-2 group-hover:text-brand transition-colors">
                       {post.title}
                     </h2>
-                    <p className="text-xs text-neutral-500 leading-relaxed mb-4">
+                    <p className="text-sm text-neutral-600 leading-relaxed mb-4">
                       {post.description}
                     </p>
                     <div className="flex items-center justify-between">
-                      <span className="text-2xs text-neutral-400 flex items-center gap-1">
+                      <span className="text-2xs text-neutral-600 flex items-center gap-1">
                         <Calendar size={9} />
                         {new Date(post.publishDate).toLocaleDateString("en-ZA", {
                           day: "numeric",
@@ -136,7 +136,7 @@ export default async function CategoryPage({
                           year: "numeric",
                         })}
                       </span>
-                      <span className="text-xs text-brand flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+                      <span className="text-xs text-brand flex items-center gap-1">
                         Read <ArrowRight size={10} />
                       </span>
                     </div>
@@ -146,7 +146,7 @@ export default async function CategoryPage({
             </div>
           ) : (
             <div className="py-16 text-center">
-              <p className="text-sm text-neutral-500">
+              <p className="text-sm text-neutral-600">
                 No articles in this topic yet.{" "}
                 <Link href="/resources" className="text-brand hover:underline">
                   Browse all resources →
@@ -177,7 +177,7 @@ export default async function CategoryPage({
                       <h3 className="text-sm font-semibold text-neutral-900 group-hover:text-brand transition-colors mb-1">
                         {c.label}
                       </h3>
-                      <p className="text-xs text-neutral-400 leading-relaxed mb-3">
+                      <p className="text-sm text-neutral-600 leading-relaxed mb-3">
                         {c.description}
                       </p>
                       <span className="inline-flex items-center gap-1 text-2xs text-brand font-medium">

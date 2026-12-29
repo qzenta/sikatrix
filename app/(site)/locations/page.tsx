@@ -3,6 +3,7 @@ import Link from "next/link";
 import { MapPin, ArrowRight, Phone, Mail } from "lucide-react";
 import PageHero from "@/components/shared/PageHero";
 import CTABlock from "@/components/shared/CTABlock";
+import GridFiller from "@/components/shared/GridFiller";
 import { LOCATIONS, SITE } from "@/lib/site";
 import { buildBreadcrumbSchema } from "@/lib/metadata";
 
@@ -54,15 +55,15 @@ export default function LocationsPage() {
                     </h2>
                   </div>
                   {loc.isHQ && (
-                    <span className="text-2xs font-bold uppercase tracking-wider text-accent bg-accent/10 px-2 py-0.5 rounded">
+                    <span className="text-2xs font-bold uppercase tracking-wider text-accent-ink bg-accent/10 px-2 py-0.5 rounded">
                       Main Office
                     </span>
                   )}
                 </div>
-                <p className="text-sm text-neutral-500 leading-relaxed mb-4">{loc.intro}</p>
+                <p className="text-sm text-neutral-600 leading-relaxed mb-4">{loc.intro}</p>
                 <div className="flex flex-wrap gap-1.5 mb-4">
                   {loc.keywords.map((kw) => (
-                    <span key={kw} className="text-2xs px-2 py-0.5 rounded bg-neutral-100 text-neutral-500">
+                    <span key={kw} className="text-2xs px-2 py-0.5 rounded bg-neutral-100 text-neutral-600">
                       {kw}
                     </span>
                   ))}
@@ -72,6 +73,15 @@ export default function LocationsPage() {
                 </span>
               </Link>
             ))}
+            {/* The head office card takes a full row on tablets, so it is not counted there */}
+            <GridFiller
+              count={LOCATIONS.length}
+              tabletCount={LOCATIONS.filter((l) => !l.isHQ).length}
+              title="Not in one of these areas?"
+              text="We serve clients across South Africa. Most of our work is done remotely via cloud platforms, email, and video calls."
+              label="Talk to us"
+              href="/contact"
+            />
           </div>
         </div>
       </section>
@@ -105,7 +115,7 @@ export default function LocationsPage() {
                 href="https://maps.google.com/?q=42+Hennie+Alberts+Street+Brackenhurst+Alberton+1448"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 mt-6 px-5 py-2.5 rounded-lg bg-accent hover:bg-accent-light text-white text-sm font-semibold transition-colors"
+                className="inline-flex items-center gap-2 mt-6 px-5 py-2.5 rounded-lg bg-accent hover:bg-accent-light text-brand-dark text-sm font-semibold transition-colors"
               >
                 <MapPin size={14} />
                 Get Directions on Google Maps

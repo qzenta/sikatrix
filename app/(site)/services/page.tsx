@@ -63,10 +63,10 @@ export default function ServicesPage() {
                       <h2 className="text-sm font-semibold text-neutral-900 mb-1 group-hover:text-brand transition-colors">
                         {service.title}
                       </h2>
-                      <p className="text-xs text-neutral-500 leading-relaxed">{service.summary}</p>
+                      <p className="text-sm text-neutral-600 leading-relaxed">{service.summary}</p>
                     </div>
                   </div>
-                  <p className="text-xs text-neutral-500 leading-relaxed mb-4">
+                  <p className="text-sm text-neutral-600 leading-relaxed mb-4">
                     {service.description}
                   </p>
                   <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-brand">

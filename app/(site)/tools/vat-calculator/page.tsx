@@ -96,7 +96,7 @@ export default function VatCalculatorPage() {
             </div>
 
             {/* Right rail */}
-            <div className="space-y-5">
+            <div className="space-y-5 lg:sticky lg:top-24">
 
               {/* VAT quick facts */}
               <div className="rounded-xl bg-brand-dark text-white p-5">
@@ -123,7 +123,7 @@ export default function VatCalculatorPage() {
 
               {/* Related tools */}
               <div className="card p-5">
-                <p className="text-2xs font-semibold uppercase tracking-widest text-accent mb-3">Related Tools</p>
+                <p className="text-2xs font-semibold uppercase tracking-widest text-accent-ink mb-3">Related Tools</p>
                 <ul className="space-y-2">
                   <li>
                     <Link href="/tools/tax-calculator" className="text-sm text-brand hover:underline">
@@ -134,12 +134,12 @@ export default function VatCalculatorPage() {
               </div>
 
               {/* CTA */}
-              <div className="rounded-xl bg-accent p-5 text-white">
+              <div className="rounded-xl bg-accent p-5 text-brand-dark">
                 <p className="text-sm font-semibold mb-1">VAT compliance concerns?</p>
-                <p className="text-xs text-white/80 mb-4 leading-relaxed">
+                <p className="text-sm mb-4 leading-relaxed">
                   We register businesses for VAT, file VAT201 returns, and handle SARS VAT audits.
                 </p>
-                <Link href="/contact" className="inline-flex items-center gap-2 bg-white text-accent text-xs font-bold px-4 py-2 rounded-lg hover:bg-white/90 transition-colors">
+                <Link href="/contact" className="inline-flex items-center gap-2 bg-brand-dark text-white text-sm font-semibold px-4 py-2 rounded-lg hover:bg-brand transition-colors">
                   Book free consultation →
                 </Link>
               </div>
@@ -161,7 +161,7 @@ export default function VatCalculatorPage() {
             ))}
           </div>
           <div className="mt-8 p-4 bg-white rounded-lg border border-neutral-200">
-            <p className="text-xs text-neutral-500 leading-relaxed">
+            <p className="text-sm text-neutral-600 leading-relaxed">
               <strong className="text-neutral-700">Source:</strong> All VAT rates and thresholds are sourced from the{" "}
               <a href="https://www.sars.gov.za/businesses-and-employers/vat/" target="_blank" rel="noopener noreferrer" className="text-brand hover:underline">
                 South African Revenue Service (SARS)

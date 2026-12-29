@@ -49,7 +49,7 @@ export default function HowItWorks() {
                 about="loose slips becoming one monthly page"
                 sizes="(max-width: 768px) 100vw, 700px"
               />
-              <p className="mt-2 text-xs text-neutral-500 text-center md:text-right">Example figures, not a real client.</p>
+              <p className="mt-2 text-xs text-neutral-600 text-center md:text-right">Example figures, not a real client.</p>
             </div>
           </div>
         </AnimateIn>
@@ -62,11 +62,11 @@ export default function HowItWorks() {
                   <div className="step-line hidden lg:block absolute top-7 left-[4.25rem] w-[calc(100%-3.5rem)] h-px bg-neutral-200" aria-hidden="true" />
                 )}
                 <div className="relative z-10">
-                  <div className="step-ring w-14 h-14 rounded-full border-2 border-brand bg-white text-accent font-bold flex items-center justify-center text-lg mb-4 mx-auto lg:mx-0">
+                  <div className="step-ring w-14 h-14 rounded-full border-2 border-brand bg-white text-accent-ink font-bold flex items-center justify-center text-lg mb-4 mx-auto lg:mx-0">
                     {step.number}
                   </div>
                   <h3 className="text-base font-semibold text-neutral-900 mb-2">{step.title}</h3>
-                  <p className="text-sm text-neutral-500 leading-relaxed">{step.desc}</p>
+                  <p className="text-sm text-neutral-600 leading-relaxed">{step.desc}</p>
                 </div>
               </div>
             </AnimateIn>

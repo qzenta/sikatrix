@@ -13,7 +13,7 @@ function ReviewList({ duplicate = false }: { duplicate?: boolean }) {
             ))}
           </div>
           <blockquote className="text-xs text-neutral-700 leading-snug flex-1">{r.text}</blockquote>
-          <figcaption className="mt-2 text-[11px] text-neutral-500">
+          <figcaption className="mt-2 text-2xs text-neutral-600">
             <span className="block font-semibold text-neutral-900 text-xs">{r.name}</span>
             Google review, {r.date}
           </figcaption>

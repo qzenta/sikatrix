@@ -76,7 +76,7 @@ export default function LeadMagnet() {
                 <h3 className="text-lg font-semibold text-neutral-900 mb-2">
                   Checklist on its way!
                 </h3>
-                <p className="text-sm text-neutral-500">
+                <p className="text-sm text-neutral-600">
                   Check your inbox. We've also added you to our monthly tax tips newsletter.
                 </p>
               </div>
@@ -85,7 +85,7 @@ export default function LeadMagnet() {
                 <h3 className="text-base font-semibold text-neutral-900 mb-1">
                   Get the free checklist
                 </h3>
-                <p className="text-xs text-neutral-500 mb-5">
+                <p className="text-xs text-neutral-600 mb-5">
                   Delivered instantly. No spam, ever.
                 </p>
                 <form onSubmit={handleSubmit} className="space-y-3">
@@ -135,7 +135,7 @@ export default function LeadMagnet() {
                     )}
                   </button>
                 </form>
-                <p className="text-2xs text-neutral-400 mt-3 text-center leading-relaxed">
+                <p className="text-2xs text-neutral-600 mt-3 text-center leading-relaxed">
                   By submitting you agree to our{" "}
                   <a href="/privacy-policy" className="underline hover:text-brand">
                     Privacy Policy

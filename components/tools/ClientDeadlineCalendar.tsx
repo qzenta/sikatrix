@@ -29,7 +29,7 @@ function formatDate(iso: string): string {
 }
 
 const field = "mt-1 w-full rounded-lg border border-neutral-200 px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand";
-const label = "block text-xs font-semibold text-neutral-500 uppercase tracking-wider";
+const label = "block text-xs font-semibold text-neutral-600 uppercase tracking-wider";
 
 export default function ClientDeadlineCalendar() {
   const [name, setName] = useState("");
@@ -166,7 +166,7 @@ export default function ClientDeadlineCalendar() {
           )}
         </div>
         {!company && (
-          <p className="text-xs text-neutral-500">Trusts and individuals use the 28/29 February year-end, so their dates follow the SARS calendar.</p>
+          <p className="text-xs text-neutral-600">Trusts and individuals use the 28/29 February year-end, so their dates follow the SARS calendar.</p>
         )}
 
         <div className="flex flex-wrap items-center justify-between gap-3 border-t border-neutral-100 pt-5">
@@ -177,7 +177,7 @@ export default function ClientDeadlineCalendar() {
             type="button"
             onClick={download}
             disabled={upcoming.length === 0}
-            className="inline-flex items-center gap-2 bg-accent text-white text-sm font-semibold px-4 py-2 rounded-lg hover:bg-accent/90 disabled:opacity-50"
+            className="inline-flex items-center gap-2 bg-accent text-brand-dark text-sm font-semibold px-4 py-2 rounded-lg hover:bg-accent/90 disabled:opacity-50"
           >
             <Download size={16} /> Download calendar (.ics)
           </button>
@@ -189,13 +189,13 @@ export default function ClientDeadlineCalendar() {
               <p className="text-xs font-semibold text-brand w-32 flex-shrink-0">{formatDate(d.date)}</p>
               <div>
                 <p className="text-sm font-medium text-neutral-900">{d.title}{d.indicative ? " (indicative)" : ""}</p>
-                <p className="text-xs text-neutral-500">{d.description}</p>
+                <p className="text-xs text-neutral-600">{d.description}</p>
               </div>
             </li>
           ))}
         </ol>
         {upcoming.length > 12 && (
-          <p className="text-xs text-neutral-500">Showing the next 12. The download includes all {upcoming.length}, each with a reminder 7 days before.</p>
+          <p className="text-xs text-neutral-600">Showing the next 12. The download includes all {upcoming.length}, each with a reminder 7 days before.</p>
         )}
 
         <div className="flex gap-2 rounded-lg bg-neutral-50 border border-neutral-200 p-3 text-xs text-neutral-600">

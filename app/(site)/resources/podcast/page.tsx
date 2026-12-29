@@ -2,7 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, Headphones, Clock } from "lucide-react";
+import GuideCards from "@/components/blog/GuideCards";
+import CTABlock from "@/components/shared/CTABlock";
 import PageHero from "@/components/shared/PageHero";
+import { getLatestPosts, getPostBySlug } from "@/lib/blog";
 import { getAllEpisodes, isEpisodePublished } from "@/lib/podcast";
 import { SITE } from "@/lib/site";
 import { buildBreadcrumbSchema } from "@/lib/metadata";
@@ -20,6 +23,11 @@ export const metadata: Metadata = {
 export default function PodcastIndexPage() {
   const episodes = getAllEpisodes();
   const anyUnpublished = episodes.some((ep) => !isEpisodePublished(ep));
+  // Each episode's own source articles first, then the newest guides, three in all
+  const articles = [...new Set([...episodes.flatMap((ep) => ep.sourceArticles), ...getLatestPosts(3).map((p) => p.slug)])]
+    .map((slug) => getPostBySlug(slug))
+    .filter((p): p is NonNullable<typeof p> => p !== null)
+    .slice(0, 3);
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: "Home", url: SITE.url },
     { name: "Resources", url: `${SITE.url}/resources` },
@@ -49,12 +57,13 @@ export default function PodcastIndexPage() {
         crumbs={[{ label: "Resources", href: "/resources" }, { label: "Podcast" }]}
       />
 
-      <section className="py-14">
-        <div className="container-page max-w-3xl mx-auto">
-          <div className="flex justify-end mb-4">
+      <section className="border-t border-neutral-200 bg-neutral-100 py-10 md:py-14">
+        <div className="container-page">
+          <div className="mb-5 flex items-end justify-between gap-4">
+            <h2 className="section-title">Episodes</h2>
             <a
               href="/resources/podcast/feed.xml"
-              className="inline-flex items-center gap-1.5 text-xs font-medium text-neutral-500 hover:text-brand transition-colors"
+              className="inline-flex items-center gap-1.5 text-sm font-medium text-brand hover:underline"
             >
               <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M6.18 15.64a2.18 2.18 0 0 1 2.18 2.18C8.36 19 7.38 20 6.18 20 5 20 4 19 4 17.82a2.18 2.18 0 0 1 2.18-2.18M4 4.44A15.56 15.56 0 0 1 19.56 20h-2.83A12.73 12.73 0 0 0 4 7.27zm0 5.66a9.9 9.9 0 0 1 9.9 9.9h-2.83A7.07 7.07 0 0 0 4 12.93z" />
@@ -63,48 +72,64 @@ export default function PodcastIndexPage() {
             </a>
           </div>
           {episodes.length === 0 ? (
-            <p className="text-sm text-neutral-500">No episodes yet.</p>
+            <p className="text-sm text-neutral-600">No episodes yet.</p>
           ) : (
             <div className="space-y-5">
               {episodes.map((ep) => (
                 <Link
                   key={ep.slug}
                   href={`/resources/podcast/${ep.slug}`}
-                  className="card p-5 flex gap-4 items-start hover:border-brand/30 transition-colors group"
+                  className="card p-5 sm:p-7 flex gap-4 sm:gap-7 items-start hover:border-brand/30 transition-colors group"
                 >
-                  <div className="w-20 h-20 rounded-lg overflow-hidden flex-shrink-0 bg-neutral-100 relative">
+                  <div className="w-20 h-20 sm:w-40 sm:h-40 rounded-lg overflow-hidden flex-shrink-0 bg-neutral-100 relative">
                     {ep.featuredImage && (
                       <Image
                         src={ep.featuredImage}
                         alt={ep.featuredImageAlt || ep.title}
                         fill
                         className="object-cover"
-                        sizes="80px"
+                        sizes="(max-width: 640px) 80px, 160px"
                       />
                     )}
                   </div>
                   <div className="min-w-0">
-                    <span className="inline-flex items-center gap-1 text-2xs font-semibold uppercase tracking-widest text-accent mb-1.5">
-                      <Headphones size={9} /> Episode {ep.episodeNumber}
+                    <span className="inline-flex items-center gap-1 text-2xs font-semibold uppercase tracking-widest text-accent-ink mb-1.5">
+                      <Headphones size={12} /> Episode {ep.episodeNumber}
                     </span>
-                    <h2 className="text-sm font-semibold text-neutral-900 group-hover:text-brand transition-colors leading-snug mb-1.5">
+                    <h3 className="text-base sm:text-xl font-semibold text-neutral-900 group-hover:text-brand transition-colors leading-snug mb-2">
                       {ep.title}
-                    </h2>
-                    <p className="text-xs text-neutral-500 leading-relaxed line-clamp-2 mb-2">
+                    </h3>
+                    <p className="text-sm sm:text-base text-neutral-600 leading-relaxed line-clamp-3 sm:line-clamp-none mb-3">
                       {ep.description}
                     </p>
-                    <span className="inline-flex items-center gap-1 text-2xs text-neutral-400">
-                      <Clock size={9} /> {ep.duration}
+                    <span className="inline-flex items-center gap-1 text-2xs text-neutral-600">
+                      <Clock size={12} /> {ep.duration}
                     </span>
                   </div>
                   <ArrowRight
                     size={15}
-                    className="text-brand mt-1 flex-shrink-0 ml-auto opacity-0 group-hover:opacity-100 transition-opacity"
+                    className="text-brand mt-1 flex-shrink-0 ml-auto"
                   />
                 </Link>
               ))}
             </div>
           )}
+        </div>
+      </section>
+
+      {articles.length > 0 && (
+        <section className="border-t border-neutral-200 bg-white py-10 md:py-14">
+          <div className="container-page">
+            <span className="section-label">Related Reading</span>
+            <h2 className="section-title mt-2 mb-7">Read the articles behind the episodes</h2>
+            <GuideCards posts={articles} />
+          </div>
+        </section>
+      )}
+
+      <section className="border-t border-neutral-200 bg-neutral-50 py-14">
+        <div className="container-page">
+          <CTABlock />
         </div>
       </section>
     </>

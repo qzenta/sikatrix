@@ -29,7 +29,7 @@ export default function CTABlock({
   const textColor =
     variant === "light" ? "text-neutral-900" : "text-white";
   const subtitleColor =
-    variant === "light" ? "text-neutral-500" : "text-brand-100";
+    variant === "light" ? "text-neutral-600" : "text-brand-100";
 
   return (
     <section className={`${bg} rounded-2xl p-8 md:p-12`}>

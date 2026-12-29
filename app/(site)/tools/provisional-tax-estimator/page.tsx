@@ -91,7 +91,7 @@ export default function ProvisionalTaxPage() {
               <ProvisionalTaxCalculator />
             </div>
 
-            <div className="space-y-5">
+            <div className="space-y-5 lg:sticky lg:top-24">
               {/* Key dates */}
               <div className="rounded-xl bg-brand-dark text-white p-5">
                 <p className="text-2xs font-semibold uppercase tracking-widest text-accent-light mb-4">IRP6 Key Dates</p>
@@ -102,7 +102,7 @@ export default function ProvisionalTaxPage() {
                     { date: "30 Sep 2027", label: "3rd period (voluntary)", sub: "top-up to avoid interest" },
                   ].map((item) => (
                     <li key={item.date} className="flex gap-3 items-start pb-3 border-b border-white/10 last:border-0 last:pb-0">
-                      <span className="text-2xs font-semibold text-accent bg-accent/20 px-2 py-1 rounded flex-shrink-0 mt-0.5 whitespace-nowrap">{item.date}</span>
+                      <span className="text-2xs font-semibold text-accent-ink bg-accent/20 px-2 py-1 rounded flex-shrink-0 mt-0.5 whitespace-nowrap">{item.date}</span>
                       <div>
                         <div className="text-xs font-medium text-white">{item.label}</div>
                         <div className="text-2xs text-brand-100 mt-0.5">{item.sub}</div>
@@ -124,19 +124,19 @@ export default function ProvisionalTaxPage() {
 
               {/* Related tools */}
               <div className="card p-5">
-                <p className="text-2xs font-semibold uppercase tracking-widest text-accent mb-3">Related Tools</p>
+                <p className="text-2xs font-semibold uppercase tracking-widest text-accent-ink mb-3">Related Tools</p>
                 <ul className="space-y-2">
                   <li><Link href="/tools/tax-calculator" className="text-sm text-brand hover:underline">Income Tax Calculator →</Link></li>
                   <li><Link href="/tools/vat-calculator" className="text-sm text-brand hover:underline">VAT Calculator →</Link></li>
                 </ul>
               </div>
 
-              <div className="rounded-xl bg-accent p-5 text-white">
+              <div className="rounded-xl bg-accent p-5 text-brand-dark">
                 <p className="text-sm font-semibold mb-1">Need accurate provisional tax?</p>
-                <p className="text-xs text-white/80 mb-4 leading-relaxed">
+                <p className="text-sm mb-4 leading-relaxed">
                   We calculate, file, and manage your IRP6 submissions — 1st and 2nd period, every year.
                 </p>
-                <Link href="/contact" className="inline-flex items-center gap-2 bg-white text-accent text-xs font-bold px-4 py-2 rounded-lg hover:bg-white/90 transition-colors">
+                <Link href="/contact" className="inline-flex items-center gap-2 bg-brand-dark text-white text-sm font-semibold px-4 py-2 rounded-lg hover:bg-brand transition-colors">
                   Book free consultation →
                 </Link>
               </div>

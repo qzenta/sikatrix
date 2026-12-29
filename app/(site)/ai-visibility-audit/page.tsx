@@ -105,50 +105,56 @@ export default function AiVisibilityAuditPage() {
       </section>
 
       <section className="py-12 md:py-16 bg-neutral-50">
-        <div className="container-page max-w-4xl">
-          <h2 className="text-xl font-semibold text-neutral-900 mb-6">What we check every month</h2>
-          <div className="grid sm:grid-cols-2 gap-5">
+        <div className="container-page">
+          <h2 className="section-title mb-7">What we check every month</h2>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {CHECKS.map((c) => (
               <div key={c.title} className="card p-5">
-                <p className="text-2xs font-semibold uppercase tracking-widest text-accent mb-1">{c.area}</p>
+                <p className="text-2xs font-semibold uppercase tracking-widest text-accent-ink mb-1">{c.area}</p>
                 <p className="flex items-center gap-2 text-sm font-semibold text-neutral-900 mb-2">
-                  <CheckCircle size={16} className="text-accent flex-shrink-0" /> {c.title}
+                  <CheckCircle size={16} className="text-accent-ink flex-shrink-0" /> {c.title}
                 </p>
                 <p className="text-sm text-neutral-600 leading-relaxed">{c.text}</p>
               </div>
             ))}
           </div>
 
-          <h2 className="text-xl font-semibold text-neutral-900 mt-12 mb-4">What you get</h2>
-          <p className="text-sm text-neutral-600 leading-relaxed max-w-3xl">
-            A one-page report: what is wrong, what to fix first, and what changed since last month, set out under the four areas
-            above. Daniel Amoah reviews every finding before the report reaches you, and findings you have already reviewed are
-            shown apart from new ones.
-          </p>
-
-          <h2 className="text-xl font-semibold text-neutral-900 mt-12 mb-4">Price</h2>
-          <ul className="space-y-2 text-sm text-neutral-700">
-            <li><strong>First baseline report:</strong> free, so you see your own findings before you pay anything.</li>
-            <li><strong>Monthly audit:</strong> R499 per website per month.</li>
-            <li><strong>Payment:</strong> by invoice and EFT only. We do not take card payments.</li>
-            <li><strong>Not included:</strong> fixing what we find. You or your web developer make the changes.</li>
-          </ul>
-
-          <h2 className="text-xl font-semibold text-neutral-900 mt-12 mb-4">We ran it on our own site first</h2>
-          <p className="text-sm text-neutral-600 leading-relaxed max-w-3xl">
-            The weekly figure check found that our own VAT calculator page still gave the voluntary VAT registration minimum
-            as R50,000. The figure has been R120,000 since 1 April 2026. We corrected the page in December 2026.
-          </p>
+          <div className="mt-8 grid gap-5 lg:grid-cols-3">
+            <div className="rounded-xl border border-neutral-200 bg-white p-7">
+              <h2 className="mb-3 text-xl font-semibold text-neutral-900">What you get</h2>
+              <p className="text-base text-neutral-700 leading-relaxed">
+                A one-page report: what is wrong, what to fix first, and what changed since last month, set out under the four areas
+                above. Daniel Amoah reviews every finding before the report reaches you, and findings you have already reviewed are
+                shown apart from new ones.
+              </p>
+            </div>
+            <div className="rounded-xl bg-gradient-to-br from-brand to-brand-dark p-7 text-white">
+              <h2 className="mb-3 text-xl font-semibold text-white">Price</h2>
+              <ul className="space-y-3 text-base leading-relaxed text-brand-100">
+                <li><strong className="text-white">First baseline report:</strong> free, so you see your own findings before you pay anything.</li>
+                <li><strong className="text-white">Monthly audit:</strong> R499 per website per month.</li>
+                <li><strong className="text-white">Payment:</strong> by invoice and EFT only. We do not take card payments.</li>
+                <li><strong className="text-white">Not included:</strong> fixing what we find. You or your web developer make the changes.</li>
+              </ul>
+            </div>
+            <div className="rounded-xl border border-neutral-200 bg-white p-7">
+              <h2 className="mb-3 text-xl font-semibold text-neutral-900">We ran it on our own site first</h2>
+              <p className="text-base text-neutral-700 leading-relaxed">
+                The weekly figure check found that our own VAT calculator page still gave the voluntary VAT registration minimum
+                as R50,000. The figure has been R120,000 since 1 April 2026. We corrected the page in December 2026.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 
       <section className="py-14 bg-neutral-100 border-t border-neutral-200">
-        <div className="container-page max-w-3xl">
-          <h2 className="text-xl font-semibold text-neutral-900 mb-8">Frequently asked questions</h2>
-          <div className="space-y-6">
+        <div className="container-page">
+          <h2 className="section-title mb-7">Frequently asked questions</h2>
+          <div className="grid gap-5 md:grid-cols-2">
             {FAQS.map((item) => (
-              <div key={item.question} className="border-b border-neutral-200 pb-6">
-                <h3 className="text-sm font-semibold text-neutral-900 mb-2">{item.question}</h3>
+              <div key={item.question} className="rounded-xl border border-neutral-200 bg-white p-6">
+                <h3 className="text-base font-semibold text-neutral-900 mb-2">{item.question}</h3>
                 <p className="text-sm text-neutral-600 leading-relaxed">{item.answer}</p>
               </div>
             ))}

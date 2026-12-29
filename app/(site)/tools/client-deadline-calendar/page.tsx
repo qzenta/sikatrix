@@ -88,21 +88,21 @@ export default function ClientDeadlineCalendarPage() {
             <div className="lg:col-span-2">
               <ClientDeadlineCalendar />
             </div>
-            <div className="space-y-5">
+            <div className="space-y-5 lg:sticky lg:top-24">
               <div className="card p-5">
-                <p className="text-2xs font-semibold uppercase tracking-widest text-accent mb-3">Related Tools</p>
+                <p className="text-2xs font-semibold uppercase tracking-widest text-accent-ink mb-3">Related Tools</p>
                 <ul className="space-y-2">
                   <li><Link href="/tools/sars-compliance-calendar" className="text-sm text-brand hover:underline">SARS Compliance Calendar →</Link></li>
                   <li><Link href="/tools/vat201-checker" className="text-sm text-brand hover:underline">VAT201 Return Checker →</Link></li>
                   <li><Link href="/tools/provisional-tax-estimator" className="text-sm text-brand hover:underline">Provisional Tax Estimator →</Link></li>
                 </ul>
               </div>
-              <div className="rounded-xl bg-accent p-5 text-white">
+              <div className="rounded-xl bg-accent p-5 text-brand-dark">
                 <p className="text-sm font-semibold mb-1">Rather not track it yourself?</p>
-                <p className="text-xs text-white/80 mb-4 leading-relaxed">
+                <p className="text-sm mb-4 leading-relaxed">
                   We file VAT201, EMP201, provisional tax, ITR14 and CIPC returns for our clients.
                 </p>
-                <Link href="/contact" className="inline-flex items-center gap-2 bg-white text-accent text-xs font-bold px-4 py-2 rounded-lg hover:bg-white/90 transition-colors">
+                <Link href="/contact" className="inline-flex items-center gap-2 bg-brand-dark text-white text-sm font-semibold px-4 py-2 rounded-lg hover:bg-brand transition-colors">
                   Book free consultation →
                 </Link>
               </div>
@@ -114,7 +114,7 @@ export default function ClientDeadlineCalendarPage() {
 
       <section id="practice-feeds" className="py-14 bg-white border-t border-neutral-200">
         <div className="container-page max-w-3xl">
-          <span className="text-xs font-semibold uppercase tracking-widest text-accent border-b-2 border-accent pb-0.5 inline-block mb-2">For accounting practices</span>
+          <span className="text-xs font-semibold uppercase tracking-widest text-accent-ink border-b-2 border-accent pb-0.5 inline-block mb-2">For accounting practices</span>
           <h2 className="text-xl font-semibold text-neutral-900 mt-2 mb-3">Practice Deadline Feeds: every client in one live calendar</h2>
           <p className="text-sm text-neutral-600 leading-relaxed mb-4">
             Instead of one file per client, subscribe once in Google, Outlook or Apple Calendar and see every client&apos;s SARS and CIPC

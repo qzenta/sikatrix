@@ -300,7 +300,7 @@ export default async function BlogPostPage({
                 </p>
                 <Link
                   href="/contact"
-                  className="inline-flex items-center gap-2 bg-accent text-white text-sm font-semibold px-5 py-2.5 rounded-md hover:bg-accent-dark transition-colors"
+                  className="inline-flex items-center gap-2 bg-accent text-brand-dark text-sm font-semibold px-5 py-2.5 rounded-md hover:bg-accent-light transition-colors"
                 >
                   Book Free Consultation <ArrowRight size={13} />
                 </Link>
@@ -320,7 +320,7 @@ export default async function BlogPostPage({
                 <div className="min-w-0">
                   <p className="text-sm font-semibold text-neutral-900 mb-0.5">Daniel Amoah</p>
                   <p className="text-xs text-brand font-medium mb-2">SAIPA Professional Accountant (SA) · SARS Tax Practitioner · IBASA Member</p>
-                  <p className="text-xs text-neutral-500 leading-relaxed">
+                  <p className="text-sm text-neutral-600 leading-relaxed">
                     Daniel founded Sikatrix Business Accountants to give Gauteng&apos;s growing businesses access to SAIPA-registered accounting. In practice since 2017, he specialises in tax compliance, annual financial statements, and cloud accounting for SMEs across Alberton and Johannesburg.
                   </p>
                   <Link href="/about" className="inline-flex items-center gap-1 text-xs text-brand hover:underline mt-2 font-medium">
@@ -336,7 +336,7 @@ export default async function BlogPostPage({
                     {post.tags.map((tag) => (
                       <span
                         key={tag}
-                        className="text-xs text-neutral-500 bg-neutral-100 px-3 py-1 rounded-full"
+                        className="text-xs text-neutral-600 bg-neutral-100 px-3 py-1 rounded-full"
                       >
                         #{tag}
                       </span>
@@ -407,7 +407,7 @@ export default async function BlogPostPage({
                         className="text-brand mt-0.5 flex-shrink-0"
                       />
                       <div>
-                        <span className="text-2xs text-neutral-400 block mb-1">
+                        <span className="text-2xs text-neutral-600 block mb-1">
                           ← Previous
                         </span>
                         <span className="text-xs font-semibold text-neutral-800 group-hover:text-brand transition-colors leading-snug">
@@ -424,7 +424,7 @@ export default async function BlogPostPage({
                       className="card p-4 group flex items-start gap-3 text-right justify-end hover:border-brand/30 transition-colors"
                     >
                       <div>
-                        <span className="text-2xs text-neutral-400 block mb-1">
+                        <span className="text-2xs text-neutral-600 block mb-1">
                           Next →
                         </span>
                         <span className="text-xs font-semibold text-neutral-800 group-hover:text-brand transition-colors leading-snug">
@@ -456,7 +456,7 @@ export default async function BlogPostPage({
                 <h3 className="text-sm font-semibold text-neutral-900 mb-2">
                   Talk to an accountant
                 </h3>
-                <p className="text-xs text-neutral-500 mb-4">
+                <p className="text-xs text-neutral-600 mb-4">
                   Questions about {post.category.toLowerCase()}? Book a free
                   30-minute consultation.
                 </p>
@@ -482,7 +482,7 @@ export default async function BlogPostPage({
                       if (catPosts.length === 0) return null;
                       return (
                         <div key={cat}>
-                          <span className="text-2xs font-semibold uppercase tracking-widest text-accent block mb-2">
+                          <span className="text-2xs font-semibold uppercase tracking-widest text-accent-ink block mb-2">
                             {cat}
                           </span>
                           <ul className="space-y-3">

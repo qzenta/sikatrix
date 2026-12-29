@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Calculator, Percent, CalendarClock, CalendarPlus, FileCheck, ClipboardList, ArrowRight, Layers } from "lucide-react";
 import PageHero from "@/components/shared/PageHero";
 import CTABlock from "@/components/shared/CTABlock";
+import GridFiller from "@/components/shared/GridFiller";
 import { SITE } from "@/lib/site";
 import { buildBreadcrumbSchema } from "@/lib/metadata";
 
@@ -116,6 +117,8 @@ export default function ToolsPage() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {LIVE_TOOLS.map((tool) => {
               const Icon = tool.icon;
+              // White on the brand gold is hard to read, so gold bands take navy text
+              const onGold = tool.accent === "bg-accent";
               return (
                 <Link
                   key={tool.title}
@@ -123,22 +126,22 @@ export default function ToolsPage() {
                   className="group relative card overflow-hidden flex flex-col hover:shadow-lg transition-all duration-200 hover:-translate-y-0.5"
                 >
                   {/* Coloured top band */}
-                  <div className={`${tool.accent} px-6 pt-5 pb-6`}>
+                  <div className={`${tool.accent} px-6 pt-5 pb-6 ${onGold ? "text-brand-dark" : "text-white"}`}>
                     <div className="flex items-start justify-between mb-4">
-                      <div className="w-11 h-11 rounded-xl bg-white/15 flex items-center justify-center">
-                        <Icon size={20} className="text-white" />
+                      <div className={`w-11 h-11 rounded-xl flex items-center justify-center ${onGold ? "bg-brand-dark/10" : "bg-white/15"}`}>
+                        <Icon size={20} className={onGold ? "text-brand-dark" : "text-white"} />
                       </div>
                       <div className="text-right">
-                        <div className="text-xl font-bold text-white">{tool.stat}</div>
-                        <div className="text-2xs text-white/70">{tool.statLabel}</div>
+                        <div className={`text-xl font-bold ${onGold ? "text-brand-dark" : "text-white"}`}>{tool.stat}</div>
+                        <div className="text-2xs">{tool.statLabel}</div>
                       </div>
                     </div>
-                    <h2 className="text-base font-bold text-white leading-snug">{tool.title}</h2>
+                    <h2 className="text-base font-bold leading-snug">{tool.title}</h2>
                   </div>
 
                   {/* Body */}
                   <div className="flex flex-col flex-1 p-6 bg-white">
-                    <p className="text-sm text-neutral-500 leading-relaxed flex-1">{tool.description}</p>
+                    <p className="text-sm text-neutral-600 leading-relaxed flex-1">{tool.description}</p>
                     <div className="flex items-center gap-1.5 mt-5 text-sm font-semibold text-brand group-hover:gap-3 transition-all">
                       Open calculator <ArrowRight size={14} />
                     </div>
@@ -146,6 +149,13 @@ export default function ToolsPage() {
                 </Link>
               );
             })}
+            <GridFiller
+              count={LIVE_TOOLS.length}
+              title="Rather have an accountant do it for you?"
+              text="Book a free 30-minute consultation. No obligation. Just straight answers about your compliance and tax position."
+              label="Book Free Consultation"
+              href="/contact"
+            />
           </div>
         </div>
       </section>
@@ -154,7 +164,7 @@ export default function ToolsPage() {
       <section className="py-14 bg-white border-t border-neutral-200">
         <div className="container-page">
           <div className="max-w-3xl">
-            <span className="text-xs font-semibold uppercase tracking-widest text-accent border-b-2 border-accent pb-0.5 inline-block mb-2">For accounting practices</span>
+            <span className="text-xs font-semibold uppercase tracking-widest text-accent-ink border-b-2 border-accent pb-0.5 inline-block mb-2">For accounting practices</span>
             <h2 className="text-2xl font-bold text-neutral-900 mt-2 mb-3">Tools built for firms, not just their clients</h2>
             <p className="text-sm text-neutral-600 leading-relaxed mb-6">
               Check a client&apos;s VAT201 before it goes to SARS, put a client&apos;s deadlines straight into your calendar,
@@ -164,19 +174,19 @@ export default function ToolsPage() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
             <Link href="/tools/vat201-checker" className="card p-6 hover:border-brand transition-colors">
               <h3 className="text-sm font-semibold text-neutral-900 mb-1.5">VAT201 Return Checker</h3>
-              <p className="text-xs text-neutral-600 leading-relaxed">Free. Catches arithmetic and output tax errors before submission.</p>
+              <p className="text-sm text-neutral-600 leading-relaxed">Free. Catches arithmetic and output tax errors before submission.</p>
             </Link>
             <Link href="/tools/client-deadline-calendar" className="card p-6 hover:border-brand transition-colors">
               <h3 className="text-sm font-semibold text-neutral-900 mb-1.5">Client Deadline Calendar</h3>
-              <p className="text-xs text-neutral-600 leading-relaxed">Free for one client. Practice feeds for your whole client list from R299 per month.</p>
+              <p className="text-sm text-neutral-600 leading-relaxed">Free for one client. Practice feeds for your whole client list from R299 per month.</p>
             </Link>
             <Link href="/tools/vat201-bulk-checker" className="card p-6 hover:border-brand transition-colors">
               <h3 className="text-sm font-semibold text-neutral-900 mb-1.5">Bulk VAT201 Checker</h3>
-              <p className="text-xs text-neutral-600 leading-relaxed">Check a batch of client returns at once. R249 per month per firm, first 3 returns per batch free.</p>
+              <p className="text-sm text-neutral-600 leading-relaxed">Check a batch of client returns at once. R249 per month per firm, first 3 returns per batch free.</p>
             </Link>
             <Link href="/ai-visibility-audit" className="card p-6 border-2 border-brand/30 hover:border-brand transition-colors">
               <h3 className="text-sm font-semibold text-neutral-900 mb-1.5">AI Visibility Audit</h3>
-              <p className="text-xs text-neutral-600 leading-relaxed">First report free, then R499 per website per month.</p>
+              <p className="text-sm text-neutral-600 leading-relaxed">First report free, then R499 per website per month.</p>
             </Link>
           </div>
         </div>
