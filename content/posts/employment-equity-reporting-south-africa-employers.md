@@ -9,8 +9,8 @@ tags:
   - EEA4
   - compliance
   - payroll
-featuredImage: "/photos/blog/tax-computation-documents.jpg"
-featuredImageAlt: "Hand ticking items off a handwritten checklist in a grid notebook"
+featuredImage: "/photos/blog/employment-equity-hero.jpg"
+featuredImageAlt: "Illustration of a chart of staff at four levels, between an EEA2 form and a calendar page showing 15 January"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"

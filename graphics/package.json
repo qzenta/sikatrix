@@ -1,0 +1,13 @@
+{
+  "name": "sikatrix-article-graphics",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Source for the drawn graphics in public/photos/blog. Not part of the website build.",
+  "scripts": {
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.66.1"
+  }
+}

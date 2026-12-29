@@ -73,7 +73,7 @@ Exclude from the figure:
 
 Getting this figure right matters. Overstating it inflates your assessment. Understating it creates a discrepancy the Fund can later correct, with penalties.
 
-[img]/photos/blog/tax-computation-documents.jpg|A hand writing in a squared notebook with a tick-box checklist|Your ROE earnings figure comes directly from your payroll records for the period 1 March to 28 or 29 February
+[graphic]/photos/blog/roe-year-to-figure.png|Column chart of an example payroll from March to February, with a December bonus, leading to one total earnings figure that is submitted by 30 June|Your ROE earnings figure comes directly from your payroll records for the period 1 March to 28 or 29 February|1200x1299
 
 ## How to Submit the ROE
 

@@ -9,8 +9,8 @@ tags:
   - Pty-Ltd
   - compliance
   - SME
-featuredImage: "/photos/blog/tax-computation-documents.jpg"
-featuredImageAlt: "A hand writing in a squared notebook with a tick-box checklist"
+featuredImage: "/photos/blog/company-registration-hero.jpg"
+featuredImageAlt: "Illustration of an office building with a (Pty) Ltd sign, between a signed MOI and a certificate with a gold seal"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"

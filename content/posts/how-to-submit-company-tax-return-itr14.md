@@ -73,7 +73,7 @@ Note that provisional tax payments (IRP6) are due before the final ITR14. The fi
 
 Prepare the following before opening the ITR14 on eFiling: your Annual Financial Statements (signed and finalised for the financial year), a tax computation showing the move from accounting profit to taxable income, a fixed asset register (for Section 12C, 11(e), or 12E wear-and-tear allowance claims), schedules for any assessed losses brought forward from prior years, details of any dividends received or paid, and records of any controlled foreign company (CFC) interests if applicable. The ITR14 cannot be accurately completed from bank statements alone. You need finalised, IFRS-compliant financial statements.
 
-[img]/photos/blog/tax-computation-documents.jpg|A hand writing in a squared notebook with a tick-box checklist|Your signed Annual Financial Statements and a formal tax computation are the two non-negotiable inputs for an accurate ITR14
+[graphic]/photos/blog/itr14-tax-computation.png|Waterfall chart for an example company: accounting profit of R500,000, plus R90,000 depreciation, plus R30,000 fines and provisions, less R70,000 wear and tear, gives taxable income of R550,000 and company tax of R148,500 at 27%|Your signed Annual Financial Statements and a formal tax computation are the two non-negotiable inputs for an accurate ITR14|1200x1556
 
 ## Step 1: Access the ITR14 on eFiling
 

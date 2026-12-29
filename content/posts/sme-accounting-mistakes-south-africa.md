@@ -9,8 +9,8 @@ tags:
   - accounting
   - small-business
   - cash-flow
-featuredImage: "/photos/blog/payroll-reconciliation-dual-screens.jpg"
-featuredImageAlt: "Laptop showing a candlestick price chart, with a hand on the trackpad"
+featuredImage: "/photos/blog/profit-vs-cash-hero.jpg"
+featuredImageAlt: "Illustration of a chart where the profit bars rise while the line for cash in the bank falls below zero, between a receipt and a VAT letter"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"

@@ -6,8 +6,8 @@ category: "Bookkeeping"
 tags:
   - compliance
   - sme
-featuredImage: "/photos/blog/tax-computation-documents.jpg"
-featuredImageAlt: "A hand writing in a squared notebook with a tick-box checklist"
+featuredImage: "/photos/blog/annual-financial-statements-hero.jpg"
+featuredImageAlt: "Illustration of a balance sheet chart where the assets column is as tall as the equity and liabilities column, beside a bound report and gold coins"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"

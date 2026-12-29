@@ -52,7 +52,7 @@ To qualify for voluntary registration, you must be able to demonstrate that you 
 
 Voluntary registration is not always beneficial. If most of your customers are end-consumers (not VAT vendors), adding 15% VAT to your prices makes you more expensive relative to non-registered competitors. Assess your customer base before registering voluntarily.
 
-[img]/photos/blog/tax-computation-documents.jpg|A hand writing in a squared notebook with a tick-box checklist|Every VAT vendor must issue valid tax invoices showing their VAT registration number. SARS can disallow input claims without them
+[graphic]/photos/blog/valid-tax-invoice.png|Example tax invoice for R11,500 with seven numbered parts: the words tax invoice, the seller's details, the buyer's details, the invoice number and date, the description, the quantity, and the price with VAT and total|Every VAT vendor must issue valid tax invoices showing their VAT registration number. SARS can disallow input claims without them|1200x1893
 
 ## How to Register for VAT with SARS
 

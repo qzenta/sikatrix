@@ -8,8 +8,8 @@ tags:
   - personal-finance
   - SARS
   - tax-planning
-featuredImage: "/photos/blog/tax-computation-documents.jpg"
-featuredImageAlt: "A hand writing in a squared notebook with a tick-box checklist"
+featuredImage: "/photos/blog/gifts-and-tax-hero.jpg"
+featuredImageAlt: "Illustration of a blue gift box with a gold bow between a donation form and stacks of gold coins"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
