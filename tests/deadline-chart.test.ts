@@ -6,7 +6,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import DeadlineChart, { TOTAL, YEAR } from "../components/home/DeadlineChart";
 import { generateClientDeadlines } from "../lib/rules/client-calendar";
 
-const html = renderToStaticMarkup(createElement(DeadlineChart));
+const html = renderToStaticMarkup(createElement(DeadlineChart, { note: "Deadlines tracked" }));
 const css = fs.readFileSync(path.resolve(__dirname, "../app/globals.css"), "utf8");
 
 describe("hero deadline chart", () => {

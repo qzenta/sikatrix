@@ -41,12 +41,12 @@ const TALLEST = Math.max(...YEAR.map((m) => m.due.length));
  * (deadline-* in globals.css): it stops by itself, and under reduced motion the finished
  * chart is simply there.
  */
-export default function DeadlineChart() {
+export default function DeadlineChart({ note }: { note: string }) {
   return (
     <div
       role="img"
-      aria-label={`Column chart of the ${TOTAL} tax returns an example company sends in a year, month by month from March to February: payroll, VAT and income tax. February is the busiest month, with ${TALLEST}.`}
-      className="absolute inset-0 flex flex-col bg-gradient-to-br from-[#FFF6E1] via-[#FBFAF6] to-[#E6EFFB] px-3 pb-[58px] pt-2.5 text-brand-dark sm:px-5 sm:pb-[68px] sm:pt-4 lg:px-6 lg:pt-6"
+      aria-label={`${note}. Column chart of the ${TOTAL} tax returns an example company sends in a year, month by month from March to February: payroll, VAT and income tax. February is the busiest month, with ${TALLEST}.`}
+      className="absolute inset-0 flex flex-col bg-gradient-to-br from-[#FFF6E1] via-[#FBFAF6] to-[#E6EFFB] px-3 pb-2.5 pt-2.5 text-brand-dark sm:px-5 sm:pb-3.5 sm:pt-4 lg:px-6 lg:pb-5 lg:pt-6"
     >
       <div className="flex flex-wrap items-baseline justify-between gap-x-4">
         <p className="text-sm font-bold leading-tight sm:text-base lg:text-xl">{TOTAL} tax returns a year</p>
@@ -90,6 +90,10 @@ export default function DeadlineChart() {
           <div className="h-full w-0.5 rounded-full bg-accent" />
         </div>
       </div>
+      {/* A plain line where the panel is short, the slider's usual dark label on wide screens. */}
+      <p className="mt-1.5 text-[11px] font-semibold leading-tight sm:text-xs lg:-ml-1 lg:mt-3 lg:self-start lg:rounded-xl lg:bg-brand-dark lg:px-3 lg:py-2 lg:leading-4 lg:text-white">
+        {note}
+      </p>
     </div>
   );
 }

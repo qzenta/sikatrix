@@ -77,6 +77,9 @@ const SLIDES: HeroSlide[] = [
   },
 ];
 
+const NOTE_PILL =
+  "inline-flex max-w-[calc(100%-2rem)] rounded-xl border border-white/20 bg-brand-dark/80 px-3 py-2 text-xs font-semibold text-white backdrop-blur";
+
 const STATS = [
   { value: "SAIPA", label: "Professional Accountant (SA)" },
   { value: "2017", label: "Serving Clients Since" },
@@ -251,17 +254,13 @@ export default function Hero() {
                         className="absolute inset-0 bg-gradient-to-t from-brand-dark/85 via-brand-dark/10 to-transparent"
                         aria-hidden="true"
                       />
+                      <p className={`absolute bottom-4 left-4 sm:bottom-5 sm:left-5 ${NOTE_PILL}`}>{slide.panelNote}</p>
                     </>
                   ) : (
-                    <DeadlineChart />
+                    <DeadlineChart note={slide.panelNote} />
                   )}
                 </motion.div>
               </AnimatePresence>
-              <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5">
-                <p className="inline-flex max-w-full rounded-xl border border-white/20 bg-brand-dark/80 px-3 py-2 text-xs font-semibold text-white backdrop-blur">
-                  {slide.panelNote}
-                </p>
-              </div>
             </div>
           </div>
         </div>

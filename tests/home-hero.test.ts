@@ -13,7 +13,7 @@ describe("Cycle 4 home hero", () => {
     expect(source).toContain('"/photos/home/hero-slide-1.jpg"');
     expect(source).not.toContain('"/photos/home/hero-slide-2.jpg"');
     expect(source.match(/photo: \{/g)).toHaveLength(2);
-    expect(source).toContain("<DeadlineChart />");
+    expect(source).toContain("<DeadlineChart note={slide.panelNote} />");
     expect(source).toContain('"/photos/home/hero-slide-3.jpg"');
     expect(source).not.toContain('"/hero/slide-1.webp"');
     expect(source).not.toContain('"/hero/slide-2.webp"');
