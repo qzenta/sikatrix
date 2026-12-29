@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Calculator, Percent, CalendarClock, CalendarPlus, FileCheck, ClipboardList, ArrowRight, Layers } from "lucide-react";
+import { Calculator, Percent, CalendarClock, CalendarPlus, FileCheck, ClipboardList, ArrowRight, Layers, ListChecks } from "lucide-react";
 import PageHero from "@/components/shared/PageHero";
 import CTABlock from "@/components/shared/CTABlock";
 import GridFiller from "@/components/shared/GridFiller";
@@ -15,6 +15,16 @@ export const metadata: Metadata = {
 };
 
 const LIVE_TOOLS = [
+  {
+    href: "/tools/business-startup-checklist",
+    icon: ListChecks,
+    title: "Business Startup Checklist",
+    description: "Starting a company, a non-profit or a business in your own name? Get your steps in order, from CIPC and the bank to SARS, UIF and staff, each with its time limit.",
+    stat: "Start",
+    statLabel: "Here",
+    accent: "bg-brand",
+    action: "Open checklist",
+  },
   {
     href: "/tools/tax-calculator",
     icon: Calculator,
@@ -80,14 +90,6 @@ const LIVE_TOOLS = [
   },
 ];
 
-const COMING_SOON = [
-  {
-    icon: FileCheck,
-    title: "Business Startup Checklist",
-    description: "Step-by-step compliance checklist for new businesses — CIPC, SARS, UIF, and banking requirements.",
-  },
-];
-
 export default function ToolsPage() {
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: "Home", url: SITE.url },
@@ -143,7 +145,7 @@ export default function ToolsPage() {
                   <div className="flex flex-col flex-1 p-6 bg-white">
                     <p className="text-sm text-neutral-600 leading-relaxed flex-1">{tool.description}</p>
                     <div className="flex items-center gap-1.5 mt-5 text-sm font-semibold text-brand group-hover:gap-3 transition-all">
-                      Open calculator <ArrowRight size={14} />
+                      {tool.action ?? "Open calculator"} <ArrowRight size={14} />
                     </div>
                   </div>
                 </Link>
@@ -192,32 +194,10 @@ export default function ToolsPage() {
         </div>
       </section>
 
-      {/* Coming soon */}
-      <section className="py-14 md:py-20 bg-brand-dark border-t border-white/10">
+      {/* Ask for a tool */}
+      <section className="py-10 bg-brand-dark border-t border-white/10">
         <div className="container-page">
-          <div className="mb-8">
-            <span className="text-xs font-semibold uppercase tracking-widest text-accent-light border-b-2 border-accent-light pb-0.5 inline-block mb-2">In Development</span>
-            <h2 className="text-2xl font-bold text-white mt-2">Coming soon</h2>
-          </div>
-          <div className="grid sm:grid-cols-2 gap-5 max-w-2xl">
-            {COMING_SOON.map((tool) => {
-              const Icon = tool.icon;
-              return (
-                <div key={tool.title} className="rounded-xl border border-white/10 bg-white/5 p-6">
-                  <div className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center mb-4">
-                    <Icon size={18} className="text-brand-100" />
-                  </div>
-                  <h3 className="text-sm font-semibold text-white mb-1.5">{tool.title}</h3>
-                  <p className="text-xs text-brand-100 leading-relaxed">{tool.description}</p>
-                  <span className="inline-block mt-3 text-2xs font-bold uppercase tracking-wider text-accent-light border border-accent-light/30 bg-accent-light/10 px-2 py-0.5 rounded">
-                    Coming soon
-                  </span>
-                </div>
-              );
-            })}
-          </div>
-
-          <p className="mt-8 text-sm text-brand-100">
+          <p className="text-sm text-brand-100">
             Need a calculation we don&apos;t cover yet?{" "}
             <Link href="/contact" className="text-accent-light hover:underline font-medium">
               Ask us directly
