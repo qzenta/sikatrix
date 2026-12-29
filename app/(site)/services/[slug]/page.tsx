@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 import PageHero from "@/components/shared/PageHero";
 import CTABlock from "@/components/shared/CTABlock";
+import MotionClip from "@/components/shared/MotionClip";
 import { SERVICES, LOCATIONS, SITE } from "@/lib/site";
 import { getAllPosts } from "@/lib/blog";
 import { buildServiceSchema, buildBreadcrumbSchema } from "@/lib/metadata";
@@ -162,11 +163,19 @@ const SERVICE_CONTENT_IMAGES: Record<string, { src: string; alt: string; positio
   "tax-services":                { src: "/photos/blog/signing-registration-documents.jpg", alt: "A person signing a document with a pen on a dark desk" },
   "bookkeeping":                 { src: "/photos/services/bookkeeping.jpg", alt: "A Black man with glasses in a checked shirt sitting at a desk holding a printed page with pie charts" },
   "payroll":                     { src: "/photos/services/payroll-hero.jpg", alt: "Black woman with braided hair working on a laptop at a desk beside a window", position: "center 30%" },
-  "cloud-accounting":            { src: "/photos/services/cloud-accounting-content.jpg", alt: "A bearded man in a beanie and glasses looking at a large monitor filled with lines of terminal text" },
   "company-secretarial":         { src: "/photos/services/company-sec.jpg", alt: "A Black man in a blue blazer working at a laptop, with a woman and large monitors behind him in an industrial control room" },
   "business-permit-support":     { src: "/photos/services/permit-support.jpg", alt: "A visa application form on a clipboard beside a passport, a calculator and a spiral notebook" },
   "import-export-license":       { src: "/photos/services/import-export-content.jpg", alt: "Aerial view of a container port with stacks of colourful shipping containers beside the water" },
   "trust-services":              { src: "/photos/blog/tax-computation-documents.jpg", alt: "A hand writing in a squared notebook with a tick-box checklist" },
+};
+
+// Services with a motion clip (public/motion) in the content section, in place of an image
+const SERVICE_CONTENT_CLIPS: Record<string, { name: string; alt: string; about: string }> = {
+  "cloud-accounting": {
+    name: "bank-lines-to-slips",
+    alt: "A laptop showing R535 000 in the bank and a phone showing that 4 of 4 bank lines are matched",
+    about: "bank lines matching to slips",
+  },
 };
 
 const SERVICE_DETAILS: Record<string, { outcome: string; benefits: string[]; faqs: { q: string; a: string }[] }> = {
@@ -639,6 +648,13 @@ export default async function ServicePage({
                   )}
 
                   {/* Content image */}
+                  {SERVICE_CONTENT_CLIPS[slug] && (
+                    <div className="mb-6">
+                      <MotionClip {...SERVICE_CONTENT_CLIPS[slug]} sizes="(max-width: 1024px) 100vw, 920px" />
+                      <p className="mt-2 text-xs text-neutral-500">Example figures, not a real client.</p>
+                    </div>
+                  )}
+
                   {SERVICE_CONTENT_IMAGES[slug] && (
                     <div className="relative h-52 sm:h-64 rounded-xl overflow-hidden mb-6">
                       <Image

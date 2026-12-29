@@ -1,0 +1,14 @@
+{
+  "name": "sikatrix-motion",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "Source for the motion clips in public/motion. Not part of the website build.",
+  "scripts": {
+    "preview": "node render.mjs --preview",
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.66.1"
+  }
+}

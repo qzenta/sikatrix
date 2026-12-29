@@ -1,5 +1,13 @@
 # NEXT_ACTIONS.md
 
+## 2026-12-29: motion clips
+
+- Owner: watch both clips on the Vercel preview, then merge.
+- Run `npm run check` on a machine with the packages installed.
+- After merge, check the homepage and `/services/cloud-accounting` on a phone.
+
+---
+
 ## 2026-12-14 — PR B5 (SIK-GOV-2026-12-13-02) workspace security
 
 Branch: `feat/workspace-b5-security`.

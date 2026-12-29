@@ -1,5 +1,13 @@
 # HANDOFF.md
 
+## 2026-12-29: motion clips
+
+- Branch `feat/motion-clips`. Start with `motion/README.md` for how clips are made and changed.
+- The hero, reviews, prices and calculators were left alone on purpose. Do not animate exact figures in the calculators.
+- Not done: merge, deployment, full `npm run check`.
+
+---
+
 ## 2026-12-14 — PR B5 (SIK-GOV-2026-12-13-02) workspace security
 
 - Branch `feat/workspace-b5-security`, cut from `master` at `5859386`. No commit/push yet.
