@@ -256,7 +256,7 @@ export default async function PodcastEpisodePage({
 
               {/* CTA inline */}
               <div className="mt-10 p-6 rounded-xl bg-brand text-white">
-                <h3 className="font-semibold mb-2">Need help with this?</h3>
+                <h3 className="font-semibold text-white mb-2">Need help with this?</h3>
                 <p className="text-sm text-brand-100 mb-4">
                   Sikatrix Business Accountants can review your turnover
                   against the new VAT thresholds. Book a free consultation.

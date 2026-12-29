@@ -15,7 +15,7 @@ author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"
 publishDate: "2024-10-22"
-updatedDate: "2026-12-15"
+updatedDate: "2026-12-29"
 readTime: "6 min read"
 featured: false
 topicCluster: "vat"
@@ -74,7 +74,7 @@ The net amount (output tax minus input tax) is what you pay to SARS, or claim as
 
 SARS assigns you a VAT category based on your turnover and the nature of your business. Category A vendors submit bi-monthly (every two months), Category B vendors also submit bi-monthly but on different month-end cycles, and Category C vendors (typically large businesses with annual taxable supplies exceeding R30 million) submit monthly.
 
-Returns are due by the last business day of the month following the end of your VAT period (or the 25th of the month for eFiling submissions). Late payment attracts a 10% penalty plus interest.
+If you file and pay on eFiling, returns are due by the last business day of the month following the end of your VAT period. Manual returns are due by the 25th of that month. Late payment attracts a 10% penalty plus interest.
 
 ## Penalties for Failure to Register
 
