@@ -40,7 +40,7 @@ const FAQS = [
   },
   {
     question: "Why isn't my CIPC Annual Return deadline on this calendar?",
-    answer: "CIPC Annual Returns fall due 30 business days after your specific company's registration anniversary, which is different for every company — there's no single date that applies to all businesses. We track this individually for our clients rather than showing a generic date that could mislead you.",
+    answer: "CIPC Annual Returns fall due 30 business days after your specific company's registration anniversary, which is different for every company. Close corporations have until the end of the month after their anniversary month. There's no single date that applies to all businesses. We track this individually for our clients rather than showing a generic date that could mislead you.",
   },
   {
     question: "What happens if a deadline falls on a weekend or public holiday?",

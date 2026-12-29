@@ -1,28 +1,12 @@
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
 import Reveal from "@/components/Reveal";
+import { PRICES, rand } from "@/lib/pricing";
 
 const TEASERS = [
-  {
-    service: "Annual Financial Statements",
-    from: "R 2 500",
-    period: "per set",
-  },
-  {
-    service: "Monthly Bookkeeping",
-    from: "R 1 800",
-    period: "/ month",
-  },
-  {
-    service: "Payroll Administration",
-    from: "R 85",
-    period: "/ employee / month",
-  },
-  {
-    service: "Tax Returns",
-    from: "R950",
-    period: "per return",
-  },
+  { service: "Annual Financial Statements", from: rand(PRICES.statements), period: "per set" },
+  { service: "Monthly Bookkeeping", from: rand(PRICES.bookkeeping), period: "a month" },
+  { service: "Payroll Administration", from: rand(PRICES.payrollPerEmployee), period: "per employee a month" },
+  { service: "Tax Returns", from: rand(PRICES.itr12), period: "per return" },
 ];
 
 export default function PricingTeaser() {
@@ -38,7 +22,7 @@ export default function PricingTeaser() {
             </p>
           </div>
           <Link href="/pricing" className="hidden sm:inline-flex text-sm font-medium text-accent-light hover:text-white transition-colors flex-shrink-0">
-            Full pricing guide →
+            Build your own price →
           </Link>
         </div>
 
@@ -60,7 +44,7 @@ export default function PricingTeaser() {
             Book a free consultation
           </Link>
           <Link href="/pricing" className="sm:hidden text-sm font-medium text-accent-light hover:text-white transition-colors">
-            Full pricing guide →
+            Build your own price →
           </Link>
         </div>
       </div>
