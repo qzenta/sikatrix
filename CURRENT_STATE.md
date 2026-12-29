@@ -5,7 +5,7 @@
 Branch: `feat/motion-clips`, cut from `master` at `f06bed1`. Requested by the owner on 29 December 2026.
 
 ### What changed
-- Two silent clips in `public/motion` (about 530 KB and 390 KB, loaded only when in view): `papers-to-one-page` (homepage, How It Works, beside the photo) and `bank-lines-to-slips` (Cloud Accounting page, in place of `cloud-accounting-content.jpg`).
+- Two silent clips in `public/motion` (about 530 KB and 390 KB, loaded only when in view): `papers-to-one-page` (homepage, How It Works, in place of the photo; the "Up and running within 30 days" line stays as text beside it) and `bank-lines-to-slips` (Cloud Accounting page, in place of `cloud-accounting-content.jpg`).
 - `components/shared/MotionClip.tsx` plays them: still first, video only when in view, pause button, still only under reduced motion.
 - `motion/` holds the source and a small renderer (Playwright and FFmpeg, both free for a company of any size; see `motion/README.md`). It is not part of the website build, and `package.json` is unchanged.
 - New tests: `tests/motion-clips.test.ts`.
