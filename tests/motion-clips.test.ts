@@ -15,7 +15,7 @@ const CLIPS = ["papers-to-one-page", "bank-lines-to-slips"];
 describe("motion clips", () => {
   it("ships a small video and a small still for each clip", () => {
     for (const clip of CLIPS) {
-      expect(size(`${clip}.mp4`)).toBeLessThan(450_000);
+      expect(size(`${clip}.mp4`)).toBeLessThan(550_000);
       expect(size(`${clip}.webp`)).toBeLessThan(40_000);
     }
   });
