@@ -79,7 +79,7 @@ function piece1(t){
   });
   /* gold sweep that gathers the slips */
   const d=io(pr(t,2.2,3.6)),e=io(pr(t,2.9,4.3));
-  if(d>0&&e<1)g=g.replace(/^/,'')+`<path d="M-60 520C180 300 330 620 560 400S860 90 1010 300 1240 420 1340 180" fill="none" stroke="url(#r)" stroke-width="16" stroke-linecap="round" pathLength="1" stroke-dasharray="${n(Math.max(.001,d-e))} 2" stroke-dashoffset="${n(-e)}" opacity=".9"/>`;
+  if(d>0&&e<1)g+=`<path d="M-60 520C180 300 330 620 560 400S860 90 1010 300 1240 420 1340 180" fill="none" stroke="url(#r)" stroke-width="16" stroke-linecap="round" pathLength="1" stroke-dasharray="${n(Math.max(.001,d-e))} 2" stroke-dashoffset="${n(-e)}" opacity=".9"/>`;
   /* gold base from the logo slides under the page */
   const b=pop(pr(t,7.3,8));
   if(b>0){const bx=W.x+30,bw=W.w-60,by=W.y+W.h+4+26*(1-b);
