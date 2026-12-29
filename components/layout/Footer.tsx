@@ -22,13 +22,13 @@ export default function Footer() {
       <div className="container-page relative py-8 md:py-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-6">
         {/* Brand */}
         <div className="sm:col-span-2 lg:col-span-4">
-          <Link href="/" className="inline-flex items-center rounded-md bg-white px-3 py-2 mb-4">
+          <Link href="/" className="inline-flex items-center mb-4">
             <img
-              src="/logo-footer.webp"
+              src="/logo-footer-light.webp"
               alt="Sikatrix Business Accountants"
-              width={351}
-              height={120}
-              style={{ height: "36px", width: "auto", maxWidth: "140px", objectFit: "contain" }}
+              width={480}
+              height={164}
+              style={{ height: "40px", width: "auto", objectFit: "contain" }}
             />
           </Link>
           <p className="text-sm leading-relaxed text-neutral-300 mb-4">
