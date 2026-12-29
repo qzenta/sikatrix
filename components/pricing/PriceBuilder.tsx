@@ -14,8 +14,10 @@ import {
   QUICK_STARTS,
   RHYTHM_LABEL,
   SERVICE_IDS,
+  SOFTWARE_NOTE,
   START_PLAN,
   loadPlan,
+  needsSoftware,
   planMessage,
   planTotals,
   rand,
@@ -371,7 +373,8 @@ export default function PriceBuilder() {
               </a>
             </div>
 
-            <p className="mt-4 text-sm leading-relaxed text-neutral-600">
+            {needsSoftware(plan) && <p className="mt-4 text-sm leading-relaxed text-neutral-800">{SOFTWARE_NOTE}</p>}
+            <p className={`${needsSoftware(plan) ? "mt-2" : "mt-4"} text-sm leading-relaxed text-neutral-600`}>
               This is a starting price, not a quote. Your choices stay in your browser until you send them.
             </p>
           </div>

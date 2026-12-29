@@ -133,7 +133,7 @@ export const PRICED_SERVICES: PricedService[] = [
     rhythm: "once",
     desc: "Get set up on QuickBooks Online, Xero or Sage Business Cloud, properly configured from day one.",
     includes: [
-      "Platform selection and licence setup",
+      "Platform selection, and setup of your own subscription",
       "Chart of accounts configuration",
       "Bank feed integration",
       "Staff training (up to 2 users)",
@@ -192,6 +192,13 @@ export const QUICK_STARTS: { label: string; plan: Plan }[] = [
   { label: "New company", plan: { ...EMPTY_PLAN, on: ["bookkeeping", "secretarial", "cloud"] } },
   { label: "Personal tax return", plan: { ...EMPTY_PLAN, on: ["tax"] } },
 ];
+
+/** Clients hold and pay for their own software subscriptions (owner's policy, December 2026). */
+export const SOFTWARE_NOTE =
+  "Software such as Xero or SimplePay is not in this price. You pay the provider directly, on your own account.";
+
+const NEEDS_SOFTWARE: ServiceId[] = ["bookkeeping", "payroll", "cloud"];
+export const needsSoftware = (plan: Plan) => plan.on.some((id) => NEEDS_SOFTWARE.includes(id));
 
 /** `amount: null` means there is no published price, so it is quoted. */
 export type PlanLine = { service: ServiceId; rhythm: Rhythm; label: string; amount: number | null };
