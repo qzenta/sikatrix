@@ -3,6 +3,7 @@ import Link from "next/link";
 import VatCalculator from "@/components/tools/VatCalculator";
 import CTABlock from "@/components/shared/CTABlock";
 import { DEFAULT_OG_IMAGE, buildFAQSchema } from "@/lib/metadata";
+import { HeroArt } from "@/components/graphics/LedgerArt";
 
 export const metadata: Metadata = {
   title: { absolute: "Free VAT Calculator South Africa 2026 | Sikatrix" },
@@ -67,7 +68,8 @@ export default function VatCalculatorPage() {
 
       {/* Hero */}
       <section className="bg-brand-dark py-12 md:py-16">
-        <div className="container-page">
+        <div className="container-page relative">
+          <HeroArt />
           <nav className="flex items-center gap-2 text-xs text-brand-100 mb-5">
             <Link href="/" className="hover:text-white">Home</Link>
             <span>/</span>
@@ -75,7 +77,7 @@ export default function VatCalculatorPage() {
             <span>/</span>
             <span className="text-white">VAT Calculator</span>
           </nav>
-          <span className="section-label text-accent-light mb-3 block">Free Tool</span>
+          <span className="section-label text-accent-light mb-3">Free Tool</span>
           <h1 className="text-2xl sm:text-3xl font-bold text-white mb-3 leading-snug">
             South Africa VAT Calculator
             <span className="block text-lg font-normal text-brand-100 mt-1">Add VAT · Remove VAT · Split VAT — at 15%</span>

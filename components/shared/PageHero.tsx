@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
-import LedgerArt from "@/components/graphics/LedgerArt";
+import { HeroArt } from "@/components/graphics/LedgerArt";
 
 interface Crumb {
   label: string;
@@ -54,9 +54,6 @@ export default function PageHero({
           <div className="absolute inset-0 bg-gradient-to-tr from-brand-dark/80 via-brand-dark/40 to-transparent" />
         </>
       )}
-      {!bgImage && (
-        <LedgerArt className="pointer-events-none absolute bottom-0 right-[max(1.5rem,calc((100vw-80rem)/2))] hidden h-[85%] opacity-70 lg:block" />
-      )}
       {/* Dot grid */}
       <div className="absolute inset-0 opacity-[0.045] [background-image:radial-gradient(circle_at_1px_1px,white_1px,transparent_0)] [background-size:28px_28px]" />
       {/* Accent glow — top right */}
@@ -65,6 +62,7 @@ export default function PageHero({
       <div className="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-black/20 to-transparent pointer-events-none" />
 
       <div className="container-page relative">
+        {!bgImage && <HeroArt />}
         {/* Breadcrumb */}
         {crumbs && crumbs.length > 0 && (
           <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 mb-4 text-xs text-brand-100">

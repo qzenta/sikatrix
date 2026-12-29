@@ -3,6 +3,7 @@ import Link from "next/link";
 import { CheckCircle } from "lucide-react";
 import CTABlock from "@/components/shared/CTABlock";
 import { DEFAULT_OG_IMAGE, buildFAQSchema } from "@/lib/metadata";
+import { HeroArt } from "@/components/graphics/LedgerArt";
 
 export const metadata: Metadata = {
   title: { absolute: "AI Visibility and Tax Figure Audit for Accounting Firms | Sikatrix" },
@@ -85,13 +86,14 @@ export default function AiVisibilityAuditPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       <section className="bg-brand-dark py-12 md:py-16">
-        <div className="container-page">
+        <div className="container-page relative">
+          <HeroArt />
           <nav className="flex items-center gap-2 text-xs text-brand-100 mb-5">
             <Link href="/" className="hover:text-white">Home</Link>
             <span>/</span>
             <span className="text-white">AI Visibility Audit</span>
           </nav>
-          <span className="section-label text-accent-light mb-3 block">For accounting firms</span>
+          <span className="section-label text-accent-light mb-3">For accounting firms</span>
           <h1 className="text-2xl sm:text-3xl font-bold text-white mb-3 leading-snug">
             AI Visibility and Tax Figure Audit
             <span className="block text-lg font-normal text-brand-100 mt-1">Does AI know your practice, and is your website up to date?</span>

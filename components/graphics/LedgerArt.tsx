@@ -31,3 +31,10 @@ export default function LedgerArt({ className = "" }: { className?: string }) {
     </svg>
   );
 }
+
+/** The same graphic in the empty right side of a navy page heading. Needs a `relative` container. */
+export function HeroArt() {
+  return (
+    <LedgerArt className="pointer-events-none absolute right-6 top-1/2 hidden w-[29rem] -translate-y-1/2 opacity-70 xl:block" />
+  );
+}

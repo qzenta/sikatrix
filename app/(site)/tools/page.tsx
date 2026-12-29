@@ -136,7 +136,7 @@ export default function ToolsPage() {
                         <div className="text-2xs">{tool.statLabel}</div>
                       </div>
                     </div>
-                    <h2 className="text-base font-bold leading-snug">{tool.title}</h2>
+                    <h2 className={`text-base font-bold leading-snug ${onGold ? "text-brand-dark" : "text-white"}`}>{tool.title}</h2>
                   </div>
 
                   {/* Body */}

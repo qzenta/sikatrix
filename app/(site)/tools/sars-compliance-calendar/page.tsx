@@ -5,6 +5,7 @@ import CTABlock from "@/components/shared/CTABlock";
 import { DEFAULT_OG_IMAGE, buildFAQSchema } from "@/lib/metadata";
 import { DEPENDS_ON_YOU, REVIEWED_ON, VAT_CATEGORIES, VAT_METHODS } from "@/lib/rules/compliance-calendar";
 import { HOLIDAYS_SOURCE, PUBLIC_HOLIDAYS } from "@/lib/rules/public-holidays";
+import { HeroArt } from "@/components/graphics/LedgerArt";
 
 export const metadata: Metadata = {
   title: { absolute: "SARS Compliance Calendar 2026/27 and 2027/28 | Sikatrix" },
@@ -65,7 +66,8 @@ export default function SarsComplianceCalendarPage() {
 
       {/* Hero */}
       <section className="bg-brand-dark py-12 md:py-16">
-        <div className="container-page">
+        <div className="container-page relative">
+          <HeroArt />
           <nav className="flex items-center gap-2 text-xs text-brand-100 mb-5">
             <Link href="/" className="hover:text-white">Home</Link>
             <span>/</span>
@@ -73,7 +75,7 @@ export default function SarsComplianceCalendarPage() {
             <span>/</span>
             <span className="text-white">SARS Compliance Calendar</span>
           </nav>
-          <span className="section-label text-accent-light mb-3 block">Free Tool</span>
+          <span className="section-label text-accent-light mb-3">Free Tool</span>
           <h1 className="text-2xl sm:text-3xl font-bold text-white mb-3 leading-snug">
             SARS Compliance Calendar
             <span className="block text-lg font-normal text-brand-100 mt-1">2026/27 and 2027/28 Tax Years · PAYE, VAT, Provisional Tax &amp; More</span>

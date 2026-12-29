@@ -127,8 +127,8 @@ export default function LocationsPage() {
                   <MapPin size={24} className="text-accent-light" />
                 </div>
                 <p className="text-sm font-semibold text-white mb-1">42 Hennie Alberts Street</p>
-                <p className="text-xs text-white/50">Brackenhurst, Alberton, 1448</p>
-                <p className="text-xs text-white/40 mt-1">Mon – Fri 08:00–17:00 · Sat 08:00–13:00</p>
+                <p className="text-sm text-white/80">Brackenhurst, Alberton, 1448</p>
+                <p className="text-sm text-white/80 mt-1">Mon – Fri 08:00–17:00 · Sat 08:00–13:00</p>
               </div>
             </div>
           </div>

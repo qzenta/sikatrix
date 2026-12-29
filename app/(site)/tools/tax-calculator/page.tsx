@@ -5,6 +5,7 @@ import TaxCalculator from "@/components/tools/TaxCalculator";
 import CTABlock from "@/components/shared/CTABlock";
 import SarsDeadlinesCard from "@/components/tools/SarsDeadlinesCard";
 import { DEFAULT_OG_IMAGE } from "@/lib/metadata";
+import { HeroArt } from "@/components/graphics/LedgerArt";
 
 // Static page: evaluated at build time and used for the no-JS deadline list.
 const BUILD_DATE = new Date().toISOString().slice(0, 10);
@@ -97,7 +98,8 @@ export default function TaxCalculatorPage() {
 
       {/* Hero */}
       <section className="bg-brand-dark py-12 md:py-16">
-        <div className="container-page">
+        <div className="container-page relative">
+          <HeroArt />
           <nav className="flex items-center gap-2 text-xs text-brand-100 mb-5">
             <Link href="/" className="hover:text-white">Home</Link>
             <span>/</span>
@@ -105,7 +107,7 @@ export default function TaxCalculatorPage() {
             <span>/</span>
             <span className="text-white">Tax Calculator</span>
           </nav>
-          <span className="section-label text-accent-light mb-3 block">Free Tool</span>
+          <span className="section-label text-accent-light mb-3">Free Tool</span>
           <h1 className="text-2xl sm:text-3xl font-bold text-white mb-3 leading-snug">
             South Africa Income Tax Calculator
             <span className="block text-lg font-normal text-brand-100 mt-1">2026/27 Tax Year — 1 March 2026 to 28 February 2027</span>

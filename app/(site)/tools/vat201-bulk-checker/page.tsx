@@ -4,6 +4,7 @@ import Vat201BulkChecker from "@/components/tools/Vat201BulkChecker";
 import CTABlock from "@/components/shared/CTABlock";
 import { buildFAQSchema } from "@/lib/metadata";
 import { VAT201_SOURCE } from "@/lib/rules/vat201-check";
+import { HeroArt } from "@/components/graphics/LedgerArt";
 
 export const metadata: Metadata = {
   title: { absolute: "Bulk VAT201 Checker for Bookkeepers South Africa | Sikatrix" },
@@ -56,7 +57,8 @@ export default function Vat201BulkCheckerPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       <section className="bg-brand-dark py-12 md:py-16">
-        <div className="container-page">
+        <div className="container-page relative">
+          <HeroArt />
           <nav className="flex items-center gap-2 text-xs text-brand-100 mb-5">
             <Link href="/" className="hover:text-white">Home</Link>
             <span>/</span>
@@ -64,7 +66,7 @@ export default function Vat201BulkCheckerPage() {
             <span>/</span>
             <span className="text-white">Bulk VAT201 Checker</span>
           </nav>
-          <span className="section-label text-accent-light mb-3 block">For bookkeepers and firms</span>
+          <span className="section-label text-accent-light mb-3">For bookkeepers and firms</span>
           <h1 className="text-2xl sm:text-3xl font-bold text-white mb-3 leading-snug">
             Bulk VAT201 Checker
             <span className="block text-lg font-normal text-brand-100 mt-1">Check every client&apos;s return in one go</span>
