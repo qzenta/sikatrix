@@ -72,7 +72,7 @@ export default function ClientDeadlineCalendarPage() {
             <span>/</span>
             <span className="text-white">Client Deadline Calendar</span>
           </nav>
-          <span className="section-label text-accent-light mb-3">Free Tool</span>
+          <span className="section-label text-accent-light mb-3 inline-block">Free Tool</span>
           <h1 className="text-2xl sm:text-3xl font-bold text-white mb-3 leading-snug">
             Client Deadline Calendar
             <span className="block text-lg font-normal text-brand-100 mt-1">Every SARS and CIPC date for one client, in your own calendar</span>

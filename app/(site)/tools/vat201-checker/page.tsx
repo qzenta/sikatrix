@@ -74,7 +74,7 @@ export default function Vat201CheckerPage() {
             <span>/</span>
             <span className="text-white">VAT201 Checker</span>
           </nav>
-          <span className="section-label text-accent-light mb-3">Free Tool</span>
+          <span className="section-label text-accent-light mb-3 inline-block">Free Tool</span>
           <h1 className="text-2xl sm:text-3xl font-bold text-white mb-3 leading-snug">
             VAT201 Return Checker
             <span className="block text-lg font-normal text-brand-100 mt-1">Check your figures before you submit</span>

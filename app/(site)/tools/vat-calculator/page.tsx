@@ -77,7 +77,7 @@ export default function VatCalculatorPage() {
             <span>/</span>
             <span className="text-white">VAT Calculator</span>
           </nav>
-          <span className="section-label text-accent-light mb-3">Free Tool</span>
+          <span className="section-label text-accent-light mb-3 inline-block">Free Tool</span>
           <h1 className="text-2xl sm:text-3xl font-bold text-white mb-3 leading-snug">
             South Africa VAT Calculator
             <span className="block text-lg font-normal text-brand-100 mt-1">Add VAT · Remove VAT · Split VAT — at 15%</span>

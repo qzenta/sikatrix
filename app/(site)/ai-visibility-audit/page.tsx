@@ -93,7 +93,7 @@ export default function AiVisibilityAuditPage() {
             <span>/</span>
             <span className="text-white">AI Visibility Audit</span>
           </nav>
-          <span className="section-label text-accent-light mb-3">For accounting firms</span>
+          <span className="section-label text-accent-light mb-3 inline-block">For accounting firms</span>
           <h1 className="text-2xl sm:text-3xl font-bold text-white mb-3 leading-snug">
             AI Visibility and Tax Figure Audit
             <span className="block text-lg font-normal text-brand-100 mt-1">Does AI know your practice, and is your website up to date?</span>

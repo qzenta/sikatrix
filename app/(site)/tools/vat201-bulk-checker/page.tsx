@@ -66,7 +66,7 @@ export default function Vat201BulkCheckerPage() {
             <span>/</span>
             <span className="text-white">Bulk VAT201 Checker</span>
           </nav>
-          <span className="section-label text-accent-light mb-3">For bookkeepers and firms</span>
+          <span className="section-label text-accent-light mb-3 inline-block">For bookkeepers and firms</span>
           <h1 className="text-2xl sm:text-3xl font-bold text-white mb-3 leading-snug">
             Bulk VAT201 Checker
             <span className="block text-lg font-normal text-brand-100 mt-1">Check every client&apos;s return in one go</span>

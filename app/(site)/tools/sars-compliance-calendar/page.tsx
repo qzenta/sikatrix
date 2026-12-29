@@ -75,7 +75,7 @@ export default function SarsComplianceCalendarPage() {
             <span>/</span>
             <span className="text-white">SARS Compliance Calendar</span>
           </nav>
-          <span className="section-label text-accent-light mb-3">Free Tool</span>
+          <span className="section-label text-accent-light mb-3 inline-block">Free Tool</span>
           <h1 className="text-2xl sm:text-3xl font-bold text-white mb-3 leading-snug">
             SARS Compliance Calendar
             <span className="block text-lg font-normal text-brand-100 mt-1">2026/27 and 2027/28 Tax Years · PAYE, VAT, Provisional Tax &amp; More</span>

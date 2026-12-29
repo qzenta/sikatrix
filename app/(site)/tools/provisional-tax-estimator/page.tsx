@@ -73,7 +73,7 @@ export default function ProvisionalTaxPage() {
             <span>/</span>
             <span className="text-white">Provisional Tax Estimator</span>
           </nav>
-          <span className="section-label text-accent-light mb-3">Free Tool</span>
+          <span className="section-label text-accent-light mb-3 inline-block">Free Tool</span>
           <h1 className="text-2xl sm:text-3xl font-bold text-white mb-3 leading-snug">
             Provisional Tax Estimator
             <span className="block text-lg font-normal text-brand-100 mt-1">2026/27 Tax Year · IRP6 1st & 2nd Period</span>

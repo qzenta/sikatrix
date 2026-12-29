@@ -107,7 +107,7 @@ export default function TaxCalculatorPage() {
             <span>/</span>
             <span className="text-white">Tax Calculator</span>
           </nav>
-          <span className="section-label text-accent-light mb-3">Free Tool</span>
+          <span className="section-label text-accent-light mb-3 inline-block">Free Tool</span>
           <h1 className="text-2xl sm:text-3xl font-bold text-white mb-3 leading-snug">
             South Africa Income Tax Calculator
             <span className="block text-lg font-normal text-brand-100 mt-1">2026/27 Tax Year — 1 March 2026 to 28 February 2027</span>
