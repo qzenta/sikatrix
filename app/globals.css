@@ -272,6 +272,56 @@
   animation: deadline-sweep 2400ms linear 400ms both;
 }
 
+/* Pricing page: papers rise out of the folder as services are switched on */
+.pack-paper {
+  transform-origin: 44px 112px;
+  transition: transform 420ms var(--ease-out), opacity 200ms linear;
+}
+
+/* Pricing page: the employee slider. --fill is how far along the thumb is. */
+.price-range {
+  appearance: none;
+  height: 2.75rem;
+  background: transparent;
+  cursor: pointer;
+}
+.price-range::-webkit-slider-runnable-track {
+  height: 8px;
+  border-radius: 9999px;
+  background: linear-gradient(to right, #1B3A6B var(--fill), #C3D2E8 var(--fill));
+}
+.price-range::-moz-range-track {
+  height: 8px;
+  border-radius: 9999px;
+  background: linear-gradient(to right, #1B3A6B var(--fill), #C3D2E8 var(--fill));
+}
+.price-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 28px;
+  height: 28px;
+  margin-top: -10px;
+  border-radius: 9999px;
+  border: 3px solid #fff;
+  background: #D4920A;
+  box-shadow: 0 1px 4px rgba(15, 35, 71, 0.45);
+}
+.price-range::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  border: 3px solid #fff;
+  background: #D4920A;
+  box-shadow: 0 1px 4px rgba(15, 35, 71, 0.45);
+}
+.price-range:focus {
+  outline: none;
+}
+.price-range:focus-visible {
+  outline: 2px solid #2452A4;
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
 /* Reduced motion: no transitions, animations or motion transforms, marquee static */
 @media (prefers-reduced-motion: reduce) {
   html {
