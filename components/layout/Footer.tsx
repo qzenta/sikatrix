@@ -22,7 +22,7 @@ export default function Footer() {
       <div className="container-page relative py-8 md:py-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-6">
         {/* Brand */}
         <div className="sm:col-span-2 lg:col-span-4">
-          <Link href="/" className="flex items-center gap-2.5 mb-4">
+          <Link href="/" className="inline-flex items-center rounded-md bg-white px-3 py-2 mb-4">
             <img
               src="/logo-footer.webp"
               alt="Sikatrix Business Accountants"
@@ -31,7 +31,7 @@ export default function Footer() {
               style={{ height: "36px", width: "auto", maxWidth: "140px", objectFit: "contain" }}
             />
           </Link>
-          <p className="text-sm leading-relaxed text-neutral-400 mb-4">
+          <p className="text-sm leading-relaxed text-neutral-300 mb-4">
             Led by Daniel Amoah, SAIPA-registered Professional Accountant (SA) and SARS Tax Practitioner. Cloud-based accounting,
             tax, and compliance for South African businesses.
           </p>
@@ -40,7 +40,7 @@ export default function Footer() {
               href={SITE.social.facebook}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-8 h-8 rounded-md bg-neutral-700 flex items-center justify-center text-neutral-400 hover:bg-brand hover:text-white transition-colors"
+              className="w-8 h-8 rounded-md bg-neutral-700 flex items-center justify-center text-neutral-300 hover:bg-brand hover:text-white transition-colors"
               aria-label="Facebook"
             >
               <Facebook size={14} />
@@ -49,7 +49,7 @@ export default function Footer() {
               href={SITE.social.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-8 h-8 rounded-md bg-neutral-700 flex items-center justify-center text-neutral-400 hover:bg-brand hover:text-white transition-colors"
+              className="w-8 h-8 rounded-md bg-neutral-700 flex items-center justify-center text-neutral-300 hover:bg-brand hover:text-white transition-colors"
               aria-label="LinkedIn"
             >
               <Linkedin size={14} />
@@ -58,7 +58,7 @@ export default function Footer() {
               href={SITE.social.twitter}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-8 h-8 rounded-md bg-neutral-700 flex items-center justify-center text-neutral-400 hover:bg-brand hover:text-white transition-colors"
+              className="w-8 h-8 rounded-md bg-neutral-700 flex items-center justify-center text-neutral-300 hover:bg-brand hover:text-white transition-colors"
               aria-label="X / Twitter"
             >
               <Twitter size={14} />
@@ -67,14 +67,14 @@ export default function Footer() {
               href={SITE.social.youtube}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-8 h-8 rounded-md bg-neutral-700 flex items-center justify-center text-neutral-400 hover:bg-brand hover:text-white transition-colors"
+              className="w-8 h-8 rounded-md bg-neutral-700 flex items-center justify-center text-neutral-300 hover:bg-brand hover:text-white transition-colors"
               aria-label="YouTube"
             >
               <Youtube size={14} />
             </a>
           </div>
           <div className="mt-4">
-            <span className="block text-2xs font-semibold uppercase tracking-widest text-neutral-600 mb-2">
+            <span className="block text-2xs font-semibold uppercase tracking-widest text-neutral-300 mb-2">
               Professional Memberships
             </span>
             <div className="flex flex-wrap items-center gap-2">
@@ -153,7 +153,7 @@ export default function Footer() {
                   href={`/locations/${l.slug}`}
                   className="link-slide text-sm text-neutral-300 hover:text-white"
                 >
-                  {l.name} {l.isHQ && <span className="text-2xs text-accent ml-1">(HQ)</span>}
+                  {l.name} {l.isHQ && <span className="text-2xs text-accent-light ml-1">(HQ)</span>}
                 </Link>
               </li>
             ))}
@@ -164,14 +164,14 @@ export default function Footer() {
         <div className="lg:col-span-2">
           <h4 className="text-white font-semibold text-sm mb-3">Contact Us</h4>
           <ul className="space-y-2">
-            <li className="flex gap-2.5 text-sm text-neutral-400">
+            <li className="flex gap-2.5 text-sm text-neutral-300">
               <MapPin size={14} className="mt-0.5 text-accent flex-shrink-0" />
               <span>{SITE.address.full}</span>
             </li>
             <li>
               <a
                 href={`tel:${SITE.phoneRaw}`}
-                className="flex gap-2.5 text-sm text-neutral-400 hover:text-white transition-colors"
+                className="flex gap-2.5 text-sm text-neutral-300 hover:text-white transition-colors"
               >
                 <Phone size={14} className="mt-0.5 text-accent flex-shrink-0" />
                 {SITE.phone}
@@ -180,13 +180,13 @@ export default function Footer() {
             <li>
               <a
                 href={`mailto:${SITE.email}`}
-                className="flex gap-2.5 text-sm text-neutral-400 hover:text-white transition-colors"
+                className="flex gap-2.5 text-sm text-neutral-300 hover:text-white transition-colors"
               >
                 <Mail size={14} className="mt-0.5 text-accent flex-shrink-0" />
                 {SITE.email}
               </a>
             </li>
-            <li className="flex gap-2.5 text-sm text-neutral-400">
+            <li className="flex gap-2.5 text-sm text-neutral-300">
               <Clock size={14} className="mt-0.5 text-accent flex-shrink-0" />
               <div>
                 <div>{SITE.hours.weekdays}</div>
@@ -201,23 +201,23 @@ export default function Footer() {
 
       {/* Legal bar */}
       <div className="border-t border-neutral-700">
-        <div className="container-page py-3 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-neutral-600">
+        <div className="container-page py-3 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-neutral-300">
           <span>© {year} Sikatrix. All rights reserved.</span>
           <div className="flex flex-wrap gap-4">
-            <Link href="/privacy-policy" className="hover:text-neutral-400 transition-colors">
+            <Link href="/privacy-policy" className="hover:text-white transition-colors">
               Privacy
             </Link>
-            <Link href="/terms" className="hover:text-neutral-400 transition-colors">
+            <Link href="/terms" className="hover:text-white transition-colors">
               Terms
             </Link>
-            <Link href="/popia" className="hover:text-neutral-400 transition-colors">
+            <Link href="/popia" className="hover:text-white transition-colors">
               POPIA
             </Link>
-            <Link href="/cookie-policy" className="hover:text-neutral-400 transition-colors">
+            <Link href="/cookie-policy" className="hover:text-white transition-colors">
               Cookie
             </Link>
-            <span className="text-neutral-700">·</span>
-            <a href="https://qzenta.com" target="_blank" rel="noopener noreferrer" className="hover:text-neutral-400 transition-colors">Powered by Qzenta</a>
+            <span className="text-neutral-500">·</span>
+            <a href="https://qzenta.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Powered by Qzenta</a>
           </div>
         </div>
       </div>

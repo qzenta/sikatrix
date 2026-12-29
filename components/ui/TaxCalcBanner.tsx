@@ -35,14 +35,14 @@ export default function TaxCalcBanner() {
         {/* Header row */}
         <div className="flex items-center justify-between gap-2 mb-2">
           <div className="flex items-center gap-1.5">
-            <Calculator size={13} className="text-accent" />
-            <span className="text-[10px] font-bold uppercase tracking-wider text-accent">
+            <Calculator size={13} className="text-accent-ink" />
+            <span className="text-2xs font-bold uppercase tracking-wider text-accent-ink">
               Free Tool
             </span>
           </div>
           <button
             onClick={dismiss}
-            className="text-neutral-400 hover:text-neutral-700 transition-colors flex-shrink-0"
+            className="text-neutral-600 hover:text-neutral-700 transition-colors flex-shrink-0"
             aria-label="Dismiss"
           >
             <X size={12} />
@@ -52,14 +52,14 @@ export default function TaxCalcBanner() {
         <p className="text-xs font-semibold text-neutral-800 leading-snug mb-1">
           2026/27 Tax Calculator
         </p>
-        <p className="text-[11px] text-neutral-500 leading-relaxed mb-3">
+        <p className="text-2xs text-neutral-600 leading-relaxed mb-3">
           Calculate your PAYE and take-home pay instantly.
         </p>
 
         <Link
           href="/tools/tax-calculator"
           onClick={dismiss}
-          className="block w-full text-center text-[11px] font-semibold bg-accent hover:bg-accent/90 text-white rounded-md py-1.5 transition-colors"
+          className="block w-full text-center text-2xs font-semibold bg-accent hover:bg-accent/90 text-brand-dark rounded-md py-1.5 transition-colors"
         >
           Calculate now →
         </Link>

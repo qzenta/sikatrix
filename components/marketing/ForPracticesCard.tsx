@@ -7,7 +7,7 @@ import Link from "next/link";
 export default function ForPracticesCard() {
   return (
     <div className="card p-5 border-2 border-brand/20">
-      <p className="text-2xs font-semibold uppercase tracking-widest text-accent mb-2">For accounting firms</p>
+      <p className="text-2xs font-semibold uppercase tracking-widest text-accent-ink mb-2">For accounting firms</p>
       <p className="text-sm font-semibold text-neutral-900 mb-1">Run an accounting practice?</p>
       <p className="text-xs text-neutral-600 mb-4 leading-relaxed">
         Find out what ChatGPT, Copilot and Google&apos;s AI say about your firm. Monthly AI visibility audit, first report free.

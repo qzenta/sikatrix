@@ -426,7 +426,7 @@ export default async function IndustryPage({
                 <div className="p-4">
                   <Link
                     href="/contact"
-                    className="block text-center text-xs font-semibold bg-accent hover:bg-accent-light text-white py-2.5 rounded-lg transition-colors"
+                    className="block text-center text-xs font-semibold bg-accent hover:bg-accent-light text-brand-dark py-2.5 rounded-lg transition-colors"
                   >
                     Book Free Consultation
                   </Link>
@@ -513,7 +513,7 @@ export default async function IndustryPage({
                   {data.faqs.map(({ q, a }) => (
                     <div key={q} className="card p-5">
                       <h3 className="text-sm font-semibold text-neutral-900 mb-2">{q}</h3>
-                      <p className="text-sm text-neutral-500 leading-relaxed">{a}</p>
+                      <p className="text-sm text-neutral-600 leading-relaxed">{a}</p>
                     </div>
                   ))}
                 </div>
@@ -540,8 +540,8 @@ export default async function IndustryPage({
                   <h3 className="text-sm font-semibold text-neutral-900 group-hover:text-brand transition-colors mb-1">
                     {svc.shortTitle}
                   </h3>
-                  <p className="text-xs text-neutral-400 leading-relaxed mb-3">{svc.summary}</p>
-                  <span className="inline-flex items-center gap-1 text-xs text-brand font-medium opacity-0 group-hover:opacity-100 transition-opacity">
+                  <p className="text-sm text-neutral-600 leading-relaxed mb-3">{svc.summary}</p>
+                  <span className="inline-flex items-center gap-1 text-xs text-brand font-medium">
                     Learn more <ArrowRight size={11} />
                   </span>
                 </Link>

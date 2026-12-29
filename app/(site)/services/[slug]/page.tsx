@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 import PageHero from "@/components/shared/PageHero";
 import CTABlock from "@/components/shared/CTABlock";
+import GuideCards from "@/components/blog/GuideCards";
 import MotionClip from "@/components/shared/MotionClip";
 import { SERVICES, LOCATIONS, SITE } from "@/lib/site";
 import { getAllPosts } from "@/lib/blog";
@@ -516,7 +517,9 @@ export default async function ServicePage({
   const otherServices = SERVICES.filter((s) => s.slug !== slug).slice(0, 4);
   const relatedArticleSlugs = SERVICE_ARTICLE_MAP[slug] ?? [];
   const allPosts = getAllPosts();
-  const relatedArticles = relatedArticleSlugs.map((a) => allPosts.find((p) => p.slug === a)).filter(Boolean);
+  const relatedArticles = relatedArticleSlugs
+    .map((a) => allPosts.find((p) => p.slug === a))
+    .filter((p): p is NonNullable<typeof p> => p !== undefined);
 
   const faqSchema = details.faqs.length > 0 ? {
     "@context": "https://schema.org",
@@ -595,7 +598,7 @@ export default async function ServicePage({
                 <div className="p-4">
                   <Link
                     href="/contact"
-                    className="block text-center text-xs font-semibold bg-accent hover:bg-accent-light text-white py-2.5 rounded-lg transition-colors"
+                    className="block text-center text-xs font-semibold bg-accent hover:bg-accent-light text-brand-dark py-2.5 rounded-lg transition-colors"
                   >
                     Book Free Consultation
                   </Link>
@@ -633,10 +636,10 @@ export default async function ServicePage({
                       </ul>
                       {SERVICE_WHO_FOR[slug].notFor.length > 0 && (
                         <>
-                          <p className="text-xs font-semibold text-neutral-400 uppercase tracking-widest mb-2">Probably not for you if…</p>
+                          <p className="text-xs font-semibold text-neutral-600 uppercase tracking-widest mb-2">Probably not for you if…</p>
                           <ul className="space-y-1.5">
                             {SERVICE_WHO_FOR[slug].notFor.map((item) => (
-                              <li key={item} className="flex gap-2 text-sm text-neutral-400">
+                              <li key={item} className="flex gap-2 text-sm text-neutral-600">
                                 <span className="flex-shrink-0">·</span>
                                 {item}
                               </li>
@@ -651,7 +654,7 @@ export default async function ServicePage({
                   {SERVICE_CONTENT_CLIPS[slug] && (
                     <div className="mb-6">
                       <MotionClip {...SERVICE_CONTENT_CLIPS[slug]} sizes="(max-width: 1024px) 100vw, 920px" />
-                      <p className="mt-2 text-xs text-neutral-500">Example figures, not a real client.</p>
+                      <p className="mt-2 text-xs text-neutral-600">Example figures, not a real client.</p>
                     </div>
                   )}
 
@@ -785,7 +788,7 @@ export default async function ServicePage({
                     {details.faqs.map(({ q, a }) => (
                       <div key={q} className="card p-5">
                         <h3 className="text-sm font-semibold text-neutral-900 mb-2">{q}</h3>
-                        <p className="text-sm text-neutral-500 leading-relaxed">{a}</p>
+                        <p className="text-sm text-neutral-600 leading-relaxed">{a}</p>
                       </div>
                     ))}
                   </div>
@@ -819,7 +822,7 @@ export default async function ServicePage({
                   <div className="pt-8 border-t border-neutral-200">
                     <span className="section-label">Quick Self-Audit</span>
                     <h2 className="section-title mt-2 mb-2">Is your company CIPC-compliant?</h2>
-                    <p className="text-sm text-neutral-500 mb-5">Run through these five checks. If any are &quot;no&quot;, we can fix them.</p>
+                    <p className="text-sm text-neutral-600 mb-5">Run through these five checks. If any are &quot;no&quot;, we can fix them.</p>
                     <div className="rounded-xl border border-neutral-200 overflow-hidden">
                       {[
                         "Annual return filed on or before your company's anniversary date?",
@@ -833,7 +836,7 @@ export default async function ServicePage({
                           className="flex items-center gap-4 px-5 py-4 border-b border-neutral-100 last:border-0 bg-white hover:bg-neutral-50 transition-colors"
                         >
                           <div className="w-6 h-6 rounded-full border-2 border-neutral-300 flex items-center justify-center flex-shrink-0">
-                            <span className="text-2xs font-bold text-neutral-400">{i + 1}</span>
+                            <span className="text-2xs font-bold text-neutral-600">{i + 1}</span>
                           </div>
                           <p className="text-sm text-neutral-700 flex-1">{item}</p>
                           <div className="flex gap-2 flex-shrink-0">
@@ -843,7 +846,7 @@ export default async function ServicePage({
                         </div>
                       ))}
                     </div>
-                    <p className="text-xs text-neutral-400 mt-3">
+                    <p className="text-xs text-neutral-600 mt-3">
                       Not sure? <Link href="/contact" className="text-brand hover:underline font-medium">Book a free consultation</Link> — we&apos;ll run a full secretarial health check at no charge.
                     </p>
                   </div>
@@ -874,7 +877,7 @@ export default async function ServicePage({
                   <h3 className="text-sm font-semibold text-neutral-900 group-hover:text-brand transition-colors">
                     {s.shortTitle}
                   </h3>
-                  <p className="text-xs text-neutral-400 mt-1 leading-relaxed">{s.summary}</p>
+                  <p className="text-sm text-neutral-600 mt-1 leading-relaxed">{s.summary}</p>
                 </Link>
               );
             })}
@@ -887,28 +890,8 @@ export default async function ServicePage({
         <section className="py-10 bg-neutral-50 border-t border-neutral-200">
           <div className="container-page">
             <span className="section-label">Related Reading</span>
-            <h2 className="text-sm font-semibold text-neutral-900 mt-2 mb-5">
-              Guides you may find useful
-            </h2>
-            <div className="grid sm:grid-cols-2 gap-4 max-w-2xl">
-              {relatedArticles.map((article) => article && (
-                <Link
-                  key={article.slug}
-                  href={`/resources/${article.slug}`}
-                  className="card p-5 group"
-                >
-                  <span className="text-2xs font-semibold uppercase tracking-widest text-accent block mb-1">
-                    {article.category}
-                  </span>
-                  <p className="text-xs font-semibold text-neutral-800 group-hover:text-brand transition-colors leading-snug mb-2">
-                    {article.title}
-                  </p>
-                  <span className="inline-flex items-center gap-1 text-2xs text-brand font-medium">
-                    Read guide <ArrowRight size={10} />
-                  </span>
-                </Link>
-              ))}
-            </div>
+            <h2 className="section-title mt-2 mb-7">Guides you may find useful</h2>
+            <GuideCards posts={relatedArticles} />
           </div>
         </section>
       )}

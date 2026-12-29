@@ -56,8 +56,8 @@ export default function Vat201Checker() {
       <div className="p-6 space-y-8">
         {GROUPS.map((group) => (
           <fieldset key={group.key}>
-            <legend className="text-xs font-semibold text-neutral-500 uppercase tracking-wider mb-1">{group.title}</legend>
-            <p className="text-xs text-neutral-400 mb-3">{group.hint}</p>
+            <legend className="text-xs font-semibold text-neutral-600 uppercase tracking-wider mb-1">{group.title}</legend>
+            <p className="text-xs text-neutral-600 mb-3">{group.hint}</p>
             <div className="grid sm:grid-cols-2 gap-3">
               {VAT201_FIELDS.filter((f) => f.group === group.key).map((f) => (
                 <label key={f.key} className="block">
@@ -93,7 +93,7 @@ export default function Vat201Checker() {
                 { label: result.expected20 < 0 ? "Field 20 (refund)" : "Field 20 (payable)", value: result.expected20 },
               ].map((t) => (
                 <div key={t.label} className="rounded-lg bg-neutral-50 border border-neutral-200 p-3">
-                  <div className="text-2xs text-neutral-500">{t.label}</div>
+                  <div className="text-2xs text-neutral-600">{t.label}</div>
                   <div className="text-sm font-bold text-neutral-900">{fmt(t.value)}</div>
                 </div>
               ))}
@@ -117,7 +117,7 @@ export default function Vat201Checker() {
           </div>
         )}
 
-        <p className="text-xs text-neutral-400 leading-relaxed">
+        <p className="text-sm text-neutral-600 leading-relaxed">
           Your figures stay in your browser: nothing is sent or stored. This checks arithmetic and common errors only; it is
           not a review of your return. For a full review before you submit,{" "}
           <Link href="/contact" onClick={() => track("consultation_click")} className="text-brand hover:underline">speak to a registered tax practitioner</Link>.

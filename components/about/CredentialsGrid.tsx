@@ -37,7 +37,7 @@ export default function CredentialsGrid() {
             {c.badge}
           </div>
           <h3 className="text-sm font-semibold text-neutral-900 mb-2">{c.title}</h3>
-          <p className="text-xs text-neutral-500 leading-relaxed">{c.desc}</p>
+          <p className="text-sm text-neutral-600 leading-relaxed">{c.desc}</p>
           </div>
         </Reveal>
       ))}

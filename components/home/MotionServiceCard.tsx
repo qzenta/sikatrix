@@ -19,8 +19,8 @@ export function MotionServiceCard({ href, icon, title, summary }: Props) {
         <h3 className="text-base font-semibold text-neutral-900 mb-2 group-hover:text-brand transition-colors">
           {title}
         </h3>
-        <p className="text-sm text-neutral-500 leading-relaxed">{summary}</p>
-        <span className="inline-flex items-center gap-1 text-sm font-medium text-brand mt-3 opacity-0 group-hover:opacity-100 transition-opacity">
+        <p className="text-sm text-neutral-600 leading-relaxed">{summary}</p>
+        <span className="inline-flex items-center gap-1 text-sm font-medium text-brand mt-3">
           Learn more <ArrowRight size={12} />
         </span>
       </Link>

@@ -5,6 +5,7 @@ import TaxCalculator from "@/components/tools/TaxCalculator";
 import CTABlock from "@/components/shared/CTABlock";
 import SarsDeadlinesCard from "@/components/tools/SarsDeadlinesCard";
 import { DEFAULT_OG_IMAGE } from "@/lib/metadata";
+import { HeroArt } from "@/components/graphics/LedgerArt";
 
 // Static page: evaluated at build time and used for the no-JS deadline list.
 const BUILD_DATE = new Date().toISOString().slice(0, 10);
@@ -97,7 +98,8 @@ export default function TaxCalculatorPage() {
 
       {/* Hero */}
       <section className="bg-brand-dark py-12 md:py-16">
-        <div className="container-page">
+        <div className="container-page relative">
+          <HeroArt />
           <nav className="flex items-center gap-2 text-xs text-brand-100 mb-5">
             <Link href="/" className="hover:text-white">Home</Link>
             <span>/</span>
@@ -105,7 +107,7 @@ export default function TaxCalculatorPage() {
             <span>/</span>
             <span className="text-white">Tax Calculator</span>
           </nav>
-          <span className="section-label text-accent-light mb-3 block">Free Tool</span>
+          <span className="section-label text-accent-light mb-3 inline-block">Free Tool</span>
           <h1 className="text-2xl sm:text-3xl font-bold text-white mb-3 leading-snug">
             South Africa Income Tax Calculator
             <span className="block text-lg font-normal text-brand-100 mt-1">2026/27 Tax Year — 1 March 2026 to 28 February 2027</span>
@@ -128,7 +130,7 @@ export default function TaxCalculatorPage() {
             </div>
 
             {/* Right: Reference rail (1/3) */}
-            <div className="space-y-5">
+            <div className="space-y-5 lg:sticky lg:top-24">
 
               {/* Key numbers */}
               <div className="rounded-xl bg-brand-dark text-white p-5">
@@ -160,12 +162,12 @@ export default function TaxCalculatorPage() {
               <SarsDeadlinesCard buildDate={BUILD_DATE} />
 
               {/* Consultation CTA */}
-              <div className="rounded-xl bg-accent p-5 text-white">
+              <div className="rounded-xl bg-accent p-5 text-brand-dark">
                 <p className="text-sm font-semibold mb-1">Not sure what applies to you?</p>
-                <p className="text-xs text-white/80 mb-4 leading-relaxed">
+                <p className="text-sm mb-4 leading-relaxed">
                   Daniel Amoah, our SARS-registered tax practitioner, handles everything: returns, provisional tax, objections, and more.
                 </p>
-                <a href="/contact" className="inline-flex items-center gap-2 bg-white text-accent text-xs font-bold px-4 py-2 rounded-lg hover:bg-white/90 transition-colors">
+                <a href="/contact" className="inline-flex items-center gap-2 bg-brand-dark text-white text-sm font-semibold px-4 py-2 rounded-lg hover:bg-brand transition-colors">
                   Book free consultation →
                 </a>
               </div>
@@ -181,7 +183,7 @@ export default function TaxCalculatorPage() {
           <div className="text-center mb-10">
             <span className="section-label">Reference</span>
             <h2 className="section-title mt-2">2026/27 SARS Tax Tables</h2>
-            <p className="text-sm text-neutral-500 mt-2">
+            <p className="text-sm text-neutral-600 mt-2">
               Tax year: 1 March 2026 – 28 February 2027 ·{" "}
               <a
                 href="https://www.sars.gov.za/tax-rates/income-tax/rates-of-tax-for-individuals/"
@@ -299,12 +301,12 @@ export default function TaxCalculatorPage() {
                   <tr key={r.label} className={i % 2 === 0 ? "bg-white" : "bg-neutral-50"}>
                     <td className="px-4 py-2.5 text-neutral-700">{r.label}</td>
                     <td className="px-4 py-2.5 text-right font-semibold text-neutral-900">{r.monthly}</td>
-                    <td className="px-4 py-2.5 text-right text-neutral-500">{r.annual}</td>
+                    <td className="px-4 py-2.5 text-right text-neutral-600">{r.annual}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
-            <p className="text-xs text-neutral-400 mt-2">
+            <p className="text-xs text-neutral-600 mt-2">
               * Medical credit figures reflect confirmed 2026/27 SARS rates: R376/month for the main member and first dependant, R254/month for each additional dependant.
             </p>
           </div>
@@ -362,7 +364,7 @@ export default function TaxCalculatorPage() {
 
           {/* Source note */}
           <div className="mt-8 p-4 bg-neutral-50 rounded-lg border border-neutral-200">
-            <p className="text-xs text-neutral-500 leading-relaxed">
+            <p className="text-sm text-neutral-600 leading-relaxed">
               <strong className="text-neutral-700">Data sources:</strong>{" "}
               All tax brackets, rebates, thresholds, and medical credits are sourced from the{" "}
               <a href="https://www.sars.gov.za/tax-rates/income-tax/rates-of-tax-for-individuals/" target="_blank" rel="noopener noreferrer" className="text-brand hover:underline">

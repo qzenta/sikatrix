@@ -56,7 +56,7 @@ export default function AuthorityLinks() {
           <h2 className="text-3xl sm:text-4xl font-semibold text-white leading-snug mt-2">
             Official government &amp; industry links
           </h2>
-          <p className="text-base text-white/60 mt-3 max-w-xl mx-auto leading-relaxed">
+          <p className="text-base text-brand-100 mt-3 max-w-xl mx-auto leading-relaxed">
             Direct links to the official platforms and professional bodies that govern accounting,
             tax, and business compliance in South Africa.
           </p>
@@ -65,7 +65,7 @@ export default function AuthorityLinks() {
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {AUTHORITY_LINKS.map((cat) => (
             <div key={cat.category}>
-              <h3 className="text-xs font-semibold uppercase tracking-widest text-accent mb-4">
+              <h3 className="text-xs font-semibold uppercase tracking-widest text-accent-light mb-4">
                 {cat.category}
               </h3>
               <ul className="space-y-4">
@@ -79,13 +79,13 @@ export default function AuthorityLinks() {
                     >
                       <ExternalLink
                         size={13}
-                        className="text-accent mt-0.5 flex-shrink-0 group-hover:text-accent-light transition-colors"
+                        className="text-accent-light mt-0.5 flex-shrink-0 group-hover:text-accent-light transition-colors"
                       />
                       <span>
                         <span className="block text-sm font-medium text-white group-hover:text-accent-light transition-colors">
                           {link.label}
                         </span>
-                        <span className="block text-sm text-white/50 leading-snug mt-0.5">
+                        <span className="block text-sm text-brand-100 leading-snug mt-0.5">
                           {link.desc}
                         </span>
                       </span>

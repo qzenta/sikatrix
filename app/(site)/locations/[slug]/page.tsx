@@ -4,6 +4,7 @@ import Link from "next/link";
 import { MapPin, CheckCircle, ArrowRight, Phone } from "lucide-react";
 import PageHero from "@/components/shared/PageHero";
 import CTABlock from "@/components/shared/CTABlock";
+import GuideCards from "@/components/blog/GuideCards";
 import GoogleMap from "@/components/shared/GoogleMap";
 import { LOCATION_DETAILS } from "@/lib/location-data";
 import { LOCATIONS, SERVICES, SITE } from "@/lib/site";
@@ -161,7 +162,7 @@ export default async function LocationPage({
                     {loc.faqs.map(({ q, a }) => (
                       <div key={q} className="card p-5">
                         <h3 className="text-base font-semibold text-neutral-900 mb-2">{q}</h3>
-                        <p className="text-sm text-neutral-500 leading-relaxed">{a}</p>
+                        <p className="text-sm text-neutral-600 leading-relaxed">{a}</p>
                       </div>
                     ))}
                   </div>
@@ -227,7 +228,7 @@ export default async function LocationPage({
                 </a>
 
                 <div className="mt-5 pt-5 border-t border-neutral-100">
-                  <p className="text-xs font-medium text-neutral-500 mb-3">Popular services</p>
+                  <p className="text-xs font-medium text-neutral-600 mb-3">Popular services</p>
                   <ul className="space-y-1.5">
                     {SERVICES.slice(0, 5).map((s) => (
                       <li key={s.slug}>
@@ -252,37 +253,19 @@ export default async function LocationPage({
         <section className="py-12 bg-neutral-50 border-t border-neutral-200">
           <div className="container-page">
             <span className="section-label">Resources</span>
-            <h2 className="text-sm font-semibold text-neutral-900 mt-2 mb-5">
+            <h2 className="section-title mt-2 mb-7">
               Tax &amp; accounting guides for {loc.name} businesses
             </h2>
-            <div className="grid sm:grid-cols-3 gap-4 max-w-3xl">
-              {latestArticles.map((article) => (
-                <Link
-                  key={article.slug}
-                  href={`/resources/${article.slug}`}
-                  className="card p-5 group"
-                >
-                  <span className="text-2xs font-semibold uppercase tracking-widest text-accent block mb-1">
-                    {article.category}
-                  </span>
-                  <p className="text-xs font-semibold text-neutral-800 group-hover:text-brand transition-colors leading-snug mb-2">
-                    {article.title}
-                  </p>
-                  <span className="inline-flex items-center gap-1 text-2xs text-brand font-medium">
-                    Read guide <ArrowRight size={10} />
-                  </span>
-                </Link>
-              ))}
-            </div>
+            <GuideCards posts={latestArticles} />
           </div>
         </section>
       )}
 
       {/* Nearby locations */}
       {nearby.length > 0 && (
-        <section className="py-12 bg-neutral-50 border-y border-neutral-200">
-          <div className="container-page">
-            <h2 className="text-sm font-semibold text-neutral-900 mb-5">
+        <section className="py-10 bg-brand-dark">
+          <div className="container-page flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
+            <h2 className="text-lg font-semibold text-white">
               We also serve these nearby areas
             </h2>
             <div className="flex flex-wrap gap-4">

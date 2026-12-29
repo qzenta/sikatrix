@@ -66,14 +66,14 @@ export default function HomePage() {
                   </div>
                 )}
                 <div className="p-5">
-                  <span className="inline-block text-2xs font-semibold uppercase tracking-widest text-accent mb-2">
+                  <span className="inline-block text-2xs font-semibold uppercase tracking-widest text-accent-ink mb-2">
                     {post.category}
                   </span>
                   <h3 className="text-sm font-semibold text-neutral-900 leading-snug mb-2 group-hover:text-brand transition-colors">
                     {post.title}
                   </h3>
                   <div className="flex items-center justify-between mt-3">
-                    <div className="flex items-center gap-1.5 text-2xs text-neutral-400">
+                    <div className="flex items-center gap-1.5 text-2xs text-neutral-600">
                       <Calendar size={10} />
                       {new Date(post.publishDate).toLocaleDateString("en-ZA", {
                         day: "numeric",
@@ -81,7 +81,7 @@ export default function HomePage() {
                         year: "numeric",
                       })}
                     </div>
-                    <span className="text-xs text-brand flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+                    <span className="text-xs text-brand flex items-center gap-1">
                       Read <ArrowRight size={10} />
                     </span>
                   </div>

@@ -103,7 +103,7 @@ export default function AboutPage() {
                 <div key={stat.label} className="card p-6">
                   <div className="text-2xl font-bold text-brand mb-1">{stat.value}</div>
                   <div className="text-sm font-semibold text-neutral-900">{stat.label}</div>
-                  <div className="text-xs text-neutral-400 mt-0.5">{stat.sub}</div>
+                  <div className="text-xs text-neutral-600 mt-0.5">{stat.sub}</div>
                 </div>
               ))}
             </Reveal>
@@ -167,7 +167,7 @@ export default function AboutPage() {
       <section className="py-14 bg-neutral-800">
         <div className="container-page">
           <div className="text-center mb-10">
-            <span className="text-xs font-semibold uppercase tracking-widest text-accent block mb-2">Credentials &amp; Partners</span>
+            <span className="text-xs font-semibold uppercase tracking-widest text-accent-light block mb-2">Credentials &amp; Partners</span>
             <h2 className="text-3xl sm:text-4xl font-semibold text-white leading-snug mt-0">Qualified, registered, and recognised</h2>
           </div>
           <CredentialsGrid />
@@ -188,7 +188,7 @@ export default function AboutPage() {
                   <Icon size={20} className="text-accent-light" />
                 </div>
                 <h3 className="text-sm font-semibold text-white mb-2">{title}</h3>
-                <p className="text-xs text-neutral-400 leading-relaxed">{desc}</p>
+                <p className="text-sm text-neutral-300 leading-relaxed">{desc}</p>
               </div>
             ))}
           </div>

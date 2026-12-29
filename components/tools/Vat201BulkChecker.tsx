@@ -173,7 +173,7 @@ export default function Vat201BulkChecker() {
           </ul>
         </div>
       )}
-      <p className="text-2xs text-neutral-500">
+      <p className="text-2xs text-neutral-600">
         Your figures stay in your browser and are never sent or stored. Only an access key, if you enter one, is checked with Sikatrix.
         The checks cover arithmetic and the standard-rate fraction only, not whether amounts are in the right fields for the business.
       </p>

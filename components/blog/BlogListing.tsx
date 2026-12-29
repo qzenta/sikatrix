@@ -20,8 +20,8 @@ function isNew(publishDate: string) {
 function CategoryBadge({ label, small = false }: { label: string; small?: boolean }) {
   return (
     <span
-      className={`inline-flex items-center font-semibold uppercase tracking-widest border border-accent/30 bg-accent/10 text-accent rounded ${
-        small ? "text-[9px] px-1.5 py-0.5" : "text-2xs px-2 py-1"
+      className={`inline-flex items-center font-semibold uppercase tracking-widest border border-accent/30 bg-accent/10 text-accent-ink rounded ${
+        small ? "text-2xs px-1.5 py-0.5" : "text-2xs px-2 py-1"
       }`}
     >
       {label}
@@ -134,8 +134,8 @@ export function BlogListingView({
           {latestPost && safePage === 1 && (
             <div>
               <div className="flex items-center gap-2 mb-3">
-                <Sparkles size={14} className="text-accent" />
-                <span className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-widest bg-accent text-white px-3 py-1 rounded-full shadow-sm">
+                <Sparkles size={14} className="text-accent-ink" />
+                <span className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-widest bg-accent text-brand-dark px-3 py-1 rounded-full shadow-sm">
                   Latest News
                 </span>
               </div>
@@ -159,23 +159,23 @@ export function BlogListingView({
                 </div>
                 <div className="flex-1 p-5 flex flex-col justify-center">
                   <div className="flex items-center gap-2 mb-2.5">
-                    <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-widest text-white bg-accent px-2 py-0.5 rounded-full">
+                    <span className="inline-flex items-center gap-1 text-2xs font-bold uppercase tracking-widest text-brand-dark bg-accent px-2 py-0.5 rounded-full">
                       New
                     </span>
                     <CategoryBadge label={latestPost.category} small />
                     <span className="text-neutral-300">·</span>
-                    <span className="text-2xs text-neutral-400 flex items-center gap-1">
+                    <span className="text-2xs text-neutral-600 flex items-center gap-1">
                       <Clock size={9} /> {latestPost.readTime}
                     </span>
                   </div>
                   <h2 className="text-base font-semibold text-neutral-900 leading-snug mb-2 group-hover:text-brand transition-colors">
                     {latestPost.title}
                   </h2>
-                  <p className="text-sm text-neutral-500 leading-relaxed mb-3 line-clamp-2">
+                  <p className="text-sm text-neutral-600 leading-relaxed mb-3 line-clamp-2">
                     {latestPost.description}
                   </p>
                   <div className="flex items-center justify-between">
-                    <span className="text-2xs text-neutral-400 flex items-center gap-1">
+                    <span className="text-2xs text-neutral-600 flex items-center gap-1">
                       <Calendar size={9} />
                       {new Date(latestPost.publishDate).toLocaleDateString("en-ZA", {
                         day: "numeric", month: "short", year: "numeric",
@@ -219,7 +219,7 @@ export function BlogListingView({
                   <div className="flex items-center gap-2 mb-2.5">
                     <CategoryBadge label={featured.category} small />
                     <span className="text-neutral-300">·</span>
-                    <span className="text-2xs text-neutral-400 flex items-center gap-1">
+                    <span className="text-2xs text-neutral-600 flex items-center gap-1">
                       <Clock size={9} /> {featured.readTime}
                     </span>
                     <span className="text-2xs font-semibold text-brand bg-brand/10 border border-brand/20 px-2 py-0.5 rounded">
@@ -229,7 +229,7 @@ export function BlogListingView({
                   <h2 className="text-base font-semibold text-neutral-900 leading-snug mb-2 group-hover:text-brand transition-colors">
                     {featured.title}
                   </h2>
-                  <p className="text-sm text-neutral-500 leading-relaxed mb-3 line-clamp-2">
+                  <p className="text-sm text-neutral-600 leading-relaxed mb-3 line-clamp-2">
                     {featured.description}
                   </p>
                   <span className="inline-flex items-center gap-1.5 text-sm font-medium text-brand translate-x-0 group-hover:translate-x-1 transition-transform duration-200">
@@ -241,7 +241,7 @@ export function BlogListingView({
           )}
 
           {!latestPost && !featured && (
-            <p className="text-sm text-neutral-500 py-8 text-center">
+            <p className="text-sm text-neutral-600 py-8 text-center">
               No articles in this category yet.
             </p>
           )}
@@ -273,7 +273,7 @@ export function BlogListingView({
                     <CategoryBadge label={post.category} small />
                   </div>
                   {isNew(post.publishDate) && (
-                    <span className="flex-shrink-0 text-[9px] font-bold uppercase tracking-wide bg-accent text-white px-1.5 py-0.5 rounded-full mt-0.5">
+                    <span className="flex-shrink-0 text-2xs font-bold uppercase tracking-wide bg-accent text-brand-dark px-1.5 py-0.5 rounded-full mt-0.5">
                       New
                     </span>
                   )}
@@ -281,7 +281,7 @@ export function BlogListingView({
               ))}
             </div>
             <div className="px-4 py-3 border-t border-neutral-100 bg-neutral-50">
-              <p className="text-[10px] text-neutral-400 text-center">
+              <p className="text-2xs text-neutral-600 text-center">
                 {allByDate.length} articles · updated regularly
               </p>
             </div>
@@ -295,7 +295,7 @@ export function BlogListingView({
         <div>
           <div className="flex items-center gap-3 mb-5">
             <div className="h-px flex-1 bg-neutral-300" />
-            <span className="text-xs font-semibold uppercase tracking-widest text-neutral-500">
+            <span className="text-xs font-semibold uppercase tracking-widest text-neutral-600">
               {totalPages > 1 ? `More Articles — Page ${safePage} of ${totalPages}` : "More Articles"}
             </span>
             <div className="h-px flex-1 bg-neutral-300" />
@@ -320,7 +320,7 @@ export function BlogListingView({
                     <div className="w-full h-full bg-gradient-to-br from-brand to-brand/70" />
                   )}
                   {isNew(post.publishDate) && (
-                    <span className="absolute top-2 left-2 text-[9px] font-bold uppercase tracking-widest bg-accent text-white px-1.5 py-0.5 rounded-full">
+                    <span className="absolute top-2 left-2 text-2xs font-bold uppercase tracking-widest bg-accent text-brand-dark px-1.5 py-0.5 rounded-full">
                       New
                     </span>
                   )}
@@ -329,16 +329,16 @@ export function BlogListingView({
                   <div className="flex items-center gap-2 mb-2.5">
                     <CategoryBadge label={post.category} small />
                     <span className="text-neutral-300">·</span>
-                    <span className="text-2xs text-neutral-400">{post.readTime}</span>
+                    <span className="text-2xs text-neutral-600">{post.readTime}</span>
                   </div>
                   <h2 className="text-sm font-semibold text-neutral-800 leading-snug mb-2 group-hover:text-brand transition-colors line-clamp-2">
                     {post.title}
                   </h2>
-                  <p className="text-xs text-neutral-500 leading-relaxed mb-3 line-clamp-2">
+                  <p className="text-sm text-neutral-600 leading-relaxed mb-3 line-clamp-2">
                     {post.description}
                   </p>
                   <div className="flex items-center justify-between">
-                    <span className="text-2xs text-neutral-400 flex items-center gap-1">
+                    <span className="text-2xs text-neutral-600 flex items-center gap-1">
                       <Calendar size={9} />
                       {new Date(post.publishDate).toLocaleDateString("en-ZA", {
                         day: "numeric", month: "short", year: "numeric",

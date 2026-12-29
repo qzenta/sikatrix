@@ -5,6 +5,7 @@ import CTABlock from "@/components/shared/CTABlock";
 import { DEFAULT_OG_IMAGE, buildFAQSchema } from "@/lib/metadata";
 import { DEPENDS_ON_YOU, REVIEWED_ON, VAT_CATEGORIES, VAT_METHODS } from "@/lib/rules/compliance-calendar";
 import { HOLIDAYS_SOURCE, PUBLIC_HOLIDAYS } from "@/lib/rules/public-holidays";
+import { HeroArt } from "@/components/graphics/LedgerArt";
 
 export const metadata: Metadata = {
   title: { absolute: "SARS Compliance Calendar 2026/27 and 2027/28 | Sikatrix" },
@@ -65,7 +66,8 @@ export default function SarsComplianceCalendarPage() {
 
       {/* Hero */}
       <section className="bg-brand-dark py-12 md:py-16">
-        <div className="container-page">
+        <div className="container-page relative">
+          <HeroArt />
           <nav className="flex items-center gap-2 text-xs text-brand-100 mb-5">
             <Link href="/" className="hover:text-white">Home</Link>
             <span>/</span>
@@ -73,7 +75,7 @@ export default function SarsComplianceCalendarPage() {
             <span>/</span>
             <span className="text-white">SARS Compliance Calendar</span>
           </nav>
-          <span className="section-label text-accent-light mb-3 block">Free Tool</span>
+          <span className="section-label text-accent-light mb-3 inline-block">Free Tool</span>
           <h1 className="text-2xl sm:text-3xl font-bold text-white mb-3 leading-snug">
             SARS Compliance Calendar
             <span className="block text-lg font-normal text-brand-100 mt-1">2026/27 and 2027/28 Tax Years · PAYE, VAT, Provisional Tax &amp; More</span>
@@ -93,7 +95,7 @@ export default function SarsComplianceCalendarPage() {
               <ComplianceCalendar />
             </div>
 
-            <div className="space-y-5">
+            <div className="space-y-5 lg:sticky lg:top-24">
               {/* Category legend / quick facts */}
               <div className="rounded-xl bg-brand-dark text-white p-5">
                 <p className="text-2xs font-semibold uppercase tracking-widest text-accent-light mb-4">Quick Reference</p>
@@ -116,7 +118,7 @@ export default function SarsComplianceCalendarPage() {
 
               {/* Related tools */}
               <div className="card p-5">
-                <p className="text-2xs font-semibold uppercase tracking-widest text-accent mb-3">Related Tools</p>
+                <p className="text-2xs font-semibold uppercase tracking-widest text-accent-ink mb-3">Related Tools</p>
                 <ul className="space-y-2">
                   <li><Link href="/tools/tax-calculator" className="text-sm text-brand hover:underline">Income Tax Calculator →</Link></li>
                   <li><Link href="/tools/vat-calculator" className="text-sm text-brand hover:underline">VAT Calculator →</Link></li>
@@ -124,13 +126,13 @@ export default function SarsComplianceCalendarPage() {
                 </ul>
               </div>
 
-              <div className="rounded-xl bg-accent p-5 text-white">
+              <div className="rounded-xl bg-accent p-5 text-brand-dark">
                 <p className="text-sm font-semibold mb-1">Never miss a deadline again</p>
-                <p className="text-xs text-white/80 mb-4 leading-relaxed">
+                <p className="text-sm mb-4 leading-relaxed">
                   We build a client-specific compliance calendar — including your exact CIPC and
                   VAT category dates — and handle every submission on time.
                 </p>
-                <Link href="/contact" className="inline-flex items-center gap-2 bg-white text-accent text-xs font-bold px-4 py-2 rounded-lg hover:bg-white/90 transition-colors">
+                <Link href="/contact" className="inline-flex items-center gap-2 bg-brand-dark text-white text-sm font-semibold px-4 py-2 rounded-lg hover:bg-brand transition-colors">
                   Book free consultation →
                 </Link>
               </div>
@@ -171,7 +173,7 @@ export default function SarsComplianceCalendarPage() {
                 </tbody>
               </table>
             </div>
-            <ul className="mt-3 text-xs text-neutral-500 space-y-1">
+            <ul className="mt-3 text-xs text-neutral-600 space-y-1">
               {VAT_METHODS.map((m) => (
                 <li key={m.id}><strong>{m.name}:</strong> {m.dueRule}.</li>
               ))}
@@ -192,7 +194,7 @@ export default function SarsComplianceCalendarPage() {
 
           <div>
             <h2 className="text-lg font-semibold text-neutral-900 mb-3">Public holidays used for adjustments</h2>
-            <p className="text-xs text-neutral-500 mb-3">
+            <p className="text-xs text-neutral-600 mb-3">
               Source:{" "}
               <a href={HOLIDAYS_SOURCE.url} className="underline" rel="noopener noreferrer">{HOLIDAYS_SOURCE.title}</a>
               ; 4 November 2026 per Proclamation Notice 346 of 2026, Government Gazette 55352. A holiday on a Sunday moves to the Monday (Public Holidays Act). The list covers the calendar window, which ends on 29 February 2028.

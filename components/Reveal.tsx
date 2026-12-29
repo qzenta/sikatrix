@@ -16,8 +16,9 @@ const MAX_STEPS = 8;
  * Scroll reveal that never hides server-rendered content.
  *
  * The server HTML (and a no-JS visit) is always fully visible. On mount, only an
- * element whose top is below the viewport is moved to the hidden start state;
- * it is revealed once, when it enters view. Elements already in view on load
+ * element whose top is below the viewport is set 16px low; it slides into place
+ * once, when it enters view. It is never made invisible, so a fast scroll can't
+ * run into a blank section. Elements already in view on load
  * are left alone, so there is no flash and no layout shift (only opacity and
  * transform change). Reduced motion skips the effect entirely.
  */

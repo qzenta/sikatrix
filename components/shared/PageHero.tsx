@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
+import { HeroArt } from "@/components/graphics/LedgerArt";
 
 interface Crumb {
   label: string;
@@ -61,6 +62,7 @@ export default function PageHero({
       <div className="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-black/20 to-transparent pointer-events-none" />
 
       <div className="container-page relative">
+        {!bgImage && <HeroArt />}
         {/* Breadcrumb */}
         {crumbs && crumbs.length > 0 && (
           <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 mb-4 text-xs text-brand-100">
