@@ -1,5 +1,17 @@
 # CURRENT_STATE.md
 
+## 2026-12-29: deadline chart in the homepage slider
+
+Branch: `feat/hero-deadline-chart`, cut from `master` at `737f47f`. Requested by the owner on 29 December 2026.
+
+- Slide 2 (Tax compliance) of `components/home/Hero.tsx` shows `components/home/DeadlineChart.tsx` in place of the photo. Slides 1 and 3, and all the text, are unchanged.
+- The chart counts the 23 SARS returns of one example company (staff, VAT Category A, February year-end). `tests/deadline-chart.test.ts` works the counts out from `lib/rules/client-calendar.ts`.
+- The movement is CSS in `app/globals.css`, about three seconds, once each time the slide opens. No video, no new package.
+- `/photos/home/hero-slide-2.jpg` stays: the Alberton and Germiston pages use it.
+- Tests run in a stand-in runner only. The full `npm run check` has NOT been run.
+
+---
+
 ## 2026-12-29: motion clips
 
 Branch: `feat/motion-clips`, cut from `master` at `f06bed1`. Requested by the owner on 29 December 2026.

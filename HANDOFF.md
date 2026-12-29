@@ -1,5 +1,11 @@
 # HANDOFF.md
 
+## 2026-12-29: deadline chart in the homepage slider
+
+- Branch `feat/hero-deadline-chart`. If a filing rule changes in `lib/rules`, `tests/deadline-chart.test.ts` says which month in `DeadlineChart.tsx` to update.
+
+---
+
 ## 2026-12-29: motion clips
 
 - Branch `feat/motion-clips`. Start with `motion/README.md` for how clips are made and changed.

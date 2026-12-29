@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Phone, ChevronLeft, ChevronRight, CheckCircle } from "lucide-react";
 import { AnimatePresence, MotionConfig, motion } from "framer-motion";
+import DeadlineChart from "@/components/home/DeadlineChart";
 import { SITE } from "@/lib/site";
 
 type Cta = {
@@ -20,9 +21,8 @@ type HeroSlide = {
   highlight: string;
   body: string;
   points: string[];
-  image: string;
-  imageAlt: string;
-  imagePosition: string;
+  /** Leave the photo out and the panel shows the deadline chart. */
+  photo?: { src: string; alt: string; position: string };
   panelNote: string;
   secondaryCta: Cta;
 };
@@ -42,9 +42,11 @@ const SLIDES: HeroSlide[] = [
     highlight: "Alberton calls first",
     body: "Led by Daniel Amoah, SAIPA-registered Professional Accountant (SA) and SARS Tax Practitioner. Since 2017, we have helped Gauteng businesses with fixed-fee quotes, same-day responses and no year-end surprises.",
     points: ["Fixed-fee quotes upfront", "Same-day responses"],
-    image: "/photos/home/hero-slide-1.jpg",
-    imageAlt: "Black businesswoman presenting financial results to colleagues",
-    imagePosition: "center 28%",
+    photo: {
+      src: "/photos/home/hero-slide-1.jpg",
+      alt: "Black businesswoman presenting financial results to colleagues",
+      position: "center 28%",
+    },
     panelNote: "Local advisory, built around your business",
     secondaryCta: { label: "View pricing", href: "/pricing", kind: "link" },
   },
@@ -55,9 +57,6 @@ const SLIDES: HeroSlide[] = [
     highlight: "handled for you",
     body: "Provisional tax, VAT returns and SARS disputes handled with clear deadlines and written explanations. Your filing calendar stays visible and your records stay ready.",
     points: ["ITR12 and ITR14 returns filed on time", "Provisional tax calculated and submitted"],
-    image: "/photos/home/hero-slide-2.jpg",
-    imageAlt: "Black professionals reviewing documents together at a table",
-    imagePosition: "center 38%",
     panelNote: "Deadlines tracked, records kept ready",
     secondaryCta: { label: SITE.phone, href: `tel:${SITE.phoneRaw}`, kind: "phone" },
   },
@@ -68,13 +67,18 @@ const SLIDES: HeroSlide[] = [
     highlight: "anywhere",
     body: "Cloud accounting setup, migration and ongoing support. You will always know exactly where your business stands.",
     points: ["Setup and migration managed end to end", "Bank feeds, reconciliations and management accounts"],
-    image: "/photos/home/hero-slide-3.jpg",
-    imageAlt: "Black women working together on a laptop",
-    imagePosition: "center 42%",
+    photo: {
+      src: "/photos/home/hero-slide-3.jpg",
+      alt: "Black women working together on a laptop",
+      position: "center 42%",
+    },
     panelNote: "Cloud tools, reconciled and supported",
     secondaryCta: { label: "Explore services", href: "/services", kind: "link" },
   },
 ];
+
+const NOTE_PILL =
+  "inline-flex max-w-[calc(100%-2rem)] rounded-xl border border-white/20 bg-brand-dark/80 px-3 py-2 text-xs font-semibold text-white backdrop-blur";
 
 const STATS = [
   { value: "SAIPA", label: "Professional Accountant (SA)" },
@@ -181,7 +185,7 @@ export default function Hero() {
               <div className="flex items-center gap-1">
                 {SLIDES.map((item, index) => (
                   <button
-                    key={item.image}
+                    key={item.pillar}
                     type="button"
                     onClick={() => goTo(index)}
                     className="p-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-light focus-visible:ring-offset-2 focus-visible:ring-offset-brand-dark"
@@ -228,33 +232,35 @@ export default function Hero() {
             <div className="relative h-40 min-w-0 overflow-hidden rounded-2xl border border-white/15 bg-brand-light shadow-2xl shadow-black/30 sm:h-52 lg:h-[min(46svh,440px)] lg:max-h-[46svh] lg:rounded-3xl">
               <AnimatePresence mode="wait" initial={false}>
                 <motion.div
-                  key={slide.image}
+                  key={slide.pillar}
                   className="absolute inset-0"
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   exit={{ opacity: 0 }}
                   transition={{ duration: 0.35, ease: "easeInOut" }}
                 >
-                  <Image
-                    src={slide.image}
-                    alt={slide.imageAlt}
-                    fill
-                    priority={current === 0}
-                    sizes="(max-width: 1024px) 100vw, 42vw"
-                    className="object-cover"
-                    style={{ objectPosition: slide.imagePosition }}
-                  />
+                  {slide.photo ? (
+                    <>
+                      <Image
+                        src={slide.photo.src}
+                        alt={slide.photo.alt}
+                        fill
+                        priority={current === 0}
+                        sizes="(max-width: 1024px) 100vw, 42vw"
+                        className="object-cover"
+                        style={{ objectPosition: slide.photo.position }}
+                      />
+                      <div
+                        className="absolute inset-0 bg-gradient-to-t from-brand-dark/85 via-brand-dark/10 to-transparent"
+                        aria-hidden="true"
+                      />
+                      <p className={`absolute bottom-4 left-4 sm:bottom-5 sm:left-5 ${NOTE_PILL}`}>{slide.panelNote}</p>
+                    </>
+                  ) : (
+                    <DeadlineChart note={slide.panelNote} />
+                  )}
                 </motion.div>
               </AnimatePresence>
-              <div
-                className="absolute inset-0 bg-gradient-to-t from-brand-dark/85 via-brand-dark/10 to-transparent"
-                aria-hidden="true"
-              />
-              <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5">
-                <p className="inline-flex max-w-full rounded-xl border border-white/20 bg-brand-dark/80 px-3 py-2 text-xs font-semibold text-white backdrop-blur">
-                  {slide.panelNote}
-                </p>
-              </div>
             </div>
           </div>
         </div>
