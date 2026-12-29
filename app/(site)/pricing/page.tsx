@@ -52,6 +52,10 @@ const FAQS = [
     a: "We tier pricing by transaction volume and entity complexity. The prices above are starting points. Book a free consultation and we'll quote accurately for your specific business.",
   },
   {
+    q: "Is the accounting software included?",
+    a: "No. You hold your own subscription, such as Xero or SimplePay, and pay the provider directly. Our fees cover our work.",
+  },
+  {
     q: "Do you add VAT?",
     a: "No. Sikatrix is not VAT registered, so all fees are quoted without VAT.",
   },
@@ -204,7 +208,7 @@ export default function PricingPage() {
             <h2 className="text-2xl font-bold text-neutral-900 md:text-3xl">About our fees</h2>
             <dl className="mt-6 grid gap-4 sm:grid-cols-2">
               {FAQS.map((faq, i) => (
-                <div key={faq.q} className={`rounded-xl border border-neutral-200 bg-white p-5 ${i === 0 ? "sm:col-span-2" : ""}`}>
+                <div key={faq.q} className={`rounded-xl border border-neutral-200 bg-white p-5 ${i === 0 || i === FAQS.length - 1 ? "sm:col-span-2" : ""}`}>
                   <dt className="text-base font-semibold text-neutral-900">{faq.q}</dt>
                   <dd className="mt-2 text-sm leading-relaxed text-neutral-600">{faq.a}</dd>
                 </div>

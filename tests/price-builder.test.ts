@@ -10,6 +10,8 @@ import {
   PRICED_SERVICES,
   QUICK_STARTS,
   SERVICE_IDS,
+  SOFTWARE_NOTE,
+  needsSoftware,
   parsePlan,
   planContactService,
   planLines,
@@ -96,6 +98,19 @@ describe("the price a visitor builds", () => {
     expect(page).toContain("Sikatrix is not VAT registered");
     expect(page).toContain("applies only to advice, SARS audits, and objections");
     expect(page).toContain("free, for 30 minutes");
+  });
+});
+
+describe("software subscriptions", () => {
+  it("says that clients pay for their own, and never that software is included", () => {
+    expect(builder).toContain(SOFTWARE_NOTE);
+    expect(page).toContain("You hold your own subscription, such as Xero or SimplePay, and pay the provider directly.");
+    expect(builder + page).not.toMatch(/licence setup|software (is )?included in/i);
+  });
+
+  it("shows the note only for work that runs on the client's software", () => {
+    for (const id of ["bookkeeping", "payroll", "cloud"] as const) expect(needsSoftware(plan({ on: [id] }))).toBe(true);
+    expect(needsSoftware(plan({ on: ["statements", "tax", "secretarial"] }))).toBe(false);
   });
 });
 
