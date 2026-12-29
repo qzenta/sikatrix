@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 
@@ -37,9 +38,14 @@ export default function PageHero({
       {/* Optional background photo */}
       {bgImage && (
         <>
-          <div
-            className="absolute inset-0 bg-cover"
-            style={{ backgroundImage: `url(${bgImage})`, backgroundPosition: bgPosition }}
+          <Image
+            src={bgImage}
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover"
+            style={{ objectPosition: bgPosition }}
           />
           {/* Base dark layer */}
           <div className="absolute inset-0 bg-brand-dark/70" />
