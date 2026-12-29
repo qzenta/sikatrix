@@ -30,10 +30,10 @@ export default function CookieBanner() {
   return (
     <div className="fixed bottom-4 left-4 right-4 md:right-auto md:left-6 md:max-w-sm z-50 bg-white rounded-xl border border-neutral-200 shadow-lg p-5">
       <div className="flex items-start gap-3 mb-3">
-        <Cookie size={16} className="text-accent mt-0.5 flex-shrink-0" />
+        <Cookie size={16} className="text-accent-ink mt-0.5 flex-shrink-0" />
         <div>
           <p className="text-sm font-medium text-neutral-900 mb-1">We use cookies</p>
-          <p className="text-xs text-neutral-500 leading-relaxed">
+          <p className="text-sm text-neutral-600 leading-relaxed">
             We use cookies to improve your experience and analyse site usage.
             See our{" "}
             <Link href="/cookie-policy" className="text-brand underline">
@@ -48,7 +48,7 @@ export default function CookieBanner() {
         </div>
         <button
           onClick={decline}
-          className="text-neutral-400 hover:text-neutral-600 transition-colors flex-shrink-0"
+          className="text-neutral-600 hover:text-neutral-600 transition-colors flex-shrink-0"
           aria-label="Dismiss"
         >
           <X size={14} />

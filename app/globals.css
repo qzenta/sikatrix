@@ -67,6 +67,28 @@
            hover:bg-brand hover:text-white transition-colors duration-150;
   }
 
+  /* Legal pages: Tailwind resets headings and lists, so they get their look here */
+  .legal-copy > h2 {
+    @apply mt-10 mb-3 text-xl font-semibold text-neutral-900 scroll-mt-24;
+  }
+  .legal-copy > h2:first-child {
+    @apply mt-0;
+  }
+  .legal-copy > h3 {
+    @apply mt-6 mb-2 text-base font-semibold text-neutral-800;
+  }
+  .legal-copy > p,
+  .legal-copy > ul {
+    @apply mb-4 text-base leading-relaxed text-neutral-700;
+  }
+  .legal-copy > ul {
+    @apply list-disc space-y-1.5 pl-5 marker:text-accent;
+  }
+  .legal-copy > p > a,
+  .legal-copy > ul a {
+    @apply text-brand underline underline-offset-2;
+  }
+
   .btn-ghost {
     @apply inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md
            text-neutral-600 font-medium text-sm
@@ -74,7 +96,7 @@
   }
 
   .section-label {
-    @apply text-xs font-semibold uppercase tracking-widest text-accent
+    @apply text-xs font-semibold uppercase tracking-widest text-accent-ink
            border-b-2 border-accent pb-0.5;
   }
 
@@ -83,7 +105,7 @@
   }
 
   .section-subtitle {
-    @apply text-base text-neutral-500 leading-relaxed max-w-xl;
+    @apply text-base text-neutral-600 leading-relaxed max-w-xl;
   }
 
   .card {
@@ -147,9 +169,11 @@
 /* ── Cycle 3 motion ─────────────────────────────────────────── */
 
 /* Scroll reveal (components/Reveal.tsx). The attribute is only ever set by JS
-   on elements below the fold, so server HTML is never hidden. */
+   on elements below the fold, so server HTML is never hidden. A waiting element
+   stays visible and only sits 16px low: fading from nothing left whole sections
+   blank during a fast scroll on a phone. */
 [data-reveal="pending"] {
-  opacity: 0;
+  opacity: 1;
   transform: translate3d(0, 16px, 0);
 }
 [data-reveal="shown"] {

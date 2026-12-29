@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ChevronDown } from "lucide-react";
+import LedgerArt from "@/components/graphics/LedgerArt";
 import PageHero from "@/components/shared/PageHero";
 import CTABlock from "@/components/shared/CTABlock";
 import { SITE } from "@/lib/site";
@@ -158,6 +159,24 @@ const faqSchema = {
   ),
 };
 
+const topicId = (category: string) => category.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+
+/** Shown beside the questions on computers and under them on phones */
+const contact = (heading: string, copy: string) => (
+  <>
+    <h3 className={`mb-2 text-base font-semibold ${heading}`}>Still have a question?</h3>
+    <p className={`mb-5 text-sm leading-relaxed ${copy}`}>If you didn&apos;t find what you were looking for, reach us directly.</p>
+    <div className="flex flex-wrap gap-3">
+      <Link href="/contact" className="btn-primary text-sm">
+        Book a Free Consultation
+      </Link>
+      <a href={`tel:${SITE.phoneRaw}`} className="btn-outline bg-white text-sm">
+        {SITE.phone}
+      </a>
+    </div>
+  </>
+);
+
 export default function FAQPage() {
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: "Home", url: SITE.url },
@@ -178,55 +197,55 @@ export default function FAQPage() {
         bgImage="/photos/blog/sars-penalty-review.jpg"
       />
 
-      <section className="py-14 bg-neutral-50 border-t-[3px] border-white/40">
-        <div className="container-page max-w-3xl">
-          <div className="space-y-12">
+      <section className="py-10 md:py-14 bg-neutral-100 border-t-[3px] border-white/40">
+        <div className="container-page grid items-start gap-8 lg:grid-cols-[280px_1fr]">
+          {/* Topics: a row of buttons on phones, a list that stays in view on computers */}
+          <aside className="space-y-5 lg:sticky lg:top-24">
+            <nav aria-label="Question topics" className="lg:rounded-xl lg:border lg:border-neutral-200 lg:bg-white lg:p-5">
+              <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-accent-ink">Topics</p>
+              <ul className="flex flex-wrap gap-2 lg:flex-col lg:gap-1">
+                {FAQS.map((section) => (
+                  <li key={section.category}>
+                    <a
+                      href={`#${topicId(section.category)}`}
+                      className="flex items-center justify-between gap-2 rounded-lg border border-neutral-200 bg-white px-3 py-2 text-sm font-medium text-neutral-800 hover:border-brand hover:text-brand"
+                    >
+                      {section.category}
+                      <span className="text-2xs font-normal text-neutral-600">{section.items.length}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+            <div className="hidden overflow-hidden rounded-xl bg-gradient-to-br from-brand to-brand-dark p-6 lg:block">
+              {contact("text-white", "text-brand-100")}
+              <LedgerArt className="mt-6 w-full opacity-80" />
+            </div>
+          </aside>
+
+          <div className="space-y-6">
             {FAQS.map((section) => (
-              <div key={section.category}>
-                <h2 className="text-xs font-semibold uppercase tracking-widest text-accent mb-5">
-                  {section.category}
-                </h2>
-                <div className="divide-y divide-neutral-200 border-t border-b border-neutral-200">
+              <div key={section.category} id={topicId(section.category)} className="rounded-xl border border-neutral-200 bg-white scroll-mt-24 p-5 sm:p-7">
+                <h2 className="mb-2 text-lg font-semibold text-neutral-900">{section.category}</h2>
+                <div className="divide-y divide-neutral-200">
                   {section.items.map((item) => (
-                    <details key={item.q} className="group py-4">
-                      <summary className="flex items-center justify-between gap-4 cursor-pointer list-none">
-                        <span className="text-sm font-semibold text-neutral-900 leading-snug">
-                          {item.q}
-                        </span>
+                    <details key={item.q} className="group py-4 last:pb-0">
+                      <summary className="flex cursor-pointer list-none items-center justify-between gap-4">
+                        <span className="text-base font-medium leading-snug text-neutral-900 group-hover:text-brand">{item.q}</span>
                         <ChevronDown
-                          size={15}
-                          className="text-neutral-400 flex-shrink-0 transition-transform duration-200 group-open:rotate-180"
+                          size={18}
+                          aria-hidden="true"
+                          className="flex-shrink-0 text-brand transition-transform duration-200 group-open:rotate-180"
                         />
                       </summary>
-                      <p className="mt-3 text-sm text-neutral-600 leading-relaxed">
-                        {item.a}
-                      </p>
+                      <p className="mt-3 max-w-3xl text-base leading-relaxed text-neutral-700">{item.a}</p>
                     </details>
                   ))}
                 </div>
               </div>
             ))}
-          </div>
-
-          {/* Still have questions */}
-          <div className="mt-14 rounded-xl bg-brand-50 border border-brand/10 p-8 text-center">
-            <h3 className="text-base font-semibold text-neutral-900 mb-2">
-              Still have a question?
-            </h3>
-            <p className="text-sm text-neutral-500 mb-5">
-              If you didn't find what you were looking for, reach us directly —
-              we're happy to help.
-            </p>
-            <div className="flex flex-wrap justify-center gap-3">
-              <Link href="/contact" className="btn-primary text-sm">
-                Book a Free Consultation
-              </Link>
-              <a
-                href={`tel:${SITE.phoneRaw}`}
-                className="btn-outline text-sm"
-              >
-                {SITE.phone}
-              </a>
+            <div className="rounded-xl border border-brand/10 bg-brand-50 p-6 lg:hidden">
+              {contact("text-neutral-900", "text-neutral-600")}
             </div>
           </div>
         </div>

@@ -20,6 +20,8 @@ const config: Config = {
           DEFAULT: "#D4920A",
           light: "#F0A823",
           dark: "#A5710A",
+          // Text only: the brand gold, dark enough to read at small sizes on white
+          ink: "#8A5D06",
         },
         neutral: {
           50: "#F8FAFC",
@@ -38,7 +40,7 @@ const config: Config = {
         sans: ["var(--font-inter)", "system-ui", "sans-serif"],
       },
       fontSize: {
-        "2xs": ["0.625rem", { lineHeight: "1rem" }],
+        "2xs": ["0.75rem", { lineHeight: "1rem" }],
       },
       maxWidth: {
         "8xl": "88rem",

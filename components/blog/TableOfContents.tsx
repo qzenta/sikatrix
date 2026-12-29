@@ -40,7 +40,7 @@ export default function TableOfContents({ headings }: TableOfContentsProps) {
 
   return (
     <div className="card p-5">
-      <p className="text-2xs font-semibold uppercase tracking-widest text-accent mb-4">
+      <p className="text-2xs font-semibold uppercase tracking-widest text-accent-ink mb-4">
         In this article
       </p>
       <nav>
@@ -54,7 +54,7 @@ export default function TableOfContents({ headings }: TableOfContentsProps) {
                 } ${
                   activeId === id
                     ? "text-brand font-semibold"
-                    : "text-neutral-500 hover:text-brand"
+                    : "text-neutral-600 hover:text-brand"
                 }`}
               >
                 {text}

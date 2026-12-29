@@ -20,7 +20,7 @@ export default function TrustBar() {
   return (
     <section className="border-b border-neutral-100 bg-neutral-50 py-4 overflow-hidden">
       <div className="container-page mb-3">
-        <span className="text-xs font-medium text-neutral-400 uppercase tracking-wider">
+        <span className="text-xs font-medium text-neutral-600 uppercase tracking-wider">
           Software partners
         </span>
       </div>
@@ -72,7 +72,7 @@ export default function TrustBar() {
                 }}
               />
               <span
-                className="text-xs font-semibold text-neutral-500 tracking-wide"
+                className="text-xs font-semibold text-neutral-600 tracking-wide"
                 style={{ display: "none" }}
               >
                 {item.name}

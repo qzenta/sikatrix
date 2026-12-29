@@ -45,7 +45,7 @@ export default function SarsDeadlinesCard({ buildDate }: { buildDate: string }) 
 
   return (
     <div className="card p-5">
-      <p className="text-2xs font-semibold uppercase tracking-widest text-accent mb-4">
+      <p className="text-2xs font-semibold uppercase tracking-widest text-accent-ink mb-4">
         SARS deadlines
       </p>
       {upcoming.length > 0 ? (
@@ -57,7 +57,7 @@ export default function SarsDeadlinesCard({ buildDate }: { buildDate: string }) 
               </span>
               <span className="text-xs text-neutral-600">
                 {d.title}
-                {d.indicative && <span className="text-neutral-400"> (indicative)</span>}
+                {d.indicative && <span className="text-neutral-600"> (indicative)</span>}
               </span>
             </li>
           ))}

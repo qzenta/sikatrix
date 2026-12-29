@@ -47,7 +47,7 @@ export default function TaxCalculator() {
 
       {/* ── Year selector ── */}
       <div className="flex flex-wrap items-center gap-2 mb-6">
-        <span className="text-xs font-semibold text-neutral-500">Tax year:</span>
+        <span className="text-xs font-semibold text-neutral-600">Tax year:</span>
         {(Object.keys(ALL_TAX_DATA) as TaxYear[]).map((y) => (
           <button
             key={y}
@@ -56,13 +56,13 @@ export default function TaxCalculator() {
             className={`px-3 py-1.5 rounded-lg text-xs font-semibold border transition-colors ${
               taxYear === y
                 ? "bg-brand text-white border-brand"
-                : "bg-white border-neutral-200 text-neutral-500 hover:border-brand/40"
+                : "bg-white border-neutral-200 text-neutral-600 hover:border-brand/40"
             }`}
           >
             {y}
           </button>
         ))}
-        <span className="text-2xs text-neutral-400">{d.period}</span>
+        <span className="text-2xs text-neutral-600">{d.period}</span>
       </div>
 
       <div className="grid lg:grid-cols-5 gap-6 lg:gap-8">
@@ -81,7 +81,7 @@ export default function TaxCalculator() {
                 Annual gross income (before tax)
               </label>
               <div className="relative">
-                <span className="absolute left-3 top-1/2 -translate-y-1/2 text-neutral-400 text-sm font-medium">R</span>
+                <span className="absolute left-3 top-1/2 -translate-y-1/2 text-neutral-500 text-sm font-medium">R</span>
                 <input
                   type="text"
                   inputMode="numeric"
@@ -140,10 +140,10 @@ export default function TaxCalculator() {
             <div>
               <label className="block text-xs font-semibold text-neutral-700 mb-1.5">
                 Annual RA / pension contributions{" "}
-                <span className="font-normal text-neutral-400">(optional)</span>
+                <span className="font-normal text-neutral-600">(optional)</span>
               </label>
               <div className="relative">
-                <span className="absolute left-3 top-1/2 -translate-y-1/2 text-neutral-400 text-sm font-medium">R</span>
+                <span className="absolute left-3 top-1/2 -translate-y-1/2 text-neutral-500 text-sm font-medium">R</span>
                 <input
                   type="text"
                   inputMode="numeric"
@@ -154,13 +154,13 @@ export default function TaxCalculator() {
                   className="w-full pl-8 pr-4 py-2.5 border border-neutral-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-brand/30 focus:border-brand transition-colors"
                 />
               </div>
-              <p className="text-2xs text-neutral-400 mt-1">
+              <p className="text-2xs text-neutral-600 mt-1">
                 Deduction capped at 27.5% of income or R{d.retirement.cap.toLocaleString("en-ZA")}
               </p>
             </div>
 
             <div className="pt-2 border-t border-neutral-100">
-              <p className="text-xs text-neutral-500 mb-2">Not sure which deductions apply to you?</p>
+              <p className="text-xs text-neutral-600 mb-2">Not sure which deductions apply to you?</p>
               <Link href="/contact" className="btn-primary w-full justify-center text-xs">
                 Book a free consultation
               </Link>
@@ -171,7 +171,7 @@ export default function TaxCalculator() {
         {/* ── RESULTS ── */}
         <div className="lg:col-span-3" data-clarity-mask="True">
           {!hasIncome ? (
-            <div className="bg-white rounded-xl border border-neutral-200 shadow-sm p-10 text-center text-neutral-400 flex flex-col items-center gap-3">
+            <div className="bg-white rounded-xl border border-neutral-200 shadow-sm p-10 text-center text-neutral-600 flex flex-col items-center gap-3">
               <Calculator size={36} className="opacity-20" />
               <p className="text-sm">Enter your annual gross income to see your estimated tax</p>
             </div>
@@ -206,9 +206,9 @@ export default function TaxCalculator() {
                   { label: "UIF contribution",   value: fmt(result.uifAnnual),    sub: fmt(result.uifMonthly) + "/month" },
                 ].map((item) => (
                   <div key={`${item.label}-${resultKey}`} className="result-rise bg-white rounded-xl border border-neutral-200 shadow-sm p-4">
-                    <p className="text-2xs text-neutral-400 mb-1">{item.label}</p>
+                    <p className="text-2xs text-neutral-600 mb-1">{item.label}</p>
                     <p className="text-lg font-bold text-neutral-900">{item.value}</p>
-                    <p className="text-2xs text-neutral-400">{item.sub}</p>
+                    <p className="text-2xs text-neutral-600">{item.sub}</p>
                   </div>
                 ))}
               </div>
@@ -230,10 +230,10 @@ export default function TaxCalculator() {
                       : []),
                   ].map((row) => (
                     <div key={row.label} className="flex justify-between items-center py-1.5 border-b border-neutral-50">
-                      <span className={row.muted ? "text-neutral-500" : "font-medium text-neutral-800"}>
+                      <span className={row.muted ? "text-neutral-600" : "font-medium text-neutral-800"}>
                         {row.label}
                       </span>
-                      <span className={row.muted ? "text-neutral-500" : "font-semibold text-neutral-900"}>
+                      <span className={row.muted ? "text-neutral-600" : "font-semibold text-neutral-900"}>
                         {row.value}
                       </span>
                     </div>
@@ -246,8 +246,8 @@ export default function TaxCalculator() {
 
                 {activeBracket && !result.belowThreshold && (
                   <div className="mt-4 pt-4 border-t border-neutral-100 flex items-start gap-2">
-                    <ChevronRight size={13} className="text-accent mt-0.5 flex-shrink-0" />
-                    <p className="text-xs text-neutral-500">
+                    <ChevronRight size={13} className="text-accent-ink mt-0.5 flex-shrink-0" />
+                    <p className="text-xs text-neutral-600">
                       Your taxable income falls in the{" "}
                       <span className="font-semibold text-neutral-700">{activeBracket.label}</span>{" "}
                       bracket — marginal rate{" "}
@@ -258,7 +258,7 @@ export default function TaxCalculator() {
               </div>
 
               {/* Disclaimer */}
-              <div className="flex items-start gap-2 text-2xs text-neutral-400 px-1">
+              <div className="flex items-start gap-2 text-2xs text-neutral-600 px-1">
                 <AlertCircle size={11} className="mt-0.5 flex-shrink-0" />
                 <span>
                   Estimates only. Does not account for fringe benefits, additional deductions, or allowances. Consult a{" "}

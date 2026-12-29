@@ -36,20 +36,20 @@ export default function RelatedPosts({
               </div>
             )}
             <div className="min-w-0">
-              <span className="text-2xs font-semibold uppercase tracking-widest text-accent block mb-1">
+              <span className="text-2xs font-semibold uppercase tracking-widest text-accent-ink block mb-1">
                 {post.category}
               </span>
               <h4 className="text-xs font-semibold text-neutral-800 group-hover:text-brand transition-colors leading-snug mb-1.5">
                 {post.title}
               </h4>
-              <span className="inline-flex items-center gap-1 text-2xs text-neutral-400">
+              <span className="inline-flex items-center gap-1 text-2xs text-neutral-600">
                 <Clock size={9} />
                 {post.readTime}
               </span>
             </div>
             <ArrowRight
               size={12}
-              className="text-brand mt-0.5 flex-shrink-0 opacity-0 group-hover:opacity-100 transition-opacity ml-auto"
+              className="text-brand mt-0.5 flex-shrink-0 ml-auto"
             />
           </Link>
         ))}

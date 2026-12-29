@@ -40,14 +40,14 @@ export default function SocialShare({ articleUrl, title }: SocialShareProps) {
 
   return (
     <div className="flex items-center gap-3 flex-wrap">
-      <span className="text-xs text-neutral-500 font-medium">Share:</span>
+      <span className="text-xs text-neutral-600 font-medium">Share:</span>
       <div className="flex items-center gap-2">
         <a
           href={shareLinks.linkedin}
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Share on LinkedIn"
-          className="w-8 h-8 rounded-full bg-neutral-100 hover:bg-brand hover:text-white flex items-center justify-center text-neutral-500 transition-colors"
+          className="w-8 h-8 rounded-full bg-neutral-100 hover:bg-brand hover:text-white flex items-center justify-center text-neutral-600 transition-colors"
         >
           <Linkedin size={14} />
         </a>
@@ -56,7 +56,7 @@ export default function SocialShare({ articleUrl, title }: SocialShareProps) {
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Share on X (Twitter)"
-          className="w-8 h-8 rounded-full bg-neutral-100 hover:bg-brand hover:text-white flex items-center justify-center text-neutral-500 transition-colors"
+          className="w-8 h-8 rounded-full bg-neutral-100 hover:bg-brand hover:text-white flex items-center justify-center text-neutral-600 transition-colors"
         >
           <Twitter size={14} />
         </a>
@@ -65,14 +65,14 @@ export default function SocialShare({ articleUrl, title }: SocialShareProps) {
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Share on Facebook"
-          className="w-8 h-8 rounded-full bg-neutral-100 hover:bg-brand hover:text-white flex items-center justify-center text-neutral-500 transition-colors"
+          className="w-8 h-8 rounded-full bg-neutral-100 hover:bg-brand hover:text-white flex items-center justify-center text-neutral-600 transition-colors"
         >
           <Facebook size={14} />
         </a>
         <button
           onClick={handleCopy}
           aria-label={copied ? "Link copied" : "Copy article link"}
-          className="w-8 h-8 rounded-full bg-neutral-100 hover:bg-brand hover:text-white flex items-center justify-center text-neutral-500 transition-colors"
+          className="w-8 h-8 rounded-full bg-neutral-100 hover:bg-brand hover:text-white flex items-center justify-center text-neutral-600 transition-colors"
         >
           {copied ? <Check size={14} /> : <Link2 size={14} />}
         </button>

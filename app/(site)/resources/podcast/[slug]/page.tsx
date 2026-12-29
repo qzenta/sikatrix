@@ -198,7 +198,7 @@ export default async function PodcastEpisodePage({
                   podcastsconnect.apple.com / YouTube's brand resources
                   the same way this one came from Spotify's own site. */}
               <div className="mb-8">
-                <h3 className="text-xs font-semibold uppercase tracking-widest text-neutral-500 mb-3">
+                <h3 className="text-xs font-semibold uppercase tracking-widest text-neutral-600 mb-3">
                   Listen on
                 </h3>
                 <div className="flex flex-wrap items-center gap-3">
@@ -236,7 +236,7 @@ export default async function PodcastEpisodePage({
                     ) : (
                       <span
                         key={platform.name}
-                        className="inline-flex items-center h-9 text-xs text-neutral-400 bg-neutral-100 px-4 rounded-full cursor-not-allowed"
+                        className="inline-flex items-center h-9 text-xs text-neutral-600 bg-neutral-100 px-4 rounded-full cursor-not-allowed"
                         title="Not yet submitted — MEDIA-001 distribution boundary not crossed"
                       >
                         {platform.name} (coming soon)
@@ -263,7 +263,7 @@ export default async function PodcastEpisodePage({
                 </p>
                 <Link
                   href="/contact"
-                  className="inline-flex items-center gap-2 bg-accent text-white text-sm font-semibold px-5 py-2.5 rounded-md hover:bg-accent-dark transition-colors"
+                  className="inline-flex items-center gap-2 bg-accent text-brand-dark text-sm font-semibold px-5 py-2.5 rounded-md hover:bg-accent-light transition-colors"
                 >
                   Book Free Consultation <ArrowRight size={13} />
                 </Link>
@@ -361,7 +361,7 @@ export default async function PodcastEpisodePage({
                   <h3 className="text-sm font-semibold text-neutral-900 mb-2">
                     Talk to an accountant
                   </h3>
-                  <p className="text-xs text-neutral-500 mb-4">
+                  <p className="text-xs text-neutral-600 mb-4">
                     Questions about VAT registration? Book a free 30-minute
                     consultation.
                   </p>

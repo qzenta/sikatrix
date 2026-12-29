@@ -50,7 +50,7 @@ export default function VatCalculator() {
       <div className="p-6 space-y-6">
         {/* Mode tabs */}
         <div>
-          <p className="text-xs font-semibold text-neutral-500 uppercase tracking-wider mb-2">I want to</p>
+          <p className="text-xs font-semibold text-neutral-600 uppercase tracking-wider mb-2">I want to</p>
           <div className="flex rounded-lg border border-neutral-200 overflow-hidden">
             {[
               { key: "add",    label: "Add VAT" },
@@ -70,7 +70,7 @@ export default function VatCalculator() {
               </button>
             ))}
           </div>
-          <p className="text-xs text-neutral-400 mt-2">
+          <p className="text-xs text-neutral-600 mt-2">
             {mode === "add" && "Enter an amount excluding VAT — we'll calculate the VAT and total."}
             {mode === "remove" && "Enter a VAT-inclusive amount — we'll extract the VAT and show the net."}
             {mode === "split" && "Enter any VAT-inclusive total — we'll show the VAT and excl. components."}
@@ -83,7 +83,7 @@ export default function VatCalculator() {
             {mode === "add" ? "Amount excl. VAT (R)" : "Amount incl. VAT (R)"}
           </label>
           <div className="relative">
-            <span className="absolute left-3 top-1/2 -translate-y-1/2 text-sm font-semibold text-neutral-400">R</span>
+            <span className="absolute left-3 top-1/2 -translate-y-1/2 text-sm font-semibold text-neutral-500">R</span>
             <input
               type="number"
               min="0"

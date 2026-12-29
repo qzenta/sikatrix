@@ -72,7 +72,7 @@ export default function ManagementPack() {
     <section className="py-12 md:py-14 bg-brand-dark text-white">
       <div className="container-page">
         <div className="text-center mb-6">
-          <span className="section-label">What you get every month</span>
+          <span className="section-label text-accent-light">What you get every month</span>
           <h2 className="section-title mt-2 text-white">Your month on one page</h2>
           <p className="section-subtitle mt-3 mx-auto text-white/80">
             Every month you get a short management pack: your profit, your cash, who owes you money and what needs your attention, explained in plain English.
@@ -83,7 +83,7 @@ export default function ManagementPack() {
           <div className="lg:col-span-2 bg-white text-neutral-800 rounded-2xl p-5 md:p-6 shadow-lg">
             <div className="mb-4">
               <h3 className="text-lg font-bold text-neutral-900">Management pack, November 2026</h3>
-              <p className="text-xs text-neutral-500">A Gauteng building supplies trader</p>
+              <p className="text-xs text-neutral-600">A Gauteng building supplies trader</p>
             </div>
 
             <div className="grid sm:grid-cols-3 gap-4 mb-5">
@@ -91,20 +91,20 @@ export default function ManagementPack() {
                 <div key={k.label} className="rounded-xl bg-neutral-50 border border-neutral-200 p-3">
                   <div className="text-2xl font-bold text-brand">{k.value}</div>
                   <div className="text-sm font-semibold text-neutral-900">{k.label}</div>
-                  <div className="text-xs text-neutral-500 mt-0.5">{k.note}</div>
+                  <div className="text-xs text-neutral-600 mt-0.5">{k.note}</div>
                 </div>
               ))}
             </div>
 
             <div className="grid md:grid-cols-2 gap-6 mb-4">
               <div>
-                <h4 className="text-xs font-semibold uppercase tracking-widest text-neutral-500 mb-2">Profit and loss</h4>
+                <h4 className="text-xs font-semibold uppercase tracking-widest text-neutral-600 mb-2">Profit and loss</h4>
                 <Reveal>
                   <Rows rows={PROFIT_AND_LOSS} barBase={PROFIT_AND_LOSS[0].value} />
                 </Reveal>
               </div>
               <div>
-                <h4 className="text-xs font-semibold uppercase tracking-widest text-neutral-500 mb-2">Cash position</h4>
+                <h4 className="text-xs font-semibold uppercase tracking-widest text-neutral-600 mb-2">Cash position</h4>
                 <Rows rows={CASH} />
                 <div className="mt-3">
                   <Rows rows={OWED} />
@@ -112,7 +112,7 @@ export default function ManagementPack() {
               </div>
             </div>
 
-            <p className="text-xs text-neutral-500">Bank and credit card reconciled to 30 November. EMP201 for November submitted on 5 December.</p>
+            <p className="text-xs text-neutral-600">Bank and credit card reconciled to 30 November. EMP201 for November submitted on 5 December.</p>
           </div>
 
           <div>

@@ -74,7 +74,7 @@ function renderBlock(block: string, i: number): ReactNode {
   if (trimmed.startsWith("## ")) {
     const text = trimmed.replace(/^## /, "");
     return (
-      <h2 key={i} id={slugify(text)} className="text-lg font-semibold text-neutral-900 mt-8 mb-3 scroll-mt-20">
+      <h2 key={i} id={slugify(text)} className="text-xl font-semibold text-neutral-900 mt-8 mb-3 scroll-mt-20">
         {text}
       </h2>
     );
@@ -84,7 +84,7 @@ function renderBlock(block: string, i: number): ReactNode {
   if (trimmed.startsWith("### ")) {
     const text = trimmed.replace(/^### /, "");
     return (
-      <h3 key={i} id={slugify(text)} className="text-base font-semibold text-neutral-800 mt-6 mb-2 scroll-mt-20">
+      <h3 key={i} id={slugify(text)} className="text-lg font-semibold text-neutral-800 mt-6 mb-2 scroll-mt-20">
         {text}
       </h3>
     );
@@ -108,7 +108,7 @@ function renderBlock(block: string, i: number): ReactNode {
           />
         </div>
         {caption && (
-          <figcaption className="text-xs text-neutral-400 text-center mt-2 italic">
+          <figcaption className="text-xs text-neutral-600 text-center mt-2 italic">
             {caption}
           </figcaption>
         )}
@@ -132,7 +132,7 @@ function renderBlock(block: string, i: number): ReactNode {
           sizes="(max-width: 768px) 100vw, 65vw"
         />
         {caption && (
-          <figcaption className="text-xs text-neutral-500 text-center mt-2 italic">
+          <figcaption className="text-xs text-neutral-600 text-center mt-2 italic">
             {caption}
           </figcaption>
         )}
@@ -147,7 +147,7 @@ function renderBlock(block: string, i: number): ReactNode {
     return (
       <ol key={i} className="space-y-2 mb-4 pl-1">
         {lines.map((l, j) => (
-          <li key={j} className="text-sm text-neutral-700 leading-relaxed flex gap-2.5">
+          <li key={j} className="text-base text-neutral-700 leading-relaxed flex gap-2.5">
             <span className="text-brand font-semibold flex-shrink-0 min-w-[1.25rem]">
               {l.trim().match(/^\d+/)?.[0]}.
             </span>
@@ -204,7 +204,7 @@ function renderBlock(block: string, i: number): ReactNode {
         {items.map((item, j) => (
           <li
             key={j}
-            className="text-sm text-neutral-700 leading-relaxed flex gap-2.5"
+            className="text-base text-neutral-700 leading-relaxed flex gap-2.5"
           >
             <span className="text-brand mt-1 flex-shrink-0 text-xs">–</span>
             <span>{parseInline(item)}</span>
@@ -221,7 +221,7 @@ function renderBlock(block: string, i: number): ReactNode {
         key={i}
         className="border-l-4 border-accent pl-4 my-4 py-1"
       >
-        <p className="text-sm text-neutral-600 italic leading-relaxed">
+        <p className="text-base text-neutral-600 italic leading-relaxed">
           {parseInline(trimmed.replace(/^> /, ""))}
         </p>
       </blockquote>
@@ -234,7 +234,7 @@ function renderBlock(block: string, i: number): ReactNode {
     const bold = trimmed.slice(2, colonIdx);
     const rest = trimmed.slice(colonIdx + 3); // skip ":**"
     return (
-      <p key={i} className="text-sm text-neutral-700 leading-relaxed mb-3">
+      <p key={i} className="text-base text-neutral-700 leading-relaxed mb-3">
         <strong className="text-neutral-900">{bold}:</strong>
         {parseInline(rest)}
       </p>
@@ -243,7 +243,7 @@ function renderBlock(block: string, i: number): ReactNode {
 
   // Plain paragraph (with inline bold + link parsing)
   return (
-    <p key={i} className="text-sm text-neutral-700 leading-relaxed mb-4">
+    <p key={i} className="text-base text-neutral-700 leading-relaxed mb-4">
       {parseInline(trimmed)}
     </p>
   );

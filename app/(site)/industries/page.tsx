@@ -91,7 +91,7 @@ export default function IndustriesPage() {
                     </div>
                     <div>
                       <h2 className="text-sm font-semibold text-neutral-900 mb-1 group-hover:text-brand transition-colors">{industry.name}</h2>
-                      <p className="text-xs text-neutral-500">{industry.desc}</p>
+                      <p className="text-xs text-neutral-600">{industry.desc}</p>
                     </div>
                   </div>
                   {detail && (
@@ -109,7 +109,7 @@ export default function IndustriesPage() {
                       </div>
                     </>
                   )}
-                  <span className="inline-flex items-center gap-1 text-xs font-medium text-brand opacity-0 group-hover:opacity-100 transition-opacity">
+                  <span className="inline-flex items-center gap-1 text-xs font-medium text-brand">
                     View details <ArrowRight size={11} />
                   </span>
                 </Link>

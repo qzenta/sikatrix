@@ -4,6 +4,7 @@ import Vat201BulkChecker from "@/components/tools/Vat201BulkChecker";
 import CTABlock from "@/components/shared/CTABlock";
 import { buildFAQSchema } from "@/lib/metadata";
 import { VAT201_SOURCE } from "@/lib/rules/vat201-check";
+import { HeroArt } from "@/components/graphics/LedgerArt";
 
 export const metadata: Metadata = {
   title: { absolute: "Bulk VAT201 Checker for Bookkeepers South Africa | Sikatrix" },
@@ -56,7 +57,8 @@ export default function Vat201BulkCheckerPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       <section className="bg-brand-dark py-12 md:py-16">
-        <div className="container-page">
+        <div className="container-page relative">
+          <HeroArt />
           <nav className="flex items-center gap-2 text-xs text-brand-100 mb-5">
             <Link href="/" className="hover:text-white">Home</Link>
             <span>/</span>
@@ -64,7 +66,7 @@ export default function Vat201BulkCheckerPage() {
             <span>/</span>
             <span className="text-white">Bulk VAT201 Checker</span>
           </nav>
-          <span className="section-label text-accent-light mb-3 block">For bookkeepers and firms</span>
+          <span className="section-label text-accent-light mb-3 inline-block">For bookkeepers and firms</span>
           <h1 className="text-2xl sm:text-3xl font-bold text-white mb-3 leading-snug">
             Bulk VAT201 Checker
             <span className="block text-lg font-normal text-brand-100 mt-1">Check every client&apos;s return in one go</span>
@@ -82,9 +84,9 @@ export default function Vat201BulkCheckerPage() {
             <div className="lg:col-span-2">
               <Vat201BulkChecker />
             </div>
-            <div className="space-y-5">
+            <div className="space-y-5 lg:sticky lg:top-24">
               <div className="card p-5">
-                <p className="text-2xs font-semibold uppercase tracking-widest text-accent mb-2">Firm access</p>
+                <p className="text-2xs font-semibold uppercase tracking-widest text-accent-ink mb-2">Firm access</p>
                 <p className="text-sm font-semibold text-neutral-900 mb-1">R249 per month per firm</p>
                 <p className="text-xs text-neutral-600 mb-4 leading-relaxed">
                   First month free. Up to 500 returns per batch. Paid by invoice and EFT.
@@ -94,7 +96,7 @@ export default function Vat201BulkCheckerPage() {
                 </Link>
               </div>
               <div className="card p-5">
-                <p className="text-2xs font-semibold uppercase tracking-widest text-accent mb-3">Related Tools</p>
+                <p className="text-2xs font-semibold uppercase tracking-widest text-accent-ink mb-3">Related Tools</p>
                 <ul className="space-y-2">
                   <li><Link href="/tools/vat201-checker" className="text-sm text-brand hover:underline">VAT201 Return Checker (one return) →</Link></li>
                   <li><Link href="/tools/client-deadline-calendar" className="text-sm text-brand hover:underline">Client Deadline Calendar →</Link></li>
@@ -117,7 +119,7 @@ export default function Vat201BulkCheckerPage() {
             ))}
           </div>
           <div className="mt-8 p-4 bg-white rounded-lg border border-neutral-200">
-            <p className="text-xs text-neutral-500 leading-relaxed">
+            <p className="text-sm text-neutral-600 leading-relaxed">
               <strong className="text-neutral-700">Source:</strong>{" "}
               <a href={VAT201_SOURCE.url} target="_blank" rel="noopener noreferrer" className="text-brand hover:underline">
                 {VAT201_SOURCE.title}
