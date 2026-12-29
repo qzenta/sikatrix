@@ -1,5 +1,5 @@
-import Image from "next/image";
 import { AnimateIn } from "@/components/ui/AnimateIn";
+import MotionClip from "@/components/shared/MotionClip";
 
 const STEPS = [
   {
@@ -36,21 +36,21 @@ export default function HowItWorks() {
           </p>
         </AnimateIn>
 
-        {/* Context image */}
-        <AnimateIn className="relative h-52 sm:h-64 rounded-2xl overflow-hidden mb-12">
-          <Image
-            src="/photos/home/how-it-works.jpg"
-            alt="A Black businessman seated at a laptop while a man in a suit leans in to look at the screen"
-            fill
-            className="object-cover"
-            style={{ objectPosition: "center 20%" }}
-            sizes="(max-width: 768px) 100vw, 1200px"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-brand-dark/60 to-transparent" />
-          <div className="absolute inset-0 flex items-center px-8">
-            <p className="text-white font-semibold text-lg sm:text-xl max-w-xs leading-snug">
-              Up and running within <span className="text-accent-light">30 days</span> of your first call.
+        {/* The promise, with the motion clip beside it (below it on phones) */}
+        <AnimateIn className="mb-12 md:mb-16">
+          <div className="grid items-center gap-5 md:grid-cols-[2fr_3fr] md:gap-10">
+            <p className="text-center md:text-left text-xl sm:text-2xl lg:text-3xl font-semibold leading-snug text-balance text-brand-dark">
+              Up and running within <span className="whitespace-nowrap text-accent-dark">30 days</span> of your first call.
             </p>
+            <div>
+              <MotionClip
+                name="papers-to-one-page"
+                alt="Your month on one page: sales of R1 240 000, profit before tax of R153 000 and R535 000 in the bank"
+                about="loose slips becoming one monthly page"
+                sizes="(max-width: 768px) 100vw, 700px"
+              />
+              <p className="mt-2 text-xs text-neutral-500 text-center md:text-right">Example figures, not a real client.</p>
+            </div>
           </div>
         </AnimateIn>
 
