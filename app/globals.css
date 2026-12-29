@@ -402,3 +402,6 @@
 .scrollbar-hide::-webkit-scrollbar {
   display: none;
 }
+
+/* SCRATCH ONLY, never merge: lays pages out at 390px in a 485px window */
+html { zoom: 1.2436; }
