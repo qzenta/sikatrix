@@ -7,8 +7,8 @@ import type { PostMeta } from "@/lib/blog";
 export default function GuideCards({ posts }: { posts: PostMeta[] }) {
   return (
     <div className={`grid gap-6 sm:grid-cols-2 ${posts.length > 2 ? "lg:grid-cols-3" : ""}`}>
-      {posts.map((post) => (
-        <Link key={post.slug} href={`/resources/${encodeURIComponent(post.slug)}`} className="card group flex flex-col overflow-hidden">
+      {posts.map((post, i) => (
+        <Link key={i} href={`/resources/${encodeURIComponent(post.slug)}`} className="card group flex flex-col overflow-hidden">
           {post.featuredImage && (
             <div className="relative h-40 bg-brand-50">
               <Image
