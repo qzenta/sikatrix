@@ -8,6 +8,7 @@ import {
   Briefcase, ShieldCheck, Globe
 } from "lucide-react";
 import PageHero from "@/components/shared/PageHero";
+import { MotionServiceCard } from "@/components/home/MotionServiceCard";
 import CTABlock from "@/components/shared/CTABlock";
 import GuideCards from "@/components/blog/GuideCards";
 import MotionClip from "@/components/shared/MotionClip";
@@ -567,7 +568,7 @@ export default async function ServicePage({
       />
 
       {/* Sidebar + Main content */}
-      <section id="content" className="py-14 bg-neutral-50 border-t-[3px] border-neutral-200">
+      <section id="content" className="py-10 md:py-14 bg-brand-tint border-t-[3px] border-neutral-200">
         <div className="container-page">
           <div className="grid lg:grid-cols-[260px_1fr] gap-10 items-start">
 
@@ -617,7 +618,7 @@ export default async function ServicePage({
                     What you get with our {service.shortTitle} service
                   </h2>
                   {details.outcome && (
-                    <p className="text-sm text-neutral-600 leading-relaxed mb-6 p-4 bg-brand-50 rounded-lg border-l-4 border-brand">
+                    <p className="text-sm text-neutral-600 leading-relaxed mb-6 p-4 bg-white rounded-lg border-l-4 border-brand">
                       {details.outcome}
                     </p>
                   )}
@@ -672,7 +673,7 @@ export default async function ServicePage({
                     </div>
                   )}
 
-                  <ul className="space-y-3 mb-8">
+                  <ul className="space-y-3 mb-8 rounded-xl border border-neutral-200 bg-white p-5">
                     {details.benefits.map((b) => (
                       <li key={b} className="flex gap-3 text-sm text-neutral-700">
                         <CheckCircle size={16} className="text-brand flex-shrink-0 mt-0.5" />
@@ -682,7 +683,7 @@ export default async function ServicePage({
                   </ul>
 
                   {/* CTA card */}
-                  <div className="card p-6 bg-brand-50 border-brand/20">
+                  <div className="card p-6 border-brand/20">
                     <div className="flex items-start gap-4">
                       <div className="w-10 h-10 rounded-xl bg-brand flex items-center justify-center flex-shrink-0">
                         <Icon size={18} className="text-white" />
@@ -767,7 +768,7 @@ export default async function ServicePage({
                     </div>
                   </div>
 
-                  <div className="p-5 bg-brand-50 rounded-lg border-l-4 border-brand">
+                  <div className="p-5 bg-white rounded-lg border-l-4 border-brand">
                     <h3 className="text-sm font-semibold text-neutral-900 mb-2">How the two fit together</h3>
                     <p className="text-sm text-neutral-600 leading-relaxed mb-3">
                       The financial statements give you the accounting picture of the trust. The ITR12T is the tax return built from that picture. Preparing them together keeps the numbers consistent and makes it easier to respond to SARS queries.
@@ -859,35 +860,20 @@ export default async function ServicePage({
       </section>
 
       {/* Other services */}
-      <section className="py-14 bg-neutral-50">
+      <section className="py-10 md:py-14 bg-brand-tint">
         <div className="container-page">
           <h2 className="section-title mb-7">Other services you may need</h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {otherServices.map((s) => {
-              const OtherIcon = ICON_MAP[s.icon] ?? FileText;
-              return (
-                <Link
-                  key={s.slug}
-                  href={`/services/${s.slug}`}
-                  className="card p-5 group"
-                >
-                  <div className="w-9 h-9 rounded-lg bg-brand-50 flex items-center justify-center mb-3 group-hover:bg-brand transition-colors">
-                    <OtherIcon size={16} className="text-brand group-hover:text-white transition-colors" />
-                  </div>
-                  <h3 className="text-sm font-semibold text-neutral-900 group-hover:text-brand transition-colors">
-                    {s.shortTitle}
-                  </h3>
-                  <p className="text-sm text-neutral-600 mt-1 leading-relaxed">{s.summary}</p>
-                </Link>
-              );
-            })}
+            {otherServices.map((s) => (
+              <MotionServiceCard key={s.slug} slug={s.slug} title={s.shortTitle} summary={s.summary} />
+            ))}
           </div>
         </div>
       </section>
 
       {/* Related reading — backlink to matching resources articles */}
       {relatedArticles.length > 0 && (
-        <section className="py-10 bg-neutral-50 border-t border-neutral-200">
+        <section className="py-10 bg-brand-tint border-t border-neutral-200">
           <div className="container-page">
             <span className="section-label">Related Reading</span>
             <h2 className="section-title mt-2 mb-7">Guides you may find useful</h2>
@@ -896,7 +882,7 @@ export default async function ServicePage({
         </section>
       )}
 
-      <section className="py-14 bg-neutral-50">
+      <section className="py-10 md:py-14 bg-brand-tint">
         <div className="container-page">
           <CTABlock />
         </div>

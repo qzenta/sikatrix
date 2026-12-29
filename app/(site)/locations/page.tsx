@@ -31,9 +31,9 @@ export default function LocationsPage() {
       />
 
       {/* Locations grid */}
-      <section className="py-16 md:py-20 bg-brand-dark border-t-[3px] border-white/20">
+      <section className="py-10 md:py-20 bg-brand-dark border-t-[3px] border-white/20">
         <div className="container-page">
-          <div className="text-center mb-12">
+          <div className="text-center mb-7 md:mb-12">
             <span className="text-xs font-semibold uppercase tracking-widest text-accent-light block mb-2">Service Areas</span>
             <h2 className="text-2xl sm:text-3xl font-bold text-white leading-snug">Serving Gauteng — and beyond</h2>
             <p className="text-sm text-brand-100 mt-3 max-w-xl mx-auto">Cloud-based delivery means distance is never a barrier. Select your area to see what we do there.</p>
@@ -87,7 +87,7 @@ export default function LocationsPage() {
       </section>
 
       {/* Office info */}
-      <section className="py-12 bg-neutral-900">
+      <section className="py-10 md:py-12 bg-neutral-900">
         <div className="container-page">
           <div className="grid lg:grid-cols-2 gap-10 items-center max-w-4xl mx-auto">
             <div>
@@ -135,7 +135,7 @@ export default function LocationsPage() {
         </div>
       </section>
 
-      <section className="py-16 bg-neutral-50">
+      <section className="py-10 md:py-16 bg-brand-tint">
         <div className="container-page">
           <CTABlock />
         </div>

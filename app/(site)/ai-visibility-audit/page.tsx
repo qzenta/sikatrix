@@ -85,7 +85,7 @@ export default function AiVisibilityAuditPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
-      <section className="bg-brand-dark py-12 md:py-16">
+      <section className="bg-brand-dark py-10 md:py-16">
         <div className="container-page relative">
           <HeroArt />
           <nav className="flex items-center gap-2 text-xs text-brand-100 mb-5">
@@ -106,7 +106,7 @@ export default function AiVisibilityAuditPage() {
         </div>
       </section>
 
-      <section className="py-12 md:py-16 bg-neutral-50">
+      <section className="py-10 md:py-16 bg-brand-tint">
         <div className="container-page">
           <h2 className="section-title mb-7">What we check every month</h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
@@ -150,7 +150,7 @@ export default function AiVisibilityAuditPage() {
         </div>
       </section>
 
-      <section className="py-14 bg-neutral-100 border-t border-neutral-200">
+      <section className="py-10 md:py-14 bg-brand-tint border-t border-neutral-200">
         <div className="container-page">
           <h2 className="section-title mb-7">Frequently asked questions</h2>
           <div className="grid gap-5 md:grid-cols-2">
@@ -164,7 +164,7 @@ export default function AiVisibilityAuditPage() {
         </div>
       </section>
 
-      <section className="py-14 bg-neutral-50 border-t border-neutral-200">
+      <section className="py-10 md:py-14 bg-brand-tint border-t border-neutral-200">
         <div className="container-page">
           <CTABlock
             title="Ask for your free baseline report"

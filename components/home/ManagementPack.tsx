@@ -69,7 +69,7 @@ function Rows({ rows, barBase }: { rows: Row[]; barBase?: string }) {
 
 export default function ManagementPack() {
   return (
-    <section className="py-12 md:py-14 bg-brand-dark text-white">
+    <section className="py-10 md:py-14 bg-brand-dark text-white">
       <div className="container-page">
         <div className="text-center mb-6">
           <span className="section-label text-accent-light">What you get every month</span>

@@ -44,7 +44,7 @@ export default function LeadMagnet() {
   };
 
   return (
-    <section className="py-14 md:py-20 bg-brand-dark">
+    <section className="py-10 md:py-20 bg-brand-dark">
       <div className="container-page">
         <Reveal className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Left: checklist */}

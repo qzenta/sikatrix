@@ -195,7 +195,7 @@ export default async function BlogPostPage({
       )}
 
       {/* Hero */}
-      <section className="relative bg-brand-dark py-12 md:py-16 overflow-hidden">
+      <section className="relative bg-brand-dark py-10 md:py-16 overflow-hidden">
         {post.featuredImage && (
           <>
             <div className="absolute inset-0">
@@ -270,7 +270,7 @@ export default async function BlogPostPage({
       </section>
 
       {/* Content */}
-      <section className="py-14">
+      <section className="py-10 md:py-14">
         <div className="container-page">
           <div className="grid lg:grid-cols-3 gap-12">
             {/* Main column */}
@@ -541,7 +541,7 @@ export default async function BlogPostPage({
         </Link>
       </div>
 
-      <section className="py-14 bg-neutral-50 border-t border-neutral-200">
+      <section className="py-10 md:py-14 bg-brand-tint border-t border-neutral-200">
         <div className="container-page">
           <CTABlock />
         </div>

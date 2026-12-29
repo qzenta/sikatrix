@@ -97,7 +97,7 @@ export default function TaxCalculatorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       {/* Hero */}
-      <section className="bg-brand-dark py-12 md:py-16">
+      <section className="bg-brand-dark py-10 md:py-16">
         <div className="container-page relative">
           <HeroArt />
           <nav className="flex items-center gap-2 text-xs text-brand-100 mb-5">
@@ -120,7 +120,7 @@ export default function TaxCalculatorPage() {
       </section>
 
       {/* Calculator + Right Rail */}
-      <section className="py-12 md:py-16 bg-neutral-50">
+      <section className="py-10 md:py-16 bg-brand-tint">
         <div className="container-page">
           <div className="grid lg:grid-cols-3 gap-8 items-start">
 
@@ -178,7 +178,7 @@ export default function TaxCalculatorPage() {
       </section>
 
       {/* ── TAX TABLES ── */}
-      <section className="py-14 bg-neutral-100 border-t border-neutral-200">
+      <section className="py-10 md:py-14 bg-brand-tint border-t border-neutral-200">
         <div className="container-page max-w-4xl">
           <div className="text-center mb-10">
             <span className="section-label">Reference</span>
@@ -378,7 +378,7 @@ export default function TaxCalculatorPage() {
         </div>
       </section>
 
-      <section className="py-14 bg-neutral-50 border-t border-neutral-200">
+      <section className="py-10 md:py-14 bg-brand-tint border-t border-neutral-200">
         <div className="container-page">
           <CTABlock />
         </div>

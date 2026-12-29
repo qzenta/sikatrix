@@ -171,8 +171,8 @@ export default function TaxCalculator() {
         {/* ── RESULTS ── */}
         <div className="lg:col-span-3" data-clarity-mask="True">
           {!hasIncome ? (
-            <div className="bg-white rounded-xl border border-neutral-200 shadow-sm p-10 text-center text-neutral-600 flex flex-col items-center gap-3">
-              <Calculator size={36} className="opacity-20" />
+            <div className="bg-brand-50 rounded-xl border border-brand-100 p-6 md:p-10 text-center text-neutral-700 flex flex-col items-center gap-3">
+              <Calculator size={36} className="text-brand" />
               <p className="text-sm">Enter your annual gross income to see your estimated tax</p>
             </div>
           ) : (

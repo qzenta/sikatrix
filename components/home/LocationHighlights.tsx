@@ -27,7 +27,7 @@ const LOCATION_IMAGE_ALTS: Record<string, string> = {
 
 export default function LocationHighlights() {
   return (
-    <section className="py-16 md:py-24 bg-neutral-100">
+    <section className="py-10 md:py-24 bg-brand-tint">
       <div className="container-page">
         <div className="mb-12 md:mb-16">
           <span className="section-label">Our Locations</span>
@@ -48,7 +48,7 @@ export default function LocationHighlights() {
               className={`card overflow-hidden group ${loc.isHQ ? "ring-2 ring-brand" : ""}`}
             >
               {LOCATION_IMAGES[loc.slug] && (
-                <div className="relative h-32 overflow-hidden bg-brand-50">
+                <div className="relative h-32 overflow-hidden bg-brand-100">
                   <Image
                     src={LOCATION_IMAGES[loc.slug]}
                     alt={LOCATION_IMAGE_ALTS[loc.slug] ?? ""}

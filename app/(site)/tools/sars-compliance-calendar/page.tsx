@@ -65,7 +65,7 @@ export default function SarsComplianceCalendarPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       {/* Hero */}
-      <section className="bg-brand-dark py-12 md:py-16">
+      <section className="bg-brand-dark py-10 md:py-16">
         <div className="container-page relative">
           <HeroArt />
           <nav className="flex items-center gap-2 text-xs text-brand-100 mb-5">
@@ -87,7 +87,7 @@ export default function SarsComplianceCalendarPage() {
         </div>
       </section>
 
-      <section className="py-12 md:py-16 bg-neutral-50">
+      <section className="py-10 md:py-16 bg-brand-tint">
         <div className="container-page">
           <div className="grid lg:grid-cols-3 gap-8 items-start">
 
@@ -143,7 +143,7 @@ export default function SarsComplianceCalendarPage() {
 
 
       {/* Server-rendered reference: visible without JavaScript */}
-      <section className="py-12 bg-white border-t border-neutral-200">
+      <section className="py-10 md:py-12 bg-brand-tint border-t border-neutral-200">
         <div className="container-page max-w-4xl space-y-10">
           <div>
             <h2 className="text-lg font-semibold text-neutral-900 mb-3">How the dates are worked out</h2>
@@ -211,7 +211,7 @@ export default function SarsComplianceCalendarPage() {
       </section>
 
       {/* FAQ */}
-      <section className="py-14 bg-neutral-100 border-t border-neutral-200">
+      <section className="py-10 md:py-14 bg-brand-tint border-t border-neutral-200">
         <div className="container-page max-w-3xl">
           <h2 className="text-xl font-semibold text-neutral-900 mb-8">Frequently asked questions about the compliance calendar</h2>
           <div className="space-y-6">
@@ -225,7 +225,7 @@ export default function SarsComplianceCalendarPage() {
         </div>
       </section>
 
-      <section className="py-14 bg-neutral-50 border-t border-neutral-200">
+      <section className="py-10 md:py-14 bg-brand-tint border-t border-neutral-200">
         <div className="container-page"><CTABlock /></div>
       </section>
     </>

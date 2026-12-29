@@ -108,7 +108,7 @@ export default function ToolsPage() {
       />
 
       {/* Live tools */}
-      <section className="py-14 md:py-20 bg-neutral-100">
+      <section className="py-10 md:py-20 bg-brand-tint">
         <div className="container-page">
           <div className="mb-10">
             <span className="section-label">Available Now</span>
@@ -163,7 +163,7 @@ export default function ToolsPage() {
       </section>
 
       {/* For accounting practices */}
-      <section className="py-14 bg-white border-t border-neutral-200">
+      <section className="py-10 md:py-14 bg-brand-tint border-t border-neutral-200">
         <div className="container-page">
           <div className="max-w-3xl">
             <span className="text-xs font-semibold uppercase tracking-widest text-accent-ink border-b-2 border-accent pb-0.5 inline-block mb-2">For accounting practices</span>
@@ -207,7 +207,7 @@ export default function ToolsPage() {
         </div>
       </section>
 
-      <section className="py-14 bg-neutral-900 border-t border-white/10">
+      <section className="py-10 md:py-14 bg-neutral-900 border-t border-white/10">
         <div className="container-page">
           <CTABlock />
         </div>

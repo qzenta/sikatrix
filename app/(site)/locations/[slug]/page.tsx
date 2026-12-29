@@ -102,7 +102,7 @@ export default async function LocationPage({
       />
 
       {/* Main content */}
-      <section className="py-16 md:py-20 bg-neutral-50 border-t-[3px] border-neutral-200">
+      <section className="py-10 md:py-20 bg-brand-tint border-t-[3px] border-neutral-200">
         <div className="container-page">
           <div className="grid lg:grid-cols-3 gap-12">
             {/* Body */}
@@ -123,7 +123,7 @@ export default async function LocationPage({
               </div>
 
               {/* Local context */}
-              <div className="card p-6 bg-brand-50 border-brand/20">
+              <div className="card p-6 border-brand/20">
                 <h3 className="text-sm font-semibold text-neutral-900 mb-2">
                   The {loc.name} business landscape
                 </h3>
@@ -135,7 +135,7 @@ export default async function LocationPage({
                 <h2 className="text-base font-semibold text-neutral-900 mb-4">
                   Services we provide in {loc.name}
                 </h2>
-                <ul className="grid sm:grid-cols-2 gap-2.5">
+                <ul className="grid sm:grid-cols-2 gap-2.5 rounded-xl border border-neutral-200 bg-white p-5">
                   {loc.keyServices.map((s) => (
                     <li key={s} className="flex items-center gap-2.5 text-sm text-neutral-700">
                       <CheckCircle size={14} className="text-brand flex-shrink-0" />
@@ -250,7 +250,7 @@ export default async function LocationPage({
 
       {/* Related resources */}
       {latestArticles.length > 0 && (
-        <section className="py-12 bg-neutral-50 border-t border-neutral-200">
+        <section className="py-10 md:py-12 bg-brand-tint border-t border-neutral-200">
           <div className="container-page">
             <span className="section-label">Resources</span>
             <h2 className="section-title mt-2 mb-7">
@@ -285,7 +285,7 @@ export default async function LocationPage({
         </section>
       )}
 
-      <section className="py-16">
+      <section className="py-10 md:py-16 bg-brand-tint">
         <div className="container-page">
           <CTABlock
             title={`Ready to work with accountants who know ${loc.name}?`}

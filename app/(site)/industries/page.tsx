@@ -72,9 +72,9 @@ export default function IndustriesPage() {
       />
 
       {/* Grid */}
-      <section className="py-16 md:py-20 bg-brand-dark border-t-[3px] border-white/20">
+      <section className="py-10 md:py-20 bg-brand-dark border-t-[3px] border-white/20">
         <div className="container-page">
-          <div className="text-center mb-12">
+          <div className="text-center mb-7 md:mb-12">
             <span className="text-xs font-semibold uppercase tracking-widest text-accent-light block mb-2">Sectors We Serve</span>
             <h2 className="text-2xl sm:text-3xl font-bold text-white leading-snug">Accounting built around your industry</h2>
             <p className="text-sm text-brand-100 mt-3 max-w-xl mx-auto">Every sector has its own compliance landscape. We know yours.</p>
@@ -134,7 +134,7 @@ export default function IndustriesPage() {
       </section>
 
       {/* CTA */}
-      <section className="py-16 bg-neutral-50">
+      <section className="py-10 md:py-16 bg-brand-tint">
         <div className="container-page">
           <CTABlock />
         </div>

@@ -151,7 +151,7 @@ export default function PricingPage() {
         </div>
       </section>
 
-      <section aria-label="Price builder" className="border-t-[3px] border-accent bg-[#E3EBF6] py-6 md:py-10">
+      <section aria-label="Price builder" className="border-t-[3px] border-accent bg-brand-tint py-6 md:py-10">
         <div className="container-page">
           <PriceBuilder />
         </div>
@@ -202,7 +202,7 @@ export default function PricingPage() {
         </div>
       </section>
 
-      <section className="bg-[#E3EBF6] py-12 md:py-16">
+      <section className="bg-brand-tint py-12 md:py-16">
         <div className="container-page grid gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-8">
             <h2 className="text-2xl font-bold text-neutral-900 md:text-3xl">About our fees</h2>
@@ -232,7 +232,7 @@ export default function PricingPage() {
         </div>
       </section>
 
-      <section className="bg-[#E3EBF6] pb-14 md:pb-20">
+      <section className="bg-brand-tint pb-14 md:pb-20">
         <div className="container-page">
           <CTABlock />
         </div>

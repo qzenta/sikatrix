@@ -7,6 +7,7 @@ import {
   TrendingUp, Rocket, Stethoscope, Scale, Home, Heart, GraduationCap, Compass,
 } from "lucide-react";
 import PageHero from "@/components/shared/PageHero";
+import { MotionServiceCard } from "@/components/home/MotionServiceCard";
 import CTABlock from "@/components/shared/CTABlock";
 import { INDUSTRIES, SERVICES, SITE } from "@/lib/site";
 import { buildBreadcrumbSchema } from "@/lib/metadata";
@@ -395,7 +396,7 @@ export default async function IndustryPage({
       />
 
       {/* Sidebar + main content */}
-      <section id="content" className="py-14 bg-neutral-50 border-t-[3px] border-neutral-200">
+      <section id="content" className="py-10 md:py-14 bg-brand-tint border-t-[3px] border-neutral-200">
         <div className="container-page">
           <div className="grid lg:grid-cols-[260px_1fr] gap-10 items-start">
 
@@ -451,7 +452,7 @@ export default async function IndustryPage({
                   </div>
                 </div>
 
-                <p className="text-sm text-neutral-600 leading-relaxed mb-5 p-4 bg-brand-50 rounded-lg border-l-4 border-brand">
+                <p className="text-sm text-neutral-600 leading-relaxed mb-5 p-4 bg-white rounded-lg border-l-4 border-brand">
                   {data.outcome}
                 </p>
 
@@ -468,7 +469,7 @@ export default async function IndustryPage({
 
                 <p className="text-sm italic text-brand font-medium mb-5">"{data.highlight}"</p>
 
-                <ul className="space-y-3 mb-8">
+                <ul className="space-y-3 mb-8 rounded-xl border border-neutral-200 bg-white p-5">
                   {data.services.map((s) => (
                     <li key={s} className="flex gap-3 text-sm text-neutral-700">
                       <CheckCircle size={16} className="text-brand flex-shrink-0 mt-0.5" />
@@ -478,7 +479,7 @@ export default async function IndustryPage({
                 </ul>
 
                 {/* CTA card */}
-                <div className="card p-6 bg-brand-50 border-brand/20">
+                <div className="card p-6 border-brand/20">
                   <div className="flex items-start gap-4">
                     <div className="w-10 h-10 rounded-xl bg-brand flex items-center justify-center flex-shrink-0">
                       <Icon size={18} className="text-white" />
@@ -526,32 +527,20 @@ export default async function IndustryPage({
 
       {/* Related services */}
       {relatedServices.length > 0 && (
-        <section className="py-14 bg-neutral-50">
+        <section className="py-10 md:py-14 bg-brand-tint">
           <div className="container-page">
             <span className="section-label">Services</span>
             <h2 className="section-title mt-2 mb-7">Services we provide for {industry.shortTitle}</h2>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
               {relatedServices.map((svc) => svc && (
-                <Link
-                  key={svc.slug}
-                  href={`/services/${svc.slug}`}
-                  className="card p-5 group"
-                >
-                  <h3 className="text-sm font-semibold text-neutral-900 group-hover:text-brand transition-colors mb-1">
-                    {svc.shortTitle}
-                  </h3>
-                  <p className="text-sm text-neutral-600 leading-relaxed mb-3">{svc.summary}</p>
-                  <span className="inline-flex items-center gap-1 text-xs text-brand font-medium">
-                    Learn more <ArrowRight size={11} />
-                  </span>
-                </Link>
+                <MotionServiceCard key={svc.slug} slug={svc.slug} title={svc.shortTitle} summary={svc.summary} />
               ))}
             </div>
           </div>
         </section>
       )}
 
-      <section className="py-14 bg-neutral-50">
+      <section className="py-10 md:py-14 bg-brand-tint">
         <div className="container-page">
           <CTABlock />
         </div>

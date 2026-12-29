@@ -71,7 +71,7 @@ export default async function CategoryPage({
         bgImage="/photos/blog/workplace-safety-review.jpg"
       />
 
-      <section className="py-16 md:py-20 bg-neutral-50 border-t-[3px] border-neutral-200">
+      <section className="py-10 md:py-20 bg-brand-tint border-t-[3px] border-neutral-200">
         <div className="container-page">
           {/* Topic nav */}
           <div className="flex flex-wrap gap-2 mb-10">
@@ -98,7 +98,7 @@ export default async function CategoryPage({
                   href={`/resources/${post.slug}`}
                   className="card overflow-hidden group"
                 >
-                  <div className="relative h-44 bg-brand-50 overflow-hidden">
+                  <div className="relative h-44 bg-brand-100 overflow-hidden">
                     {post.featuredImage ? (
                       <Image
                         src={post.featuredImage}
@@ -192,7 +192,7 @@ export default async function CategoryPage({
         </div>
       </section>
 
-      <section className="py-16 bg-neutral-50">
+      <section className="py-10 md:py-16 bg-brand-tint">
         <div className="container-page">
           <CTABlock />
         </div>

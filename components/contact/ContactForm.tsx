@@ -140,9 +140,9 @@ export default function ContactForm() {
   };
 
   return (
-    <section className="py-16 md:py-20 bg-neutral-50 border-t-[3px] border-accent">
+    <section className="py-8 md:py-16 bg-brand-tint border-t-[3px] border-accent">
       <div className="container-page">
-        <div className="grid lg:grid-cols-3 gap-12">
+        <div className="grid lg:grid-cols-3 gap-8 lg:gap-12">
 
           {/* Form column */}
           <div className="lg:col-span-2">
@@ -167,7 +167,7 @@ export default function ContactForm() {
                 </Link>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="space-y-5" noValidate>
+              <form onSubmit={handleSubmit} className="space-y-5 rounded-xl border border-neutral-200 bg-white p-5 shadow-card md:p-8" noValidate>
 
                 {/* Honeypot */}
                 <div aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: "1px", overflow: "hidden" }}>
@@ -184,7 +184,7 @@ export default function ContactForm() {
                 </div>
 
                 {/* Error banner */}
-                <div role="alert" aria-live="polite">
+                <div role="alert" aria-live="polite" className={status === "error" && errorMsg ? "!mt-0" : "!-mb-5 !mt-0"}>
                   {status === "error" && errorMsg && (
                     <div className="flex items-start gap-3 p-4 rounded-lg bg-red-50 border border-red-200">
                       <AlertCircle size={16} className="text-red-500 flex-shrink-0 mt-0.5" />
@@ -324,7 +324,7 @@ export default function ContactForm() {
 
                 <div className="flex items-start gap-2.5">
                   <input type="checkbox" id="consent" required className="mt-0.5 accent-brand" />
-                  <label htmlFor="consent" className="text-xs text-neutral-500 leading-relaxed">
+                  <label htmlFor="consent" className="text-xs text-neutral-600 leading-relaxed">
                     I agree to Sikatrix processing my personal information in accordance with the{" "}
                     <Link href="/privacy-policy" className="text-brand underline">
                       Privacy Policy
@@ -355,9 +355,9 @@ export default function ContactForm() {
             )}
 
             {/* Office map */}
-            <div className="mt-8 pt-8 border-t border-neutral-200">
+            <div className="mt-8 rounded-xl border border-neutral-200 bg-white p-5 shadow-card md:p-8">
               <h3 className="text-sm font-semibold text-neutral-900 mb-1">Find Our Office</h3>
-              <p className="text-xs text-neutral-500 mb-3">42 Hennie Alberts Street, Brackenhurst, Alberton — Monday to Friday 08:00–17:00</p>
+              <p className="text-xs text-neutral-600 mb-3">42 Hennie Alberts Street, Brackenhurst, Alberton — Monday to Friday 08:00–17:00</p>
               <div className="rounded-xl overflow-hidden border border-neutral-200 h-64 sm:h-72">
                 <iframe
                   title="Sikatrix office location"
