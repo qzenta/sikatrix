@@ -6,6 +6,7 @@ import { MapPin, Phone, Mail, Clock, CheckCircle, Loader2, MessageSquare, AlertC
 import { sendGAEvent } from "@next/third-parties/google";
 import { SITE } from "@/lib/site";
 import { AI_AUDIT_SERVICE, BULK_VAT201_SERVICE, PRACTICE_FEEDS_SERVICE, serviceFromQuery } from "@/lib/contact-prefill";
+import { loadPlan, planContactService, planMessage, savePlan } from "@/lib/pricing";
 
 const SERVICES_LIST = [
   "Annual Financial Statements",
@@ -57,6 +58,7 @@ type FormData = {
 export default function ContactForm() {
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
   const [errorMsg, setErrorMsg] = useState("");
+  const [planText, setPlanText] = useState("");
   const [form, setForm] = useState<FormData>({
     name: "",
     email: "",
@@ -71,8 +73,23 @@ export default function ContactForm() {
   // Pre-select a service when a page links here with ?service=…
   useEffect(() => {
     const prefill = serviceFromQuery(window.location.search);
-    if (prefill) setForm((prev) => (prev.service ? prev : { ...prev, service: prefill }));
+    if (prefill) {
+      setForm((prev) => (prev.service ? prev : { ...prev, service: prefill }));
+      return;
+    }
+    // A price built on the pricing page arrives as text the visitor can edit.
+    const plan = loadPlan();
+    const message = plan ? planMessage(plan) : "";
+    if (!plan || !message) return;
+    setPlanText(message);
+    setForm((prev) => ({ ...prev, service: prev.service || planContactService(plan), message: prev.message || message }));
   }, []);
+
+  const removePlan = () => {
+    savePlan(null);
+    setPlanText("");
+    setForm((prev) => ({ ...prev, message: prev.message.replace(planText, "").trim() }));
+  };
 
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
@@ -113,6 +130,8 @@ export default function ContactForm() {
       } catch {
         // Analytics must never break the form.
       }
+      savePlan(null);
+      setPlanText("");
       setStatus("success");
     } catch {
       setErrorMsg("Network error. Please check your connection and try again.");
@@ -282,13 +301,22 @@ export default function ContactForm() {
                   <label htmlFor="cf-message" className="block text-xs font-medium text-neutral-700 mb-1.5">
                     Tell us about your business <span className="text-red-500">*</span>
                   </label>
+                  {planText && (
+                    <p id="cf-plan" className="mb-2 rounded-md bg-brand-50 px-3.5 py-2.5 text-sm leading-relaxed text-neutral-700">
+                      We added the price you built. Change it, or add anything we should know.{" "}
+                      <button type="button" onClick={removePlan} className="font-semibold text-brand underline">
+                        Remove it
+                      </button>
+                    </p>
+                  )}
                   <textarea
                     id="cf-message"
                     name="message"
                     value={form.message}
                     onChange={handleChange}
                     required
-                    rows={5}
+                    rows={planText ? 14 : 5}
+                    aria-describedby={planText ? "cf-plan" : undefined}
                     placeholder="Briefly describe your business, your current accounting setup, and what you need help with…"
                     className="w-full px-3.5 py-2.5 text-sm border border-neutral-200 rounded-md focus:outline-none focus:ring-2 focus:ring-brand/30 focus:border-brand transition-colors resize-none"
                   />
