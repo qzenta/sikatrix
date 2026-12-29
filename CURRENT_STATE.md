@@ -1,5 +1,24 @@
 # CURRENT_STATE.md
 
+## 2026-12-29: motion clips made in Remotion
+
+Branch: `feat/remotion-motion-clips`, cut from `master` at `f06bed1`. Requested by the owner on 29 December 2026.
+
+### What changed
+- Two silent clips in `public/motion`: `papers-to-one-page` (homepage, How It Works, beside the photo) and `bank-lines-to-slips` (Cloud Accounting page, in place of `cloud-accounting-content.jpg`).
+- `components/shared/MotionClip.tsx` plays them: still first, video only when in view, pause button, still only under reduced motion.
+- `motion/` holds the Remotion source. It is not part of the website build, and `package.json` is unchanged.
+- New tests: `tests/motion-clips.test.ts`.
+
+### Evidence
+- `motion-clips` (6), `links-structure` (7) and `home-hero` (7) pass in a stand-in runner with stubbed Next.js, icon and motion packages. The full `npm run check` has NOT been run.
+- Browser test of the component: no video request before the clip is in view, pause and play work, a paused clip stays paused after scrolling, no video under reduced motion, page height does not change.
+
+### Not done
+- No merge or deployment. The owner merges.
+
+---
+
 ## 2026-12-14 — PR B5 (SIK-GOV-2026-12-13-02) workspace security
 
 Branch: `feat/workspace-b5-security`, cut from `master` at `5859386` (includes merged B4).

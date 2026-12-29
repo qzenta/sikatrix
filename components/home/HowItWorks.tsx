@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { AnimateIn } from "@/components/ui/AnimateIn";
+import MotionClip from "@/components/shared/MotionClip";
 
 const STEPS = [
   {
@@ -36,22 +37,33 @@ export default function HowItWorks() {
           </p>
         </AnimateIn>
 
-        {/* Context image */}
-        <AnimateIn className="relative h-52 sm:h-64 rounded-2xl overflow-hidden mb-12">
-          <Image
-            src="/photos/home/how-it-works.jpg"
-            alt="A Black businessman seated at a laptop while a man in a suit leans in to look at the screen"
-            fill
-            className="object-cover"
-            style={{ objectPosition: "center 20%" }}
-            sizes="(max-width: 768px) 100vw, 1200px"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-brand-dark/60 to-transparent" />
-          <div className="absolute inset-0 flex items-center px-8">
-            <p className="text-white font-semibold text-lg sm:text-xl max-w-xs leading-snug">
-              Up and running within <span className="text-accent-light">30 days</span> of your first call.
-            </p>
+        {/* Context image, with the motion clip beside it (below it on phones) */}
+        <AnimateIn className="mb-12">
+          <div className="grid gap-5 md:grid-cols-2">
+            <div className="relative h-52 sm:h-64 md:h-auto rounded-2xl overflow-hidden">
+              <Image
+                src="/photos/home/how-it-works.jpg"
+                alt="A Black businessman seated at a laptop while a man in a suit leans in to look at the screen"
+                fill
+                className="object-cover"
+                style={{ objectPosition: "center 20%" }}
+                sizes="(max-width: 768px) 100vw, 600px"
+              />
+              <div className="absolute inset-0 bg-gradient-to-r from-brand-dark/60 to-transparent" />
+              <div className="absolute inset-0 flex items-center px-8">
+                <p className="text-white font-semibold text-lg sm:text-xl max-w-xs leading-snug">
+                  Up and running within <span className="text-accent-light">30 days</span> of your first call.
+                </p>
+              </div>
+            </div>
+            <MotionClip
+              name="papers-to-one-page"
+              alt="Your month on one page: sales of R1 240 000, profit before tax of R153 000 and R535 000 in the bank"
+              about="loose slips becoming one monthly page"
+              sizes="(max-width: 768px) 100vw, 600px"
+            />
           </div>
+          <p className="mt-2 text-xs text-neutral-500 text-right">Example figures, not a real client.</p>
         </AnimateIn>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">

@@ -243,7 +243,7 @@ Every alt in `content/posts/*.md` (featuredImageAlt and inline images), `compone
 | `/photos/blog/hr-payroll-laptop-review.jpg` | Printed pages in a non-English language (remote-work statistics), not payroll or HR records | posts: bookkeeping-vs-accounting-sme-south-africa, paye-payroll-updates-south-africa-2026-2027, roe-deadline-employer-guide-2026, small-business-bookkeeping-mistakes |
 | `/photos/blog/vat-threshold-tablet-review.jpg` | A woman tearing a sheet of paper, no tablet | posts: vat-registration-threshold-2026-south-africa |
 | `/photos/locations/locations-hero.jpg` | A city skyline, not an assessment document | posts: sars-penalties-objections-appeals |
-| `/photos/services/cloud-accounting-content.jpg` | A monitor of terminal text, not cloud accounting software | service page: cloud-accounting |
+| `/photos/services/cloud-accounting-content.jpg` | A monitor of terminal text, not cloud accounting software | service page: cloud-accounting. RESOLVED 2026-12-29: replaced by the motion clip `bank-lines-to-slips`; the file is no longer used |
 | `/photos/services/company-sec.jpg` | An industrial control room, not company registration documents | service page: company-secretarial |
 | `/photos/industries/smes.jpg` | A market stall scene, not financial reports | industry page: SMEs and Growing Businesses |
 | `/photos/industries/property.jpg` | A hand holding keys, no accountant or rental documents | industry page: Property Investors |
