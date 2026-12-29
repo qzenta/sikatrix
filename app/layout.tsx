@@ -1,6 +1,16 @@
 import type { Metadata } from "next";
+import { Inter } from "next/font/google";
 import "./globals.css";
 import { SITE } from "@/lib/site";
+
+// Fetched once at build time and served from our own domain, so a visitor's
+// phone does not have to call Google's font servers before it can show text.
+const inter = Inter({
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"],
+  display: "swap",
+  variable: "--font-inter",
+});
 
 export const metadata: Metadata = {
   title: {
@@ -43,7 +53,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en-ZA">
+    <html lang="en-ZA" className={inter.variable}>
       <body className="min-h-screen flex flex-col">{children}</body>
     </html>
   );
