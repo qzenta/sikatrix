@@ -10,8 +10,8 @@ tags:
   - Sage
   - software
   - SME
-featuredImage: "/photos/blog/payroll-reconciliation-dual-screens.jpg"
-featuredImageAlt: "Laptop showing a candlestick price chart, with a hand on the trackpad"
+featuredImage: "/photos/blog/cloud-vs-desktop-hero.jpg"
+featuredImageAlt: "Illustration of a cloud linked to a laptop and a phone showing the same accounts chart, beside a grey desktop computer"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"

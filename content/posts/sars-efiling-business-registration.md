@@ -56,7 +56,7 @@ On the 'Manage Tax Types' screen, select 'Register New' or 'Add Tax Type'. Enter
 
 If the company has multiple tax types (PAYE, VAT), repeat this step for each, entering the relevant reference number and selecting the correct tax type. Each type may require a separate activation step.
 
-[img]/photos/blog/tax-computation-documents.jpg|A hand writing in a squared notebook with a tick-box checklist|Once you add your company's tax reference number to your eFiling profile, all returns and correspondence become accessible online
+[graphic]/photos/blog/efiling-tax-types.png|One company profile on eFiling with three branches: company income tax uses the ITR14 once a year, PAYE, UIF and SDL use the EMP201 every month, and VAT uses the VAT201 monthly or every two months|Once you add your company's tax reference number to your eFiling profile, all returns and correspondence become accessible online|1200x1413
 
 ## Step 3: Activate the Correct Tax Types
 

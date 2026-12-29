@@ -9,8 +9,8 @@ tags:
   - smallbusiness
   - checklist
   - VAT
-featuredImage: "/photos/blog/tax-computation-documents.jpg"
-featuredImageAlt: "A hand writing in a squared notebook with a tick-box checklist"
+featuredImage: "/photos/blog/monthly-books-hero.jpg"
+featuredImageAlt: "Illustration of an open ledger with a debit page and a credit page that end on equal totals, beside stacks of gold coins"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"

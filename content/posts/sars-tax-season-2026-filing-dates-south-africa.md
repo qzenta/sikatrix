@@ -10,8 +10,8 @@ tags:
   - provisional tax
   - auto assessment
   - filing dates
-featuredImage: "/photos/blog/tax-computation-documents.jpg"
-featuredImageAlt: "A hand writing in a squared notebook with a tick-box checklist"
+featuredImage: "/photos/blog/tax-season-dates-hero.jpg"
+featuredImageAlt: "Illustration of three calendar pages showing 1 July, 13 July and 31 August"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"

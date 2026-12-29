@@ -56,7 +56,7 @@ This credit reduces the PAYE withheld from each employee's salary directly. If y
 
 Update your payroll software to the 2026/27 rates immediately if you have not already done so.
 
-[img]/photos/blog/payroll-reconciliation-dual-screens.jpg|Laptop showing a candlestick price chart, with a hand on the trackpad|Payroll software must reflect updated 2026/27 brackets and medical credits from 1 March 2026
+[graphic]/photos/blog/paye-2026-changes.png|Bar chart of the monthly medical tax credit for 2025/26 and 2026/27, with higher bars in 2026/27 for the main member, the first dependant and each extra dependant, and a note that tax brackets moved up by 3.4%|Payroll software must reflect updated 2026/27 brackets and medical credits from 1 March 2026|1200x1529
 
 ## Your Monthly EMP201 Obligations
 

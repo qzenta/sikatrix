@@ -57,7 +57,7 @@ Four failure modes show up again and again:
 
 **Bonuses posted to the wrong period:** A December bonus is processed in payroll in December but posted to the accounts in January when the bank statement arrives, splitting a single event across two periods.
 
-[img]/photos/blog/payroll-reconciliation-dual-screens.jpg|Laptop showing a candlestick price chart, with a hand on the trackpad|The payroll journal is the bridge between your payroll provider and your accountant. If nobody owns that bridge, it becomes a gap
+[graphic]/photos/blog/payroll-journal.png|Example payroll journal: debits for salaries R75,000, employer UIF R750 and SDL R750, and credits for PAYE R6,075, UIF R1,500, SDL R750 and net pay R68,175, with both sides totalling R76,500|The payroll journal is the bridge between your payroll provider and your accountant. If nobody owns that bridge, it becomes a gap|1200x1545
 
 ## The Real Cost of Misalignment
 

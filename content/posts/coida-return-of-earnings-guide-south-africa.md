@@ -83,7 +83,7 @@ You can check your assigned class on your compensation fund registration certifi
 
 **Earnings caps:** The Compensation Fund imposes a maximum annual earnings ceiling per employee for ROE purposes. You declare actual earnings up to this ceiling. Earnings above the ceiling are excluded from your assessment calculation. As of recent assessments, this ceiling is updated annually.
 
-[img]/photos/blog/payroll-reconciliation-dual-screens.jpg|Laptop showing a candlestick price chart, with a hand on the trackpad|The ROE is calculated from your payroll records: accurate bookkeeping is the foundation of a correct and defensible submission
+[graphic]/photos/blog/roe-assessment-sum.png|Chart of three employees' earnings with the part above the yearly ceiling left out, then an example sum: R1,200,000 of earnings times a rate of 1.2% gives an assessment of R14,400|The ROE is calculated from your payroll records: accurate bookkeeping is the foundation of a correct and defensible submission|1200x1589
 
 ---
 

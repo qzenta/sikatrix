@@ -10,8 +10,8 @@ tags:
   - UIF
   - SDL
   - COIDA
-featuredImage: "/photos/blog/tax-computation-documents.jpg"
-featuredImageAlt: "Hand ticking items off a handwritten checklist in a grid notebook"
+featuredImage: "/photos/blog/payroll-checklist-hero.jpg"
+featuredImageAlt: "Illustration of a clipboard with EMP201, UIF, SDL, EMP501 and COIDA ticked off, between a payslip and a calendar page marked due by the 7th"
 author:
   name: "Daniel Amoah"
   title: "SAIPA Professional Accountant (SA)"

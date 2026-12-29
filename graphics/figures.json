@@ -1,0 +1,25 @@
+{
+  "medicalCredits": {
+    "oldYear": "2025/26",
+    "newYear": "2026/27",
+    "old": { "main": 364, "first": 364, "additional": 246 },
+    "new": { "main": 376, "first": 376, "additional": 254 }
+  },
+  "payrollJournal": {
+    "employees": 5,
+    "monthlySalaryEach": 15000,
+    "debits": { "salaries": 75000, "employerUif": 750, "sdl": 750 },
+    "credits": { "paye": 6075, "uif": 1500, "sdl": 750, "netPay": 68175 }
+  },
+  "taxComputation": {
+    "accountingProfit": 500000,
+    "addDepreciation": 90000,
+    "addFinesAndProvisions": 30000,
+    "lessWearAndTear": 70000,
+    "taxableIncome": 550000,
+    "rate": 0.27,
+    "tax": 148500
+  },
+  "roeAssessment": { "earnings": 1200000, "ratePercent": 1.2, "assessment": 14400 },
+  "taxInvoice": { "excl": 10000, "vatRate": 0.15, "vat": 1500, "incl": 11500 }
+}
