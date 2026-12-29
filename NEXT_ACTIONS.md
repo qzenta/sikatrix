@@ -1,5 +1,12 @@
 # NEXT_ACTIONS.md
 
+## 2026-12-29: deadline chart in the homepage slider
+
+- Owner: open slide 2 on the Vercel preview, then merge.
+- Run `npm run check` on a machine with the packages installed.
+
+---
+
 ## 2026-12-29: motion clips
 
 - Owner: watch both clips on the Vercel preview, then merge.

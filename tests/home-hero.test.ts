@@ -9,9 +9,11 @@ const source = fs.readFileSync(path.resolve(__dirname, "../components/home/Hero.
 const html = renderToStaticMarkup(createElement(Hero));
 
 describe("Cycle 4 home hero", () => {
-  it("uses the approved slide photography and keeps slide 3", () => {
+  it("uses the approved photography on slides 1 and 3 and the deadline chart on slide 2", () => {
     expect(source).toContain('"/photos/home/hero-slide-1.jpg"');
-    expect(source).toContain('"/photos/home/hero-slide-2.jpg"');
+    expect(source).not.toContain('"/photos/home/hero-slide-2.jpg"');
+    expect(source.match(/photo: \{/g)).toHaveLength(2);
+    expect(source).toContain("<DeadlineChart />");
     expect(source).toContain('"/photos/home/hero-slide-3.jpg"');
     expect(source).not.toContain('"/hero/slide-1.webp"');
     expect(source).not.toContain('"/hero/slide-2.webp"');
