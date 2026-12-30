@@ -63,7 +63,7 @@ describe("income tax share chart", () => {
 });
 
 describe("phone layout", () => {
-  const services = renderToStaticMarkup(createElement(ServicesGrid, { limit: 4 }));
+  const services = renderToStaticMarkup(createElement<{ limit?: number }>(ServicesGrid, { limit: 4 }));
   const steps = renderToStaticMarkup(createElement(HowItWorks));
   const reviews = renderToStaticMarkup(createElement(GoogleReviews));
 
