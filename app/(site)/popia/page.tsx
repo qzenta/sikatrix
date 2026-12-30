@@ -39,9 +39,6 @@ export default function PopiaPage() {
         <p>
           Our Information Officer is responsible for ensuring compliance with POPIA. Enquiries or requests relating to personal information must be directed to the Information Officer at <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
         </p>
-        <p>
-          Our Information Officer is registered with the South African Information Regulator as required by POPIA.
-        </p>
 
         <h2>3. Purpose of Processing</h2>
         <p>We collect and process personal information for the following purposes:</p>
