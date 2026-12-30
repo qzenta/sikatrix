@@ -34,6 +34,11 @@ vi.mock("@next/third-parties/google", async () => {
   };
 });
 
+// next/font/local only works inside Next's compiler, so stand in for the font.
+vi.mock("next/font/local", () => ({
+  default: () => ({ variable: "font-inter", className: "font-inter", style: {} }),
+}));
+
 import RootLayout from "../app/layout";
 import SiteLayout from "../app/(site)/layout";
 import WorkspaceLayout from "../app/workspace/layout";
