@@ -105,8 +105,8 @@ export default function PopiaPage() {
         </p>
         <ul>
           <li><strong>Website:</strong> www.inforegulator.org.za</li>
-          <li><strong>Email:</strong> inforeg@justice.gov.za</li>
-          <li><strong>Phone:</strong> +27 10 023 5207</li>
+          <li><strong>Email:</strong> POPIAComplaints@inforegulator.org.za</li>
+          <li><strong>Phone:</strong> +27 10 023 5200 (toll free 0800 017 160)</li>
         </ul>
 
         <h2>11. Security Measures</h2>
