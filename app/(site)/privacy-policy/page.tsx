@@ -15,7 +15,7 @@ export default function PrivacyPolicyPage() {
       <PageHero
         label="Legal"
         title="Privacy Policy"
-        subtitle={`Last updated: January 2025`}
+        subtitle={`Last updated: December 2026`}
         crumbs={[{ label: "Privacy Policy" }]}
         size="sm"
       />
@@ -23,7 +23,7 @@ export default function PrivacyPolicyPage() {
       <LegalLayout current="/privacy-policy">
         <h2>1. Who We Are</h2>
         <p>
-          Sikatrix Business Accountants ("we", "our", "us") is a professional accounting firm registered in South Africa, operating from {SITE.address.full}. We are bound by the Protection of Personal Information Act 4 of 2013 (POPIA) as our Information Officer.
+          Sikatrix Business Accountants ("we", "our", "us") is a professional accounting firm registered in South Africa, operating from {SITE.address.full}. We are bound by the Protection of Personal Information Act 4 of 2013 (POPIA). Our Information Officer is Daniel Amoah.
         </p>
         <p>Contact: <a href={`mailto:${SITE.email}`}>{SITE.email}</a> | {SITE.phone}</p>
 
